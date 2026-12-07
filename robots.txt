@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gift-select.netlify.app/sitemap.xml
