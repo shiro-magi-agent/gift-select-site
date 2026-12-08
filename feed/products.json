@@ -1,0 +1,2716 @@
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "name": "ギフトセレクト 商品フィード",
+ "url": "https://gift-select.netlify.app/feed/products.json",
+ "dateModified": "2026-12-08",
+ "numberOfItems": 100,
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "item": {
+    "@type": "Product",
+    "name": "ルタオ LeTAO ドゥーブルフロマージュ 4号",
+    "url": "https://gift-select.netlify.app/item/106f6590fc.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fletao%2Ff808",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "item": {
+    "@type": "Product",
+    "name": "カシオ CASIO G-SHOCK GM-5600U-1",
+    "url": "https://gift-select.netlify.app/item/7ce708fca8.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgryps-%2Fgm5600-1",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "item": {
+    "@type": "Product",
+    "name": "カシオ CASIO G-SHOCK GA-2100-1A1DR",
+    "url": "https://gift-select.netlify.app/item/8c5e845278.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanaple%2Fga-2100-1a1dr",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 4,
+   "item": {
+    "@type": "Product",
+    "name": "ecopots Oslo植木鉢",
+    "url": "https://gift-select.netlify.app/item/226001d4b7.html",
+    "category": "フラワー・グリーンギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fandplants%2Foslo06",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 5,
+   "item": {
+    "@type": "Product",
+    "name": "クラブハリエ バームクーヘン BK41",
+    "url": "https://gift-select.netlify.app/item/b75fa78f1d.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fclubharie%2F12166",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 6,
+   "item": {
+    "@type": "Product",
+    "name": "京セラジュエリー ダイヤモンドネックレス 0.3ct",
+    "url": "https://gift-select.netlify.app/item/881ae315a8.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyocera-jewelry%2Fv0003-pd",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 7,
+   "item": {
+    "@type": "Product",
+    "name": "セイコー 5スポーツ HDB008J",
+    "url": "https://gift-select.netlify.app/item/9b5f76927b.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftheclockhouse%2Fhdb008j",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 8,
+   "item": {
+    "@type": "Product",
+    "name": "カシオ F-91W-1JH",
+    "url": "https://gift-select.netlify.app/item/4bb4025e55.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthinkrich%2Fsk04226",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 9,
+   "item": {
+    "@type": "Product",
+    "name": "Lemnos Campagne PC10-24W 壁掛け時計",
+    "url": "https://gift-select.netlify.app/item/7b1bbc86f0.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fallclocks%2F13148",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 10,
+   "item": {
+    "@type": "Product",
+    "name": "amabro ART STONE Mサイズ プランター",
+    "url": "https://gift-select.netlify.app/item/24cc71cde8.html",
+    "category": "フラワー・グリーンギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzakkashop%2F41811",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 11,
+   "item": {
+    "@type": "Product",
+    "name": "リンツ リンドール 訳あり 60粒",
+    "url": "https://gift-select.netlify.app/item/9e1f2b0c84.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuzuyaebisudo%2Fr-lindor-48-gsp",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 12,
+   "item": {
+    "@type": "Product",
+    "name": "ヨックモック サンク デリス 5種40個入",
+    "url": "https://gift-select.netlify.app/item/b015688d79.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyokumoku%2F1010011309010",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 13,
+   "item": {
+    "@type": "Product",
+    "name": "資生堂パーラー 冬の菓子詰め合わせ DJ30",
+    "url": "https://gift-select.netlify.app/item/0e0439bb40.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshiseido-parlour%2F75551_2018",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 14,
+   "item": {
+    "@type": "Product",
+    "name": "パティスリーキハチ 焼菓子ギフト 8種20個入",
+    "url": "https://gift-select.netlify.app/item/94e706de99.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkihachi%2Fk12013",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 15,
+   "item": {
+    "@type": "Product",
+    "name": "令和8年産 国産ブレンド米 極味精米",
+    "url": "https://gift-select.netlify.app/item/75a3d86c5b.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyama-oatmeal-institute%2Fkiwamiseimai10",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 16,
+   "item": {
+    "@type": "Product",
+    "name": "越前かに職人甲羅組 カット生ずわい蟹",
+    "url": "https://gift-select.netlify.app/item/cf8505db4f.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F100005",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 17,
+   "item": {
+    "@type": "Product",
+    "name": "越前かに問屋ますよね 選べるカニ",
+    "url": "https://gift-select.netlify.app/item/c363c1f506.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasuyone%2F130007",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 18,
+   "item": {
+    "@type": "Product",
+    "name": "最高級 黒毛和牛 A5等級 霜降り クラシタロース スライス",
+    "url": "https://gift-select.netlify.app/item/7193b6e606.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1129saisonb%2Fa5k0004",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 19,
+   "item": {
+    "@type": "Product",
+    "name": "国産純粋はちみつ1000g",
+    "url": "https://gift-select.netlify.app/item/534882c69f.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruka-foods%2Fdomestic1000",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 20,
+   "item": {
+    "@type": "Product",
+    "name": "アイリスオーヤマ 白米 無洗米 和の輝き ブレンド米 10kg",
+    "url": "https://gift-select.netlify.app/item/c000158fa1.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F113800",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 21,
+   "item": {
+    "@type": "Product",
+    "name": "野菜をMOTTO 国産野菜スープ おまかせセット",
+    "url": "https://gift-select.netlify.app/item/8a58c387b8.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmonmarche%2Fgyrv-6",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 22,
+   "item": {
+    "@type": "Product",
+    "name": "おせち 3人前 3段重 2027 板前魂の花籠",
+    "url": "https://gift-select.netlify.app/item/ee0dd3ef79.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F2-itamae%2Fsandannp",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 23,
+   "item": {
+    "@type": "Product",
+    "name": "リンツ リンドール 9種50粒 アソート",
+    "url": "https://gift-select.netlify.app/item/d359f69294.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestshop%2F44160-1",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 24,
+   "item": {
+    "@type": "Product",
+    "name": "GIRLS HAPPY BAG 福袋 6点セット",
+    "url": "https://gift-select.netlify.app/item/ceec03fc40.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarkeys%2Fhappy-g",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 25,
+   "item": {
+    "@type": "Product",
+    "name": "ミエルの赤いクッキー缶",
+    "url": "https://gift-select.netlify.app/item/efea03863c.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaisondumiel%2Fred-cookie-can",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 26,
+   "item": {
+    "@type": "Product",
+    "name": "割れチョコ お試し 選べる25種 チュベ・ド・ショコラ",
+    "url": "https://gift-select.netlify.app/item/b017c79e11.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkamachu%2Feraberu1000en",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 27,
+   "item": {
+    "@type": "Product",
+    "name": "ブランケット ひざ掛け 花柄 極柔 北欧 タオルケット",
+    "url": "https://gift-select.netlify.app/item/4d68c76869.html",
+    "category": "タオル・日用品ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faooka%2Fbanbian-01",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 28,
+   "item": {
+    "@type": "Product",
+    "name": "観葉植物 ハイドロカルチャー（ガジュマル パキラ サンスベリア ポトス ミニ）",
+    "url": "https://gift-select.netlify.app/item/cc99862730.html",
+    "category": "フラワー・グリーンギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbloomeestore%2Fkanyo003h",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 29,
+   "item": {
+    "@type": "Product",
+    "name": "Q&Q シチズン VP46 VP47 10気圧防水",
+    "url": "https://gift-select.netlify.app/item/506d3f638d.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fqandq-official%2Fvp46_series",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 30,
+   "item": {
+    "@type": "Product",
+    "name": "コーヒー豆 リッチブレンド（ドリップコーヒーファクトリー rich-500-4）",
+    "url": "https://gift-select.netlify.app/item/8bcab1f7d1.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdripcoffee%2Frich-500-4",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 31,
+   "item": {
+    "@type": "Product",
+    "name": "六花亭 マルセイバターサンド 5個入",
+    "url": "https://gift-select.netlify.app/item/39305b123c.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhokkaido-okada%2Fmarubata5p-1set",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 32,
+   "item": {
+    "@type": "Product",
+    "name": "白い恋人 12枚入 ホワイト",
+    "url": "https://gift-select.netlify.app/item/7fb5509aae.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcorokushop%2F10001385-1",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 33,
+   "item": {
+    "@type": "Product",
+    "name": "カシオ F-91W-3JH",
+    "url": "https://gift-select.netlify.app/item/0d693643e8.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigboys%2Ff-91w-3jh",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 34,
+   "item": {
+    "@type": "Product",
+    "name": "アイリスオーヤマ ベジタブルプランター深型 650",
+    "url": "https://gift-select.netlify.app/item/59c3029d92.html",
+    "category": "フラワー・グリーンギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2Fi111860",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 35,
+   "item": {
+    "@type": "Product",
+    "name": "伊藤園 おーいお茶 ピュアグリーン 緑茶 600ml×24本",
+    "url": "https://gift-select.netlify.app/item/9f6408dad4.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsoukaidrink%2F4901085663387",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 36,
+   "item": {
+    "@type": "Product",
+    "name": "選べる九州有名店豪華とんこつラーメン福袋10食セット",
+    "url": "https://gift-select.netlify.app/item/725601a5b6.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhot-emu%2Ffukukokin10",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 37,
+   "item": {
+    "@type": "Product",
+    "name": "masayoshi ishikawa バスクチーズケーキ 500g",
+    "url": "https://gift-select.netlify.app/item/0bb4e91663.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasayoshiishikawa%2Fcc-0002",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 38,
+   "item": {
+    "@type": "Product",
+    "name": "masayoshi ishikawa スーパーミルキーチーズケーキ 300g",
+    "url": "https://gift-select.netlify.app/item/caaf306d25.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasayoshiishikawa%2Fcc-0001",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 39,
+   "item": {
+    "@type": "Product",
+    "name": "ヨックモック カドー ドゥ ノエル 3種44個入",
+    "url": "https://gift-select.netlify.app/item/cb7b26e8ab.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyokumoku%2F1010011315020%2F%3FvariantId%3D1010011315020",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 40,
+   "item": {
+    "@type": "Product",
+    "name": "久世福商店 厳選ご飯のお供3本ギフト",
+    "url": "https://gift-select.netlify.app/item/a44b9c39e6.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsc-rkt%2Fdmg0994%2F%3FvariantId%3Dset0362",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 41,
+   "item": {
+    "@type": "Product",
+    "name": "観葉植物 ミニ ヒメモンステラ陶器鉢付き ハイドロカルチャー",
+    "url": "https://gift-select.netlify.app/item/b928e31a33.html",
+    "category": "フラワー・グリーンギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fflower-corp%2F10001175",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 42,
+   "item": {
+    "@type": "Product",
+    "name": "櫻正宗 金稀 純米大吟醸四〇 720ml",
+    "url": "https://gift-select.netlify.app/item/71c2d2cbf1.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsakuraen1625%2F42",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 43,
+   "item": {
+    "@type": "Product",
+    "name": "銀座千疋屋 銀座タルト（フルーツ）クリスマスケーキ予約2026",
+    "url": "https://gift-select.netlify.app/item/e99b4bcfd4.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbishokucircle%2Fsk-xc20",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 44,
+   "item": {
+    "@type": "Product",
+    "name": "セイコー 5スポーツ SKX SBSA225",
+    "url": "https://gift-select.netlify.app/item/251fcc6974.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftheclockhouse%2Fsbsa225",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 45,
+   "item": {
+    "@type": "Product",
+    "name": "コーヒー豆 マラウィ ベルベットモンキー",
+    "url": "https://gift-select.netlify.app/item/22bc6ca1d8.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoffee-maru%2Fmalawi_200",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 46,
+   "item": {
+    "@type": "Product",
+    "name": "スープ詰め合わせ スープボヤージュ ギフトボックス6個",
+    "url": "https://gift-select.netlify.app/item/9a2fca6da0.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Ffood-01603",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 47,
+   "item": {
+    "@type": "Product",
+    "name": "米沢園芸 花と野菜の土 15L×3袋",
+    "url": "https://gift-select.netlify.app/item/3755b3e37d.html",
+    "category": "フラワー・グリーンギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyonezawa%2Ftuti-yonezawa3p",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 48,
+   "item": {
+    "@type": "Product",
+    "name": "茜丸 おすすめどらやきセット10個入りC",
+    "url": "https://gift-select.netlify.app/item/067b33bcc3.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakanemaru%2Fd37-821-g10",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 49,
+   "item": {
+    "@type": "Product",
+    "name": "とらや 小形羊羹14本入 K14",
+    "url": "https://gift-select.netlify.app/item/10b026fb4f.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruhiro-dep%2F428868g",
+     "availability": "https://schema.org/InStock",
+     "price": 4752,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 50,
+   "item": {
+    "@type": "Product",
+    "name": "Daniel Wellington Crystal Link Necklace",
+    "url": "https://gift-select.netlify.app/item/fab5cdc946.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdanielwellington%2F548",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 51,
+   "item": {
+    "@type": "Product",
+    "name": "ガレー フィナンシェ2種詰め合わせ6個入",
+    "url": "https://gift-select.netlify.app/item/976e5b9071.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgallershop%2Fgaga0054a6",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 52,
+   "item": {
+    "@type": "Product",
+    "name": "WOODPRO X脚付きプランター（復刻版）",
+    "url": "https://gift-select.netlify.app/item/24e81232a7.html",
+    "category": "フラワー・グリーンギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwoodpro%2F7xleg",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 53,
+   "item": {
+    "@type": "Product",
+    "name": "菊正宗 300mL 5種飲みくらべセット NS684",
+    "url": "https://gift-select.netlify.app/item/f50869ddeb.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkikumasa%2Fns684",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 54,
+   "item": {
+    "@type": "Product",
+    "name": "Hacoa 木製腕時計 +LUMBER WATCH 1100",
+    "url": "https://gift-select.netlify.app/item/fe27b926ed.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmokko-ya%2Fwoodengoods-watch1100",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 55,
+   "item": {
+    "@type": "Product",
+    "name": "日本ハム本格派ギフトNH-349",
+    "url": "https://gift-select.netlify.app/item/7d2583658e.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjapangift%2Fnh-nst-30",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 56,
+   "item": {
+    "@type": "Product",
+    "name": "伊藤ハム伝承献呈GM-38",
+    "url": "https://gift-select.netlify.app/item/dbec3928c8.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsendo-ichiba%2F21-ito-gm-38",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 57,
+   "item": {
+    "@type": "Product",
+    "name": "日本ハム本格派ギフトNH-435",
+    "url": "https://gift-select.netlify.app/item/9bdd1639cb.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finageya320%2F32001",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 58,
+   "item": {
+    "@type": "Product",
+    "name": "丸大ハム煌彩MV-507",
+    "url": "https://gift-select.netlify.app/item/c18842d834.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjapangift%2Fmh-mv-507",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 59,
+   "item": {
+    "@type": "Product",
+    "name": "信州ハム軽井沢詰合せギフトKS-470",
+    "url": "https://gift-select.netlify.app/item/4497a86a6d.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finageya320%2F55987",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 60,
+   "item": {
+    "@type": "Product",
+    "name": "クリオロ 幻のチーズケーキ レクタ",
+    "url": "https://gift-select.netlify.app/item/fbd60185ce.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecolecriollo%2F578786",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 61,
+   "item": {
+    "@type": "Product",
+    "name": "加賀彩 無添加スイートポテト加賀の芋菓子5個入り",
+    "url": "https://gift-select.netlify.app/item/2478d6a6ef.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmuraikashiho%2Fkhkansya",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 62,
+   "item": {
+    "@type": "Product",
+    "name": "玉華堂 極プリン5個入り",
+    "url": "https://gift-select.netlify.app/item/41ba69028b.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgyokkado%2F648596",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 63,
+   "item": {
+    "@type": "Product",
+    "name": "Aquila シルキーティラミスオリジナル13cm",
+    "url": "https://gift-select.netlify.app/item/5085f0d614.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faquila-sweets%2F100000051",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 64,
+   "item": {
+    "@type": "Product",
+    "name": "Morin凛菓 和ティラミス詰め合わせ",
+    "url": "https://gift-select.netlify.app/item/7bc443f024.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Ftiramisu-6",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 65,
+   "item": {
+    "@type": "Product",
+    "name": "生クリーム専門店ミルク 究極の生クリームチーズケーキ",
+    "url": "https://gift-select.netlify.app/item/ced72ea6bf.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmilk-craft-cream%2F100001",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 66,
+   "item": {
+    "@type": "Product",
+    "name": "天使のおくりもの 乳酸菌スイーツアソート",
+    "url": "https://gift-select.netlify.app/item/1f6d3ed17e.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenshi-okurimono%2Fte015_healthy_sweets_assort",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 67,
+   "item": {
+    "@type": "Product",
+    "name": "前田珈琲 レギュラーコーヒー4大ブレンドお試し飲み比べセット",
+    "url": "https://gift-select.netlify.app/item/76aaafb523.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaedacoffee%2F736",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 68,
+   "item": {
+    "@type": "Product",
+    "name": "澤井珈琲 焼きたてコーヒー福袋 フォルティシモ＆ビクトリー",
+    "url": "https://gift-select.netlify.app/item/6a7ae4b60b.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fac-sale-1960",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 69,
+   "item": {
+    "@type": "Product",
+    "name": "DripTrip コーヒー豆お試しセット100g×3袋",
+    "url": "https://gift-select.netlify.app/item/312e46bfbb.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-select-001",
+     "availability": "https://schema.org/InStock",
+     "price": 1480,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 70,
+   "item": {
+    "@type": "Product",
+    "name": "天迦久珈琲 店長おすすめブレンドコーヒー豆1kg",
+    "url": "https://gift-select.netlify.app/item/a93ec66dbb.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famenokakucoffee%2Fdaily-mame",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 71,
+   "item": {
+    "@type": "Product",
+    "name": "しげとしコーヒー グァテマラ・ダーク",
+    "url": "https://gift-select.netlify.app/item/1f7e0a0c00.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshigecafe%2F559245",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 72,
+   "item": {
+    "@type": "Product",
+    "name": "奥の松 杜氏厳選飲み比べセット300ml×5本",
+    "url": "https://gift-select.netlify.app/item/48c9ffa760.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fihei%2F26803",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 73,
+   "item": {
+    "@type": "Product",
+    "name": "sumi華 NUNO PLANTERセメント鉢",
+    "url": "https://gift-select.netlify.app/item/1ae8e73ed8.html",
+    "category": "フラワー・グリーンギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsumika-interior%2Fpt0003",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 74,
+   "item": {
+    "@type": "Product",
+    "name": "斑入りモンステラ「タイ コンステレーション」",
+    "url": "https://gift-select.netlify.app/item/a4580ad5e4.html",
+    "category": "フラワー・グリーンギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorimizuki%2Fmonsthai",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 75,
+   "item": {
+    "@type": "Product",
+    "name": "Reencle スマートプランター 8号",
+    "url": "https://gift-select.netlify.app/item/f6f4eece30.html",
+    "category": "フラワー・グリーンギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrafford%2F000009",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 76,
+   "item": {
+    "@type": "Product",
+    "name": "菓匠もりん 至高のマカロン詰め合わせ 10個入",
+    "url": "https://gift-select.netlify.app/item/9f0b11dd74.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Fmacaron-15",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 77,
+   "item": {
+    "@type": "Product",
+    "name": "ドリップコーヒーファクトリー 5種飲み比べアソート100杯",
+    "url": "https://gift-select.netlify.app/item/f96c7880b2.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdripcoffee%2F0400003241910",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 78,
+   "item": {
+    "@type": "Product",
+    "name": "観葉植物サンスベリア 5号",
+    "url": "https://gift-select.netlify.app/item/c8f3f6bae8.html",
+    "category": "フラワー・グリーンギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkajoen%2F24green05sans",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 79,
+   "item": {
+    "@type": "Product",
+    "name": "SHEIL ドロップチャームネックレス",
+    "url": "https://gift-select.netlify.app/item/77560cc71a.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsheil-store%2Fap0356",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 80,
+   "item": {
+    "@type": "Product",
+    "name": "HINEMOS日本酒飲み比べセット170mlミニボトル4本",
+    "url": "https://gift-select.netlify.app/item/d243faf378.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhinemos%2F26",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 81,
+   "item": {
+    "@type": "Product",
+    "name": "カゴメ 野菜たっぷりスープ SO-50 16袋セット",
+    "url": "https://gift-select.netlify.app/item/e709def173.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjuju-giona%2Fgs-01-583",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 82,
+   "item": {
+    "@type": "Product",
+    "name": "コットンタウン スーピマコットン フェイスタオル 同色4枚セット",
+    "url": "https://gift-select.netlify.app/item/7564d66952.html",
+    "category": "タオル・日用品ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcottontown%2F090t1015p",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 83,
+   "item": {
+    "@type": "Product",
+    "name": "JB Honey's はちみつ紅茶 25袋入り2箱セット",
+    "url": "https://gift-select.netlify.app/item/e9f7f0f976.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanwha%2Fcf-h-tea-2set",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 84,
+   "item": {
+    "@type": "Product",
+    "name": "タイ産コーヒー豆100g 深煎り（JoyDrive Plus）",
+    "url": "https://gift-select.netlify.app/item/eb2302bc2f.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjoydriveplus%2Fthailand_coffee100g",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 85,
+   "item": {
+    "@type": "Product",
+    "name": "A5等級黒毛和牛 霜降り前バラブリスケ800g",
+    "url": "https://gift-select.netlify.app/item/09beea9c7d.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsai1210%2Fkuroge-maebara800gift",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 86,
+   "item": {
+    "@type": "Product",
+    "name": "とらや 干支パッケージ小形羊羹14本入 EK14",
+    "url": "https://gift-select.netlify.app/item/67a83ee6a1.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruhiro-dep%2F428000g",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 87,
+   "item": {
+    "@type": "Product",
+    "name": "榮太樓總本鋪 ひとくち煉羊羹詰合せ 16本入 RY2",
+    "url": "https://gift-select.netlify.app/item/611fd00bdb.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feitaro-souhonpo%2F8869116",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 88,
+   "item": {
+    "@type": "Product",
+    "name": "小城羊羹 お試し12個入り",
+    "url": "https://gift-select.netlify.app/item/cfc9af2973.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamadarouho%2F041-1",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 89,
+   "item": {
+    "@type": "Product",
+    "name": "ヒオリエ 日本製ホテルスタイルタオル ビッグフェイスタオル",
+    "url": "https://gift-select.netlify.app/item/b8610637e1.html",
+    "category": "タオル・日用品ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoucher-home%2F10000264",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 90,
+   "item": {
+    "@type": "Product",
+    "name": "貝印 関孫六 新春福袋 6点セット 2027",
+    "url": "https://gift-select.netlify.app/item/867887b618.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkai%2Fss0421",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 91,
+   "item": {
+    "@type": "Product",
+    "name": "ばいせん工房 4か国飲み比べ福袋",
+    "url": "https://gift-select.netlify.app/item/8c72ae98f1.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbaisen-coffee%2Fcoffee-2999",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 92,
+   "item": {
+    "@type": "Product",
+    "name": "コーヒーシティ スペシャルティセット 300g",
+    "url": "https://gift-select.netlify.app/item/6cffdf3ad2.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoffee-city%2F10000108",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 93,
+   "item": {
+    "@type": "Product",
+    "name": "ノフェス ステーショナリー福袋 2025",
+    "url": "https://gift-select.netlify.app/item/c6437cec7b.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fftkstore%2Fnofes-2025-fukubukuro",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 94,
+   "item": {
+    "@type": "Product",
+    "name": "国産紅茶 2g×110P",
+    "url": "https://gift-select.netlify.app/item/802ff0d236.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftea-agent%2F10000672",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 95,
+   "item": {
+    "@type": "Product",
+    "name": "ジュエリープレート N-J115",
+    "url": "https://gift-select.netlify.app/item/1a9e0f73c5.html",
+    "category": "時計・小物ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsunagu2017%2Fa5lfmp2iznskwq3k7fkoh9b",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 96,
+   "item": {
+    "@type": "Product",
+    "name": "とろりんスープ 昆布と海藻 オートミールプラス 約50杯分",
+    "url": "https://gift-select.netlify.app/item/30975c79e1.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonbu-genzouya%2F520065",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 97,
+   "item": {
+    "@type": "Product",
+    "name": "カフェインレスドリップコーヒー「デカフェ モカ」",
+    "url": "https://gift-select.netlify.app/item/1411182437.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsujimoto%2Fdc-cm100p",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 98,
+   "item": {
+    "@type": "Product",
+    "name": "アンリ・シャルパンティエ フィナンシェ詰め合わせ",
+    "url": "https://gift-select.netlify.app/item/ff46e42d4f.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F771748",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 99,
+   "item": {
+    "@type": "Product",
+    "name": "ザ・メープルマニア メープルギフト18個入",
+    "url": "https://gift-select.netlify.app/item/f3ca6fc9cc.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucreyshop%2Ftmm09201m",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 100,
+   "item": {
+    "@type": "Product",
+    "name": "デロンギ エレッタ カプチーノ（全自動コーヒーマシン）",
+    "url": "https://gift-select.netlify.app/item/99dde0aca8.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-08",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0132215305",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  }
+ ],
+ "products": [
+  {
+   "name": "ルタオ LeTAO ドゥーブルフロマージュ 4号",
+   "page_url": "https://gift-select.netlify.app/item/106f6590fc.html",
+   "rakuten_url": "https://item.rakuten.co.jp/letao/f808",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fletao%2Ff808",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "カシオ CASIO G-SHOCK GM-5600U-1",
+   "page_url": "https://gift-select.netlify.app/item/7ce708fca8.html",
+   "rakuten_url": "https://item.rakuten.co.jp/gryps-/gm5600-1",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgryps-%2Fgm5600-1",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "カシオ CASIO G-SHOCK GA-2100-1A1DR",
+   "page_url": "https://gift-select.netlify.app/item/8c5e845278.html",
+   "rakuten_url": "https://item.rakuten.co.jp/nanaple/ga-2100-1a1dr",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanaple%2Fga-2100-1a1dr",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ecopots Oslo植木鉢",
+   "page_url": "https://gift-select.netlify.app/item/226001d4b7.html",
+   "rakuten_url": "https://item.rakuten.co.jp/andplants/oslo06",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fandplants%2Foslo06",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "フラワー・グリーンギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "クラブハリエ バームクーヘン BK41",
+   "page_url": "https://gift-select.netlify.app/item/b75fa78f1d.html",
+   "rakuten_url": "https://item.rakuten.co.jp/clubharie/12166",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fclubharie%2F12166",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "京セラジュエリー ダイヤモンドネックレス 0.3ct",
+   "page_url": "https://gift-select.netlify.app/item/881ae315a8.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kyocera-jewelry/v0003-pd",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyocera-jewelry%2Fv0003-pd",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "セイコー 5スポーツ HDB008J",
+   "page_url": "https://gift-select.netlify.app/item/9b5f76927b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/theclockhouse/hdb008j",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftheclockhouse%2Fhdb008j",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "カシオ F-91W-1JH",
+   "page_url": "https://gift-select.netlify.app/item/4bb4025e55.html",
+   "rakuten_url": "https://item.rakuten.co.jp/thinkrich/sk04226",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthinkrich%2Fsk04226",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "Lemnos Campagne PC10-24W 壁掛け時計",
+   "page_url": "https://gift-select.netlify.app/item/7b1bbc86f0.html",
+   "rakuten_url": "https://item.rakuten.co.jp/allclocks/13148",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fallclocks%2F13148",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "amabro ART STONE Mサイズ プランター",
+   "page_url": "https://gift-select.netlify.app/item/24cc71cde8.html",
+   "rakuten_url": "https://item.rakuten.co.jp/zakkashop/41811",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzakkashop%2F41811",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "フラワー・グリーンギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "リンツ リンドール 訳あり 60粒",
+   "page_url": "https://gift-select.netlify.app/item/9e1f2b0c84.html",
+   "rakuten_url": "https://item.rakuten.co.jp/suzuyaebisudo/r-lindor-48-gsp",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuzuyaebisudo%2Fr-lindor-48-gsp",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ヨックモック サンク デリス 5種40個入",
+   "page_url": "https://gift-select.netlify.app/item/b015688d79.html",
+   "rakuten_url": "https://item.rakuten.co.jp/yokumoku/1010011309010",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyokumoku%2F1010011309010",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "資生堂パーラー 冬の菓子詰め合わせ DJ30",
+   "page_url": "https://gift-select.netlify.app/item/0e0439bb40.html",
+   "rakuten_url": "https://item.rakuten.co.jp/shiseido-parlour/75551_2018",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshiseido-parlour%2F75551_2018",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "パティスリーキハチ 焼菓子ギフト 8種20個入",
+   "page_url": "https://gift-select.netlify.app/item/94e706de99.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kihachi/k12013",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkihachi%2Fk12013",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "令和8年産 国産ブレンド米 極味精米",
+   "page_url": "https://gift-select.netlify.app/item/75a3d86c5b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/yama-oatmeal-institute/kiwamiseimai10",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyama-oatmeal-institute%2Fkiwamiseimai10",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "越前かに職人甲羅組 カット生ずわい蟹",
+   "page_url": "https://gift-select.netlify.app/item/cf8505db4f.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kouragumi/100005",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F100005",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "越前かに問屋ますよね 選べるカニ",
+   "page_url": "https://gift-select.netlify.app/item/c363c1f506.html",
+   "rakuten_url": "https://item.rakuten.co.jp/masuyone/130007",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasuyone%2F130007",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "最高級 黒毛和牛 A5等級 霜降り クラシタロース スライス",
+   "page_url": "https://gift-select.netlify.app/item/7193b6e606.html",
+   "rakuten_url": "https://item.rakuten.co.jp/1129saisonb/a5k0004",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1129saisonb%2Fa5k0004",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "国産純粋はちみつ1000g",
+   "page_url": "https://gift-select.netlify.app/item/534882c69f.html",
+   "rakuten_url": "https://item.rakuten.co.jp/maruka-foods/domestic1000",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruka-foods%2Fdomestic1000",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "アイリスオーヤマ 白米 無洗米 和の輝き ブレンド米 10kg",
+   "page_url": "https://gift-select.netlify.app/item/c000158fa1.html",
+   "rakuten_url": "https://item.rakuten.co.jp/irisplaza-r/113800",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F113800",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "野菜をMOTTO 国産野菜スープ おまかせセット",
+   "page_url": "https://gift-select.netlify.app/item/8a58c387b8.html",
+   "rakuten_url": "https://item.rakuten.co.jp/monmarche/gyrv-6",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmonmarche%2Fgyrv-6",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "おせち 3人前 3段重 2027 板前魂の花籠",
+   "page_url": "https://gift-select.netlify.app/item/ee0dd3ef79.html",
+   "rakuten_url": "https://item.rakuten.co.jp/2-itamae/sandannp",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F2-itamae%2Fsandannp",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "リンツ リンドール 9種50粒 アソート",
+   "page_url": "https://gift-select.netlify.app/item/d359f69294.html",
+   "rakuten_url": "https://item.rakuten.co.jp/cerestshop/44160-1",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestshop%2F44160-1",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "GIRLS HAPPY BAG 福袋 6点セット",
+   "page_url": "https://gift-select.netlify.app/item/ceec03fc40.html",
+   "rakuten_url": "https://item.rakuten.co.jp/markeys/happy-g",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarkeys%2Fhappy-g",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ミエルの赤いクッキー缶",
+   "page_url": "https://gift-select.netlify.app/item/efea03863c.html",
+   "rakuten_url": "https://item.rakuten.co.jp/maisondumiel/red-cookie-can",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaisondumiel%2Fred-cookie-can",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "割れチョコ お試し 選べる25種 チュベ・ド・ショコラ",
+   "page_url": "https://gift-select.netlify.app/item/b017c79e11.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kamachu/eraberu1000en",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkamachu%2Feraberu1000en",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ブランケット ひざ掛け 花柄 極柔 北欧 タオルケット",
+   "page_url": "https://gift-select.netlify.app/item/4d68c76869.html",
+   "rakuten_url": "https://item.rakuten.co.jp/aooka/banbian-01",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faooka%2Fbanbian-01",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "タオル・日用品ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "観葉植物 ハイドロカルチャー（ガジュマル パキラ サンスベリア ポトス ミニ）",
+   "page_url": "https://gift-select.netlify.app/item/cc99862730.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bloomeestore/kanyo003h",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbloomeestore%2Fkanyo003h",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "フラワー・グリーンギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "Q&Q シチズン VP46 VP47 10気圧防水",
+   "page_url": "https://gift-select.netlify.app/item/506d3f638d.html",
+   "rakuten_url": "https://item.rakuten.co.jp/qandq-official/vp46_series",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fqandq-official%2Fvp46_series",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "コーヒー豆 リッチブレンド（ドリップコーヒーファクトリー rich-500-4）",
+   "page_url": "https://gift-select.netlify.app/item/8bcab1f7d1.html",
+   "rakuten_url": "https://item.rakuten.co.jp/dripcoffee/rich-500-4",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdripcoffee%2Frich-500-4",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "六花亭 マルセイバターサンド 5個入",
+   "page_url": "https://gift-select.netlify.app/item/39305b123c.html",
+   "rakuten_url": "https://item.rakuten.co.jp/hokkaido-okada/marubata5p-1set",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhokkaido-okada%2Fmarubata5p-1set",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "白い恋人 12枚入 ホワイト",
+   "page_url": "https://gift-select.netlify.app/item/7fb5509aae.html",
+   "rakuten_url": "https://item.rakuten.co.jp/corokushop/10001385-1",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcorokushop%2F10001385-1",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "カシオ F-91W-3JH",
+   "page_url": "https://gift-select.netlify.app/item/0d693643e8.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bigboys/f-91w-3jh",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigboys%2Ff-91w-3jh",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "アイリスオーヤマ ベジタブルプランター深型 650",
+   "page_url": "https://gift-select.netlify.app/item/59c3029d92.html",
+   "rakuten_url": "https://item.rakuten.co.jp/rack-kan/i111860",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2Fi111860",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "フラワー・グリーンギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "伊藤園 おーいお茶 ピュアグリーン 緑茶 600ml×24本",
+   "page_url": "https://gift-select.netlify.app/item/9f6408dad4.html",
+   "rakuten_url": "https://item.rakuten.co.jp/soukaidrink/4901085663387",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsoukaidrink%2F4901085663387",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "選べる九州有名店豪華とんこつラーメン福袋10食セット",
+   "page_url": "https://gift-select.netlify.app/item/725601a5b6.html",
+   "rakuten_url": "https://item.rakuten.co.jp/hot-emu/fukukokin10",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhot-emu%2Ffukukokin10",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "masayoshi ishikawa バスクチーズケーキ 500g",
+   "page_url": "https://gift-select.netlify.app/item/0bb4e91663.html",
+   "rakuten_url": "https://item.rakuten.co.jp/masayoshiishikawa/cc-0002",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasayoshiishikawa%2Fcc-0002",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "masayoshi ishikawa スーパーミルキーチーズケーキ 300g",
+   "page_url": "https://gift-select.netlify.app/item/caaf306d25.html",
+   "rakuten_url": "https://item.rakuten.co.jp/masayoshiishikawa/cc-0001",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmasayoshiishikawa%2Fcc-0001",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ヨックモック カドー ドゥ ノエル 3種44個入",
+   "page_url": "https://gift-select.netlify.app/item/cb7b26e8ab.html",
+   "rakuten_url": "https://item.rakuten.co.jp/yokumoku/1010011315020/?variantId=1010011315020",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyokumoku%2F1010011315020%2F%3FvariantId%3D1010011315020",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "久世福商店 厳選ご飯のお供3本ギフト",
+   "page_url": "https://gift-select.netlify.app/item/a44b9c39e6.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sc-rkt/dmg0994/?variantId=set0362",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsc-rkt%2Fdmg0994%2F%3FvariantId%3Dset0362",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "観葉植物 ミニ ヒメモンステラ陶器鉢付き ハイドロカルチャー",
+   "page_url": "https://gift-select.netlify.app/item/b928e31a33.html",
+   "rakuten_url": "https://item.rakuten.co.jp/flower-corp/10001175",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fflower-corp%2F10001175",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "フラワー・グリーンギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "櫻正宗 金稀 純米大吟醸四〇 720ml",
+   "page_url": "https://gift-select.netlify.app/item/71c2d2cbf1.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sakuraen1625/42",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsakuraen1625%2F42",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "銀座千疋屋 銀座タルト（フルーツ）クリスマスケーキ予約2026",
+   "page_url": "https://gift-select.netlify.app/item/e99b4bcfd4.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bishokucircle/sk-xc20",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbishokucircle%2Fsk-xc20",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "セイコー 5スポーツ SKX SBSA225",
+   "page_url": "https://gift-select.netlify.app/item/251fcc6974.html",
+   "rakuten_url": "https://item.rakuten.co.jp/theclockhouse/sbsa225",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftheclockhouse%2Fsbsa225",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "コーヒー豆 マラウィ ベルベットモンキー",
+   "page_url": "https://gift-select.netlify.app/item/22bc6ca1d8.html",
+   "rakuten_url": "https://item.rakuten.co.jp/coffee-maru/malawi_200",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoffee-maru%2Fmalawi_200",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "スープ詰め合わせ スープボヤージュ ギフトボックス6個",
+   "page_url": "https://gift-select.netlify.app/item/9a2fca6da0.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bellevie-harima/food-01603",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Ffood-01603",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "米沢園芸 花と野菜の土 15L×3袋",
+   "page_url": "https://gift-select.netlify.app/item/3755b3e37d.html",
+   "rakuten_url": "https://item.rakuten.co.jp/yonezawa/tuti-yonezawa3p",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyonezawa%2Ftuti-yonezawa3p",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "フラワー・グリーンギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "茜丸 おすすめどらやきセット10個入りC",
+   "page_url": "https://gift-select.netlify.app/item/067b33bcc3.html",
+   "rakuten_url": "https://item.rakuten.co.jp/akanemaru/d37-821-g10",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakanemaru%2Fd37-821-g10",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "とらや 小形羊羹14本入 K14",
+   "page_url": "https://gift-select.netlify.app/item/10b026fb4f.html",
+   "rakuten_url": "https://item.rakuten.co.jp/maruhiro-dep/428868g",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruhiro-dep%2F428868g",
+   "price_jpy": 4752,
+   "price_label": "4,752円（送料無料）",
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "Daniel Wellington Crystal Link Necklace",
+   "page_url": "https://gift-select.netlify.app/item/fab5cdc946.html",
+   "rakuten_url": "https://item.rakuten.co.jp/danielwellington/548",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdanielwellington%2F548",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ガレー フィナンシェ2種詰め合わせ6個入",
+   "page_url": "https://gift-select.netlify.app/item/976e5b9071.html",
+   "rakuten_url": "https://item.rakuten.co.jp/gallershop/gaga0054a6",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgallershop%2Fgaga0054a6",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "WOODPRO X脚付きプランター（復刻版）",
+   "page_url": "https://gift-select.netlify.app/item/24e81232a7.html",
+   "rakuten_url": "https://item.rakuten.co.jp/woodpro/7xleg",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwoodpro%2F7xleg",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "フラワー・グリーンギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "菊正宗 300mL 5種飲みくらべセット NS684",
+   "page_url": "https://gift-select.netlify.app/item/f50869ddeb.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kikumasa/ns684",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkikumasa%2Fns684",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "Hacoa 木製腕時計 +LUMBER WATCH 1100",
+   "page_url": "https://gift-select.netlify.app/item/fe27b926ed.html",
+   "rakuten_url": "https://item.rakuten.co.jp/mokko-ya/woodengoods-watch1100",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmokko-ya%2Fwoodengoods-watch1100",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "日本ハム本格派ギフトNH-349",
+   "page_url": "https://gift-select.netlify.app/item/7d2583658e.html",
+   "rakuten_url": "https://item.rakuten.co.jp/japangift/nh-nst-30",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjapangift%2Fnh-nst-30",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "伊藤ハム伝承献呈GM-38",
+   "page_url": "https://gift-select.netlify.app/item/dbec3928c8.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sendo-ichiba/21-ito-gm-38",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsendo-ichiba%2F21-ito-gm-38",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "日本ハム本格派ギフトNH-435",
+   "page_url": "https://gift-select.netlify.app/item/9bdd1639cb.html",
+   "rakuten_url": "https://item.rakuten.co.jp/inageya320/32001",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finageya320%2F32001",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "丸大ハム煌彩MV-507",
+   "page_url": "https://gift-select.netlify.app/item/c18842d834.html",
+   "rakuten_url": "https://item.rakuten.co.jp/japangift/mh-mv-507",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjapangift%2Fmh-mv-507",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "信州ハム軽井沢詰合せギフトKS-470",
+   "page_url": "https://gift-select.netlify.app/item/4497a86a6d.html",
+   "rakuten_url": "https://item.rakuten.co.jp/inageya320/55987",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finageya320%2F55987",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "クリオロ 幻のチーズケーキ レクタ",
+   "page_url": "https://gift-select.netlify.app/item/fbd60185ce.html",
+   "rakuten_url": "https://item.rakuten.co.jp/ecolecriollo/578786",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecolecriollo%2F578786",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "加賀彩 無添加スイートポテト加賀の芋菓子5個入り",
+   "page_url": "https://gift-select.netlify.app/item/2478d6a6ef.html",
+   "rakuten_url": "https://item.rakuten.co.jp/muraikashiho/khkansya",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmuraikashiho%2Fkhkansya",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "玉華堂 極プリン5個入り",
+   "page_url": "https://gift-select.netlify.app/item/41ba69028b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/gyokkado/648596",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgyokkado%2F648596",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "Aquila シルキーティラミスオリジナル13cm",
+   "page_url": "https://gift-select.netlify.app/item/5085f0d614.html",
+   "rakuten_url": "https://item.rakuten.co.jp/aquila-sweets/100000051",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faquila-sweets%2F100000051",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "Morin凛菓 和ティラミス詰め合わせ",
+   "page_url": "https://gift-select.netlify.app/item/7bc443f024.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kasyou-morin/tiramisu-6",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Ftiramisu-6",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "生クリーム専門店ミルク 究極の生クリームチーズケーキ",
+   "page_url": "https://gift-select.netlify.app/item/ced72ea6bf.html",
+   "rakuten_url": "https://item.rakuten.co.jp/milk-craft-cream/100001",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmilk-craft-cream%2F100001",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "天使のおくりもの 乳酸菌スイーツアソート",
+   "page_url": "https://gift-select.netlify.app/item/1f6d3ed17e.html",
+   "rakuten_url": "https://item.rakuten.co.jp/tenshi-okurimono/te015_healthy_sweets_assort",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenshi-okurimono%2Fte015_healthy_sweets_assort",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "前田珈琲 レギュラーコーヒー4大ブレンドお試し飲み比べセット",
+   "page_url": "https://gift-select.netlify.app/item/76aaafb523.html",
+   "rakuten_url": "https://item.rakuten.co.jp/maedacoffee/736",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaedacoffee%2F736",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "澤井珈琲 焼きたてコーヒー福袋 フォルティシモ＆ビクトリー",
+   "page_url": "https://gift-select.netlify.app/item/6a7ae4b60b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sawaicoffee-tea/ac-sale-1960",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fac-sale-1960",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "DripTrip コーヒー豆お試しセット100g×3袋",
+   "page_url": "https://gift-select.netlify.app/item/312e46bfbb.html",
+   "rakuten_url": "https://item.rakuten.co.jp/daisen-coffee/coffee-select-001",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-select-001",
+   "price_jpy": 1480,
+   "price_label": "1,480円〜",
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "天迦久珈琲 店長おすすめブレンドコーヒー豆1kg",
+   "page_url": "https://gift-select.netlify.app/item/a93ec66dbb.html",
+   "rakuten_url": "https://item.rakuten.co.jp/amenokakucoffee/daily-mame",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famenokakucoffee%2Fdaily-mame",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "しげとしコーヒー グァテマラ・ダーク",
+   "page_url": "https://gift-select.netlify.app/item/1f7e0a0c00.html",
+   "rakuten_url": "https://item.rakuten.co.jp/shigecafe/559245",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshigecafe%2F559245",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "奥の松 杜氏厳選飲み比べセット300ml×5本",
+   "page_url": "https://gift-select.netlify.app/item/48c9ffa760.html",
+   "rakuten_url": "https://item.rakuten.co.jp/ihei/26803",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fihei%2F26803",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "sumi華 NUNO PLANTERセメント鉢",
+   "page_url": "https://gift-select.netlify.app/item/1ae8e73ed8.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sumika-interior/pt0003",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsumika-interior%2Fpt0003",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "フラワー・グリーンギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "斑入りモンステラ「タイ コンステレーション」",
+   "page_url": "https://gift-select.netlify.app/item/a4580ad5e4.html",
+   "rakuten_url": "https://item.rakuten.co.jp/morimizuki/monsthai",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorimizuki%2Fmonsthai",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "フラワー・グリーンギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "Reencle スマートプランター 8号",
+   "page_url": "https://gift-select.netlify.app/item/f6f4eece30.html",
+   "rakuten_url": "https://item.rakuten.co.jp/trafford/000009",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrafford%2F000009",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "フラワー・グリーンギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "菓匠もりん 至高のマカロン詰め合わせ 10個入",
+   "page_url": "https://gift-select.netlify.app/item/9f0b11dd74.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kasyou-morin/macaron-15",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Fmacaron-15",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ドリップコーヒーファクトリー 5種飲み比べアソート100杯",
+   "page_url": "https://gift-select.netlify.app/item/f96c7880b2.html",
+   "rakuten_url": "https://item.rakuten.co.jp/dripcoffee/0400003241910",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdripcoffee%2F0400003241910",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "観葉植物サンスベリア 5号",
+   "page_url": "https://gift-select.netlify.app/item/c8f3f6bae8.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kajoen/24green05sans",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkajoen%2F24green05sans",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "フラワー・グリーンギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "SHEIL ドロップチャームネックレス",
+   "page_url": "https://gift-select.netlify.app/item/77560cc71a.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sheil-store/ap0356",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsheil-store%2Fap0356",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "HINEMOS日本酒飲み比べセット170mlミニボトル4本",
+   "page_url": "https://gift-select.netlify.app/item/d243faf378.html",
+   "rakuten_url": "https://item.rakuten.co.jp/hinemos/26",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhinemos%2F26",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "カゴメ 野菜たっぷりスープ SO-50 16袋セット",
+   "page_url": "https://gift-select.netlify.app/item/e709def173.html",
+   "rakuten_url": "https://item.rakuten.co.jp/juju-giona/gs-01-583",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjuju-giona%2Fgs-01-583",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "コットンタウン スーピマコットン フェイスタオル 同色4枚セット",
+   "page_url": "https://gift-select.netlify.app/item/7564d66952.html",
+   "rakuten_url": "https://item.rakuten.co.jp/cottontown/090t1015p",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcottontown%2F090t1015p",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "タオル・日用品ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "JB Honey's はちみつ紅茶 25袋入り2箱セット",
+   "page_url": "https://gift-select.netlify.app/item/e9f7f0f976.html",
+   "rakuten_url": "https://item.rakuten.co.jp/hanwha/cf-h-tea-2set",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanwha%2Fcf-h-tea-2set",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "タイ産コーヒー豆100g 深煎り（JoyDrive Plus）",
+   "page_url": "https://gift-select.netlify.app/item/eb2302bc2f.html",
+   "rakuten_url": "https://item.rakuten.co.jp/joydriveplus/thailand_coffee100g",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjoydriveplus%2Fthailand_coffee100g",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "A5等級黒毛和牛 霜降り前バラブリスケ800g",
+   "page_url": "https://gift-select.netlify.app/item/09beea9c7d.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sai1210/kuroge-maebara800gift",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsai1210%2Fkuroge-maebara800gift",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "とらや 干支パッケージ小形羊羹14本入 EK14",
+   "page_url": "https://gift-select.netlify.app/item/67a83ee6a1.html",
+   "rakuten_url": "https://item.rakuten.co.jp/maruhiro-dep/428000g",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruhiro-dep%2F428000g",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "榮太樓總本鋪 ひとくち煉羊羹詰合せ 16本入 RY2",
+   "page_url": "https://gift-select.netlify.app/item/611fd00bdb.html",
+   "rakuten_url": "https://item.rakuten.co.jp/eitaro-souhonpo/8869116",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feitaro-souhonpo%2F8869116",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "小城羊羹 お試し12個入り",
+   "page_url": "https://gift-select.netlify.app/item/cfc9af2973.html",
+   "rakuten_url": "https://item.rakuten.co.jp/yamadarouho/041-1",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamadarouho%2F041-1",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ヒオリエ 日本製ホテルスタイルタオル ビッグフェイスタオル",
+   "page_url": "https://gift-select.netlify.app/item/b8610637e1.html",
+   "rakuten_url": "https://item.rakuten.co.jp/toucher-home/10000264",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoucher-home%2F10000264",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "タオル・日用品ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "貝印 関孫六 新春福袋 6点セット 2027",
+   "page_url": "https://gift-select.netlify.app/item/867887b618.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kai/ss0421",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkai%2Fss0421",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ばいせん工房 4か国飲み比べ福袋",
+   "page_url": "https://gift-select.netlify.app/item/8c72ae98f1.html",
+   "rakuten_url": "https://item.rakuten.co.jp/baisen-coffee/coffee-2999",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbaisen-coffee%2Fcoffee-2999",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "コーヒーシティ スペシャルティセット 300g",
+   "page_url": "https://gift-select.netlify.app/item/6cffdf3ad2.html",
+   "rakuten_url": "https://item.rakuten.co.jp/coffee-city/10000108",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoffee-city%2F10000108",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ノフェス ステーショナリー福袋 2025",
+   "page_url": "https://gift-select.netlify.app/item/c6437cec7b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/ftkstore/nofes-2025-fukubukuro",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fftkstore%2Fnofes-2025-fukubukuro",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "国産紅茶 2g×110P",
+   "page_url": "https://gift-select.netlify.app/item/802ff0d236.html",
+   "rakuten_url": "https://item.rakuten.co.jp/tea-agent/10000672",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftea-agent%2F10000672",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ジュエリープレート N-J115",
+   "page_url": "https://gift-select.netlify.app/item/1a9e0f73c5.html",
+   "rakuten_url": "https://item.rakuten.co.jp/tsunagu2017/a5lfmp2iznskwq3k7fkoh9b",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsunagu2017%2Fa5lfmp2iznskwq3k7fkoh9b",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "時計・小物ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "とろりんスープ 昆布と海藻 オートミールプラス 約50杯分",
+   "page_url": "https://gift-select.netlify.app/item/30975c79e1.html",
+   "rakuten_url": "https://item.rakuten.co.jp/konbu-genzouya/520065",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonbu-genzouya%2F520065",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "カフェインレスドリップコーヒー「デカフェ モカ」",
+   "page_url": "https://gift-select.netlify.app/item/1411182437.html",
+   "rakuten_url": "https://item.rakuten.co.jp/tsujimoto/dc-cm100p",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsujimoto%2Fdc-cm100p",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "アンリ・シャルパンティエ フィナンシェ詰め合わせ",
+   "page_url": "https://gift-select.netlify.app/item/ff46e42d4f.html",
+   "rakuten_url": "https://item.rakuten.co.jp/henri-charpentier/771748",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F771748",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "ザ・メープルマニア メープルギフト18個入",
+   "page_url": "https://gift-select.netlify.app/item/f3ca6fc9cc.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sucreyshop/tmm09201m",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucreyshop%2Ftmm09201m",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-08"
+  },
+  {
+   "name": "デロンギ エレッタ カプチーノ（全自動コーヒーマシン）",
+   "page_url": "https://gift-select.netlify.app/item/99dde0aca8.html",
+   "rakuten_url": "https://item.rakuten.co.jp/delonghi/0132215305",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0132215305",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-08"
+  }
+ ]
+}
