@@ -4,7 +4,7 @@
  "name": "ギフトセレクト 商品フィード",
  "url": "https://gift-select.netlify.app/feed/products.json",
  "dateModified": "2026-12-08",
- "numberOfItems": 107,
+ "numberOfItems": 158,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -1643,6 +1643,873 @@
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdelonghi%2F0132215305",
      "price": 159800,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 108,
+   "item": {
+    "@type": "Product",
+    "name": "かに福袋 生・ボイル・タラバガニから選べるカニしゃぶ（海鮮かに処）",
+    "url": "https://gift-select.netlify.app/item/6e53580e3b.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanidokoro%2F628",
+     "price": 8888,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 109,
+   "item": {
+    "@type": "Product",
+    "name": "おせち 2027 板前魂の花籠 和洋おせち 三段重（ソムリエ@ギフト）",
+    "url": "https://gift-select.netlify.app/item/cc51fcfa7b.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fosechi-115",
+     "price": 9780,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 110,
+   "item": {
+    "@type": "Product",
+    "name": "お歳暮 ギフト 霜降り特上ローススライス A5限定 黒毛和牛 すき焼き肉（良肉問屋）",
+    "url": "https://gift-select.netlify.app/item/6a7b81cf17.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkatumeshitei%2F10000059",
+     "price": 6980,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 111,
+   "item": {
+    "@type": "Product",
+    "name": "お歳暮 ハムギフト 詰め合わせ 煌彩 MV-507（ふれあいGift）",
+    "url": "https://gift-select.netlify.app/item/7a74dc37b3.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-fureaigift%2Fmarudai-mv-507ss",
+     "price": 3180,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 112,
+   "item": {
+    "@type": "Product",
+    "name": "選べるリンツ リンドール 大容量セット 450g（セレスト）",
+    "url": "https://gift-select.netlify.app/item/4261805b8c.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestshop%2F35613-1",
+     "price": 2890,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 113,
+   "item": {
+    "@type": "Product",
+    "name": "澤井珈琲 選べる 極上のコーヒー福袋 やくも",
+    "url": "https://gift-select.netlify.app/item/67d52c3a73.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2F483533",
+     "price": 4499,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 114,
+   "item": {
+    "@type": "Product",
+    "name": "無洗米 穂風 ほのか 10kg",
+    "url": "https://gift-select.netlify.app/item/7ab6bf8d66.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhseason%2Fmnhb005-2",
+     "price": 3990,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 115,
+   "item": {
+    "@type": "Product",
+    "name": "ザ・スウィーツ キャラメルサンドクッキー(20個) RSCS20",
+    "url": "https://gift-select.netlify.app/item/a0ffd16f89.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fthe-003",
+     "price": 3240,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 116,
+   "item": {
+    "@type": "Product",
+    "name": "お歳暮 ワッフル ケーキ 10種10個（R.L）",
+    "url": "https://gift-select.netlify.app/item/a5708e59bd.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frl-waffle%2Fw0010",
+     "price": 3000,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 117,
+   "item": {
+    "@type": "Product",
+    "name": "ルタオ LeTAO チーズケーキ ギフト 4号",
+    "url": "https://gift-select.netlify.app/item/9dc94e6694.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fletao%2Fr970",
+     "price": 3576,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 118,
+   "item": {
+    "@type": "Product",
+    "name": "財宝 プレミアムプリン 4個/6個",
+    "url": "https://gift-select.netlify.app/item/8e4740c368.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaiho%2F487-c1",
+     "price": 2880,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 119,
+   "item": {
+    "@type": "Product",
+    "name": "彩果の恵み チーズケーキ 詰め合わせ（Morin）",
+    "url": "https://gift-select.netlify.app/item/8c52cbf5db.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Fmorin-healthy-01",
+     "price": 3480,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 120,
+   "item": {
+    "@type": "Product",
+    "name": "会津ほまれ 純米大吟醸 飲み比べセット 720ml×2本",
+    "url": "https://gift-select.netlify.app/item/5a71489d27.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshunsake%2Fkiwami_wb720_set",
+     "price": 3750,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 121,
+   "item": {
+    "@type": "Product",
+    "name": "日本酒 飲み比べセット 新潟 久保田・越乃寒梅・八海山 5本セット",
+    "url": "https://gift-select.netlify.app/item/5511712baa.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fechigo%2F10002642",
+     "price": 3880,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 122,
+   "item": {
+    "@type": "Product",
+    "name": "國盛 大吟醸・純米吟醸 720ml 2本 飲み比べセット SA-H",
+    "url": "https://gift-select.netlify.app/item/a23101424b.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkunizakari%2F10000373",
+     "price": 3480,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 123,
+   "item": {
+    "@type": "Product",
+    "name": "甲羅組おせち「角鹿」6.5寸×3段 3〜4人前 盛り付け済み冷凍",
+    "url": "https://gift-select.netlify.app/item/13d145dd09.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F500007",
+     "price": 9980,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 124,
+   "item": {
+    "@type": "Product",
+    "name": "博多久松 三段重おせち『舞鶴』全37品 2〜3人前",
+    "url": "https://gift-select.netlify.app/item/2e5f52699e.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2F2011osechi_maizuru",
+     "price": 11900,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 125,
+   "item": {
+    "@type": "Product",
+    "name": "京都 閼伽井 監修 和洋おせち 吉松鶴 約2〜3人前 40品目 5.5寸 三段重",
+    "url": "https://gift-select.netlify.app/item/7c9865e6ff.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgochisoumarket%2F70893",
+     "price": 9800,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 126,
+   "item": {
+    "@type": "Product",
+    "name": "博多久松 二段重おせち『玄海』全25品 2人前",
+    "url": "https://gift-select.netlify.app/item/4e99ed2cf0.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2Fgenkai",
+     "price": 9940,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 127,
+   "item": {
+    "@type": "Product",
+    "name": "博多久松 三段重おせち『白鳥』全34品 3人前",
+    "url": "https://gift-select.netlify.app/item/632e4dc248.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2Fsr0062-00",
+     "price": 12440,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 128,
+   "item": {
+    "@type": "Product",
+    "name": "IFFA金賞 ハム詰め合わせ ロースハム約700g・ももハム約700g 手造りブロック",
+    "url": "https://gift-select.netlify.app/item/5b2a481c3c.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnikunoiijima%2Fiffaset2",
+     "price": 16580,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 129,
+   "item": {
+    "@type": "Product",
+    "name": "日本ハム 本格派 NH-32 ロースハムギフト",
+    "url": "https://gift-select.netlify.app/item/145f03ba63.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4902115610999",
+     "price": 2099,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 130,
+   "item": {
+    "@type": "Product",
+    "name": "伊藤ハム 伝承献呈 IGM-35",
+    "url": "https://gift-select.netlify.app/item/42dca6bff6.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsendo-ichiba%2F21-ito-igm-35",
+     "price": 2298,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 131,
+   "item": {
+    "@type": "Product",
+    "name": "日本ハム 本格派 NH-319 お歳暮ハム詰め合わせ",
+    "url": "https://gift-select.netlify.app/item/1894450ffb.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fnipponham_001",
+     "price": 2480,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 132,
+   "item": {
+    "@type": "Product",
+    "name": "伊藤ハム 伝承献呈 IGM-30",
+    "url": "https://gift-select.netlify.app/item/b7ca0abf65.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4901231533618",
+     "price": 2399,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 133,
+   "item": {
+    "@type": "Product",
+    "name": "日本ハム 本格派 NH-342",
+    "url": "https://gift-select.netlify.app/item/4a8171db8b.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fnipponham-046",
+     "price": 2199,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 134,
+   "item": {
+    "@type": "Product",
+    "name": "きらっとごはん 8年産米100％ 長期保存米 白米・無洗米・玄米 5kg〜",
+    "url": "https://gift-select.netlify.app/item/bdd03224ff.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F4562129938344-2",
+     "price": 2399,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 135,
+   "item": {
+    "@type": "Product",
+    "name": "鎌倉ハム富岡商会 KN-320T 特選ロースハム・直火焼やきぶた2本詰め 490g",
+    "url": "https://gift-select.netlify.app/item/f704ed2c40.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnhmk4186%2F901046083",
+     "price": 2592,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 136,
+   "item": {
+    "@type": "Product",
+    "name": "日本ハム 本格派 吟王ギフトセット FS-300",
+    "url": "https://gift-select.netlify.app/item/3e8375ac39.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcellar%2F950790",
+     "price": 2592,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 137,
+   "item": {
+    "@type": "Product",
+    "name": "香のか クリスマス 真っ黒 バスクチーズケーキ 4号 530g",
+    "url": "https://gift-select.netlify.app/item/3104cf1807.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanoka-cake%2Fbasque-cheesecake-f",
+     "price": 3480,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 138,
+   "item": {
+    "@type": "Product",
+    "name": "コーヒー豆 500g〜 4種ブレンド（GURAMU TOKYO）",
+    "url": "https://gift-select.netlify.app/item/866e0b036b.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkkbussan%2Fbib101",
+     "price": 1490,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 139,
+   "item": {
+    "@type": "Product",
+    "name": "果実をたのしむミルフィユ詰合せ（フランセ）",
+    "url": "https://gift-select.netlify.app/item/d40e231828.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucreyshop%2Ffr03206",
+     "price": 1620,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 140,
+   "item": {
+    "@type": "Product",
+    "name": "日本ハム 本格派 NH-337 ハムギフト",
+    "url": "https://gift-select.netlify.app/item/b59a46a990.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4902115611798",
+     "price": 2781,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 141,
+   "item": {
+    "@type": "Product",
+    "name": "かにみそ 特選 紅ズワイガニ カニ味噌 冷凍 1個あたり100g",
+    "url": "https://gift-select.netlify.app/item/f3a921355b.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkamasho%2F216035-111",
+     "price": 2640,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 142,
+   "item": {
+    "@type": "Product",
+    "name": "お歳暮 日本ハム 本格派ギフト NH-327",
+    "url": "https://gift-select.netlify.app/item/d5cc621791.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoel-deco%2Frt-3b",
+     "price": 2880,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 143,
+   "item": {
+    "@type": "Product",
+    "name": "お歳暮 伊藤ハム 伝承献呈 GM-300",
+    "url": "https://gift-select.netlify.app/item/53d8a4d577.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fito-002",
+     "price": 2680,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 144,
+   "item": {
+    "@type": "Product",
+    "name": "吉松鶴 約2〜3人前 40品目 京都 閼伽井監修 和洋おせち 5.5寸 三段重",
+    "url": "https://gift-select.netlify.app/item/35afc615fb.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanisho%2F70893",
+     "price": 9800,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 145,
+   "item": {
+    "@type": "Product",
+    "name": "小樽きたいち 海鮮おせち「秀峰」 8寸三段重 47品 4〜5人前",
+    "url": "https://gift-select.netlify.app/item/a464b2d906.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fotarukitaichi%2F970541",
+     "price": 16380,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 146,
+   "item": {
+    "@type": "Product",
+    "name": "京菜味のむら 本格京風おせち「華御所」 約七寸 三段重 40品目 3〜4人前",
+    "url": "https://gift-select.netlify.app/item/299a6be850.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyousaiminomura%2Fosechi-hanagosyo-6",
+     "price": 14800,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 147,
+   "item": {
+    "@type": "Product",
+    "name": "博多久松 和洋折衷本格料亭おせち『博多』 特大8寸三段重 50品 4〜5人前",
+    "url": "https://gift-select.netlify.app/item/e60d7b0aba.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2F2009hakata",
+     "price": 16500,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 148,
+   "item": {
+    "@type": "Product",
+    "name": "骨取り魚の飯田商店 骨取り魚詰め合わせ 5種10枚入",
+    "url": "https://gift-select.netlify.app/item/9069ac4504.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamagoiida%2F10000030",
+     "price": 4480,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 149,
+   "item": {
+    "@type": "Product",
+    "name": "秋田のお米 三信 国内産ブレンド米 ままけえ 精米 白米 10kg",
+    "url": "https://gift-select.netlify.app/item/a82d9ed3ea.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunshin-rice%2Fmamakee",
+     "price": 3400,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 150,
+   "item": {
+    "@type": "Product",
+    "name": "チモトコーヒー Medium Roast Blend ミディアムローストブレンド 400g×2袋",
+    "url": "https://gift-select.netlify.app/item/b61877a6b9.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchimoto-coffee%2F10000600",
+     "price": 2688,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 151,
+   "item": {
+    "@type": "Product",
+    "name": "情熱畑 名古屋街角喫茶珈琲 コーヒー豆 深煎り 500g",
+    "url": "https://gift-select.netlify.app/item/655be142f3.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyonetsubatake%2F60159-c1",
+     "price": 1680,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 152,
+   "item": {
+    "@type": "Product",
+    "name": "VIDYA インドネシア ロブスタ種AP-1 コーヒー豆 2kg 500g×4袋",
+    "url": "https://gift-select.netlify.app/item/64bea3b44f.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falphasynodia%2Fcoffee_indonesia_ap1_500gx4",
+     "price": 4968,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 153,
+   "item": {
+    "@type": "Product",
+    "name": "DripTrip コーヒー豆 2kg 20種×焙煎で120通り 自家焙煎 注文後焙煎",
+    "url": "https://gift-select.netlify.app/item/73f536975e.html",
+    "category": "コーヒー・お茶・お酒ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-2kg",
+     "price": 5540,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 154,
+   "item": {
+    "@type": "Product",
+    "name": "パティスリーLeitry 規格外チーズケーキ 5個入 3種のチーズを使用",
+    "url": "https://gift-select.netlify.app/item/149bdbc74c.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucarfood%2F0416",
+     "price": 1600,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 155,
+   "item": {
+    "@type": "Product",
+    "name": "チーズガーデン 御用邸チーズケーキ ホール",
+    "url": "https://gift-select.netlify.app/item/a0384fce42.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcheesegarden%2F02238",
+     "price": 2540,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 156,
+   "item": {
+    "@type": "Product",
+    "name": "するが ぱくっと！ちーず 10個セット スフレチーズケーキ",
+    "url": "https://gift-select.netlify.app/item/b31e113649.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsurugayaki%2Fchi01000",
+     "price": 2850,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 157,
+   "item": {
+    "@type": "Product",
+    "name": "ぶどうの樹 名もなきチーズケーキ 15cm",
+    "url": "https://gift-select.netlify.app/item/8d13e01621.html",
+    "category": "スイーツ・洋菓子ギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhalloday%2F10000989",
+     "price": 2600,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 158,
+   "item": {
+    "@type": "Product",
+    "name": "海の幸なのにYAMATO 訳あり 特大ボイル本ズワイ蟹脚 山盛り2kg（NET1.8kg）",
+    "url": "https://gift-select.netlify.app/item/40bc8a1ab0.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-09",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsfd-ymt%2Fzu-00007-1",
+     "price": 10800,
      "priceCurrency": "JPY"
     }
    }
@@ -4109,6 +4976,1179 @@
    "missing_reason": null,
    "category": "コーヒー・お茶・お酒ギフト",
    "updated": "2026-12-08"
+  },
+  {
+   "name": "かに福袋 生・ボイル・タラバガニから選べるカニしゃぶ（海鮮かに処）",
+   "page_url": "https://gift-select.netlify.app/item/6e53580e3b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kanidokoro/628",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanidokoro%2F628",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkanidokoro%252F628",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%258B%25E3%2581%25AB%25E7%25A6%258F%25E8%25A2%258B%2520%25E7%2594%259F%25E3%2583%25BB%25E3%2583%259C%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%25BB%25E3%2582%25BF%25E3%2583%25A9%25E3%2583%2590%25E3%2582%25AC%25E3%2583%258B%25E3%2581%258B%25E3%2582%2589%25E9%2581%25B8%25E3%2581%25B9%25E3%2582%258B%25E3%2582%25AB%25E3%2583%258B%25E3%2581%2597%25E3%2582%2583%25E3%2581%25B6%25EF%25BC%2588%25E6%25B5%25B7%25E9%25AE%25AE%25E3%2581%258B%25E3%2581%25AB%25E5%2587%25A6%25EF%25BC%2589",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanidokoro%2F628",
+   "price_jpy": 8888,
+   "price_label": "8,888円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "おせち 2027 板前魂の花籠 和洋おせち 三段重（ソムリエ@ギフト）",
+   "page_url": "https://gift-select.netlify.app/item/cc51fcfa7b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bellevie-harima/osechi-115",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fosechi-115",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbellevie-harima%252Fosechi-115",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%258A%25E3%2581%259B%25E3%2581%25A1%25202027%2520%25E6%259D%25BF%25E5%2589%258D%25E9%25AD%2582%25E3%2581%25AE%25E8%258A%25B1%25E7%25B1%25A0%2520%25E5%2592%258C%25E6%25B4%258B%25E3%2581%258A%25E3%2581%259B%25E3%2581%25A1%2520%25E4%25B8%2589%25E6%25AE%25B5%25E9%2587%258D%25EF%25BC%2588%25E3%2582%25BD%25E3%2583%25A0%25E3%2583%25AA%25E3%2582%25A8%2540%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588%25EF%25BC%2589",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fosechi-115",
+   "price_jpy": 9780,
+   "price_label": "9,780円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "お歳暮 ギフト 霜降り特上ローススライス A5限定 黒毛和牛 すき焼き肉（良肉問屋）",
+   "page_url": "https://gift-select.netlify.app/item/6a7b81cf17.html",
+   "rakuten_url": "https://item.rakuten.co.jp/katumeshitei/10000059",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkatumeshitei%2F10000059",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkatumeshitei%252F10000059",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%258A%25E6%25AD%25B3%25E6%259A%25AE%2520%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588%2520%25E9%259C%259C%25E9%2599%258D%25E3%2582%258A%25E7%2589%25B9%25E4%25B8%258A%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25B9%25E3%2582%25B9%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25B9%2520A5%25E9%2599%2590%25E5%25AE%259A%2520%25E9%25BB%2592%25E6%25AF%259B%25E5%2592%258C%25E7%2589%259B%2520%25E3%2581%2599%25E3%2581%258D%25E7%2584%25BC%25E3%2581%258D%25E8%2582%2589%25EF%25BC%2588%25E8%2589%25AF%25E8%2582%2589%25E5%2595%258F%25E5%25B1%258B%25EF%25BC%2589",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkatumeshitei%2F10000059",
+   "price_jpy": 6980,
+   "price_label": "6,980円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "お歳暮 ハムギフト 詰め合わせ 煌彩 MV-507（ふれあいGift）",
+   "page_url": "https://gift-select.netlify.app/item/7a74dc37b3.html",
+   "rakuten_url": "https://item.rakuten.co.jp/auc-fureaigift/marudai-mv-507ss",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-fureaigift%2Fmarudai-mv-507ss",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fauc-fureaigift%252Fmarudai-mv-507ss",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%258A%25E6%25AD%25B3%25E6%259A%25AE%2520%25E3%2583%258F%25E3%2583%25A0%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588%2520%25E8%25A9%25B0%25E3%2582%2581%25E5%2590%2588%25E3%2582%258F%25E3%2581%259B%2520%25E7%2585%258C%25E5%25BD%25A9%2520MV-507%25EF%25BC%2588%25E3%2581%25B5%25E3%2582%258C%25E3%2581%2582%25E3%2581%2584Gift%25EF%25BC%2589",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-fureaigift%2Fmarudai-mv-507ss",
+   "price_jpy": 3180,
+   "price_label": "3,180円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "選べるリンツ リンドール 大容量セット 450g（セレスト）",
+   "page_url": "https://gift-select.netlify.app/item/4261805b8c.html",
+   "rakuten_url": "https://item.rakuten.co.jp/cerestshop/35613-1",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestshop%2F35613-1",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fcerestshop%252F35613-1",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E9%2581%25B8%25E3%2581%25B9%25E3%2582%258B%25E3%2583%25AA%25E3%2583%25B3%25E3%2583%2584%2520%25E3%2583%25AA%25E3%2583%25B3%25E3%2583%2589%25E3%2583%25BC%25E3%2583%25AB%2520%25E5%25A4%25A7%25E5%25AE%25B9%25E9%2587%258F%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2520450g%25EF%25BC%2588%25E3%2582%25BB%25E3%2583%25AC%25E3%2582%25B9%25E3%2583%2588%25EF%25BC%2589",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestshop%2F35613-1",
+   "price_jpy": 2890,
+   "price_label": "2,890円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "澤井珈琲 選べる 極上のコーヒー福袋 やくも",
+   "page_url": "https://gift-select.netlify.app/item/67d52c3a73.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sawaicoffee-tea/483533",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2F483533",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fsawaicoffee-tea%252F483533",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%25BE%25A4%25E4%25BA%2595%25E7%258F%2588%25E7%2590%25B2%2520%25E9%2581%25B8%25E3%2581%25B9%25E3%2582%258B%2520%25E6%25A5%25B5%25E4%25B8%258A%25E3%2581%25AE%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E7%25A6%258F%25E8%25A2%258B%2520%25E3%2582%2584%25E3%2581%258F%25E3%2582%2582",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2F483533",
+   "price_jpy": 4499,
+   "price_label": "4,499円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "無洗米 穂風 ほのか 10kg",
+   "page_url": "https://gift-select.netlify.app/item/7ab6bf8d66.html",
+   "rakuten_url": "https://item.rakuten.co.jp/hseason/mnhb005-2",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhseason%2Fmnhb005-2",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fhseason%252Fmnhb005-2",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E7%2584%25A1%25E6%25B4%2597%25E7%25B1%25B3%2520%25E7%25A9%2582%25E9%25A2%25A8%2520%25E3%2581%25BB%25E3%2581%25AE%25E3%2581%258B%252010kg",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fhseason%2Fmnhb005-2",
+   "price_jpy": 3990,
+   "price_label": "3,990円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "ザ・スウィーツ キャラメルサンドクッキー(20個) RSCS20",
+   "page_url": "https://gift-select.netlify.app/item/a0ffd16f89.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bellevie-harima/the-003",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fthe-003",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbellevie-harima%252Fthe-003",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2582%25B6%25E3%2583%25BB%25E3%2582%25B9%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25BC%25E3%2583%2584%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%25A9%25E3%2583%25A1%25E3%2583%25AB%25E3%2582%25B5%25E3%2583%25B3%25E3%2583%2589%25E3%2582%25AF%25E3%2583%2583%25E3%2582%25AD%25E3%2583%25BC%252820%25E5%2580%258B%2529%2520RSCS20",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fthe-003",
+   "price_jpy": 3240,
+   "price_label": "3,240円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "お歳暮 ワッフル ケーキ 10種10個（R.L）",
+   "page_url": "https://gift-select.netlify.app/item/a5708e59bd.html",
+   "rakuten_url": "https://item.rakuten.co.jp/rl-waffle/w0010",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frl-waffle%2Fw0010",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Frl-waffle%252Fw0010",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%258A%25E6%25AD%25B3%25E6%259A%25AE%2520%25E3%2583%25AF%25E3%2583%2583%25E3%2583%2595%25E3%2583%25AB%2520%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25AD%252010%25E7%25A8%25AE10%25E5%2580%258B%25EF%25BC%2588R.L%25EF%25BC%2589",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Frl-waffle%2Fw0010",
+   "price_jpy": 3000,
+   "price_label": "3,000円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "ルタオ LeTAO チーズケーキ ギフト 4号",
+   "page_url": "https://gift-select.netlify.app/item/9dc94e6694.html",
+   "rakuten_url": "https://item.rakuten.co.jp/letao/r970",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fletao%2Fr970",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fletao%252Fr970",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%25AB%25E3%2582%25BF%25E3%2582%25AA%2520LeTAO%2520%25E3%2583%2581%25E3%2583%25BC%25E3%2582%25BA%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25AD%2520%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588%25204%25E5%258F%25B7",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fletao%2Fr970",
+   "price_jpy": 3576,
+   "price_label": "3,576円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "財宝 プレミアムプリン 4個/6個",
+   "page_url": "https://gift-select.netlify.app/item/8e4740c368.html",
+   "rakuten_url": "https://item.rakuten.co.jp/zaiho/487-c1",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaiho%2F487-c1",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fzaiho%252F487-c1",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E8%25B2%25A1%25E5%25AE%259D%2520%25E3%2583%2597%25E3%2583%25AC%25E3%2583%259F%25E3%2582%25A2%25E3%2583%25A0%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25204%25E5%2580%258B%252F6%25E5%2580%258B",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaiho%2F487-c1",
+   "price_jpy": 2880,
+   "price_label": "2,880円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "彩果の恵み チーズケーキ 詰め合わせ（Morin）",
+   "page_url": "https://gift-select.netlify.app/item/8c52cbf5db.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kasyou-morin/morin-healthy-01",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Fmorin-healthy-01",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkasyou-morin%252Fmorin-healthy-01",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%25BD%25A9%25E6%259E%259C%25E3%2581%25AE%25E6%2581%25B5%25E3%2581%25BF%2520%25E3%2583%2581%25E3%2583%25BC%25E3%2582%25BA%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25AD%2520%25E8%25A9%25B0%25E3%2582%2581%25E5%2590%2588%25E3%2582%258F%25E3%2581%259B%25EF%25BC%2588Morin%25EF%25BC%2589",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasyou-morin%2Fmorin-healthy-01",
+   "price_jpy": 3480,
+   "price_label": "3,480円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "会津ほまれ 純米大吟醸 飲み比べセット 720ml×2本",
+   "page_url": "https://gift-select.netlify.app/item/5a71489d27.html",
+   "rakuten_url": "https://item.rakuten.co.jp/shunsake/kiwami_wb720_set",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshunsake%2Fkiwami_wb720_set",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fshunsake%252Fkiwami_wb720_set",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E4%25BC%259A%25E6%25B4%25A5%25E3%2581%25BB%25E3%2581%25BE%25E3%2582%258C%2520%25E7%25B4%2594%25E7%25B1%25B3%25E5%25A4%25A7%25E5%2590%259F%25E9%2586%25B8%2520%25E9%25A3%25B2%25E3%2581%25BF%25E6%25AF%2594%25E3%2581%25B9%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2520720ml%25C3%25972%25E6%259C%25AC",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fshunsake%2Fkiwami_wb720_set",
+   "price_jpy": 3750,
+   "price_label": "3,750円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "日本酒 飲み比べセット 新潟 久保田・越乃寒梅・八海山 5本セット",
+   "page_url": "https://gift-select.netlify.app/item/5511712baa.html",
+   "rakuten_url": "https://item.rakuten.co.jp/echigo/10002642",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fechigo%2F10002642",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fechigo%252F10002642",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%2597%25A5%25E6%259C%25AC%25E9%2585%2592%2520%25E9%25A3%25B2%25E3%2581%25BF%25E6%25AF%2594%25E3%2581%25B9%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2520%25E6%2596%25B0%25E6%25BD%259F%2520%25E4%25B9%2585%25E4%25BF%259D%25E7%2594%25B0%25E3%2583%25BB%25E8%25B6%258A%25E4%25B9%2583%25E5%25AF%2592%25E6%25A2%2585%25E3%2583%25BB%25E5%2585%25AB%25E6%25B5%25B7%25E5%25B1%25B1%25205%25E6%259C%25AC%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fechigo%2F10002642",
+   "price_jpy": 3880,
+   "price_label": "3,880円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "國盛 大吟醸・純米吟醸 720ml 2本 飲み比べセット SA-H",
+   "page_url": "https://gift-select.netlify.app/item/a23101424b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kunizakari/10000373",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkunizakari%2F10000373",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkunizakari%252F10000373",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%259C%258B%25E7%259B%259B%2520%25E5%25A4%25A7%25E5%2590%259F%25E9%2586%25B8%25E3%2583%25BB%25E7%25B4%2594%25E7%25B1%25B3%25E5%2590%259F%25E9%2586%25B8%2520720ml%25202%25E6%259C%25AC%2520%25E9%25A3%25B2%25E3%2581%25BF%25E6%25AF%2594%25E3%2581%25B9%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2520SA-H",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkunizakari%2F10000373",
+   "price_jpy": 3480,
+   "price_label": "3,480円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "甲羅組おせち「角鹿」6.5寸×3段 3〜4人前 盛り付け済み冷凍",
+   "page_url": "https://gift-select.netlify.app/item/13d145dd09.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kouragumi/500007",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F500007",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkouragumi%252F500007",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E7%2594%25B2%25E7%25BE%2585%25E7%25B5%2584%25E3%2581%258A%25E3%2581%259B%25E3%2581%25A1%25E3%2580%258C%25E8%25A7%2592%25E9%25B9%25BF%25E3%2580%258D6.5%25E5%25AF%25B8%25C3%25973%25E6%25AE%25B5%25203%25E3%2580%259C4%25E4%25BA%25BA%25E5%2589%258D%2520%25E7%259B%259B%25E3%2582%258A%25E4%25BB%2598%25E3%2581%2591%25E6%25B8%2588%25E3%2581%25BF%25E5%2586%25B7%25E5%2587%258D",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkouragumi%2F500007",
+   "price_jpy": 9980,
+   "price_label": "9,980円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "博多久松 三段重おせち『舞鶴』全37品 2〜3人前",
+   "page_url": "https://gift-select.netlify.app/item/2e5f52699e.html",
+   "rakuten_url": "https://item.rakuten.co.jp/hisamatsu/2011osechi_maizuru",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2F2011osechi_maizuru",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fhisamatsu%252F2011osechi_maizuru",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%258D%259A%25E5%25A4%259A%25E4%25B9%2585%25E6%259D%25BE%2520%25E4%25B8%2589%25E6%25AE%25B5%25E9%2587%258D%25E3%2581%258A%25E3%2581%259B%25E3%2581%25A1%25E3%2580%258E%25E8%2588%259E%25E9%25B6%25B4%25E3%2580%258F%25E5%2585%25A837%25E5%2593%2581%25202%25E3%2580%259C3%25E4%25BA%25BA%25E5%2589%258D",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2F2011osechi_maizuru",
+   "price_jpy": 11900,
+   "price_label": "11,900円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "京都 閼伽井 監修 和洋おせち 吉松鶴 約2〜3人前 40品目 5.5寸 三段重",
+   "page_url": "https://gift-select.netlify.app/item/7c9865e6ff.html",
+   "rakuten_url": "https://item.rakuten.co.jp/gochisoumarket/70893",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgochisoumarket%2F70893",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fgochisoumarket%252F70893",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E4%25BA%25AC%25E9%2583%25BD%2520%25E9%2596%25BC%25E4%25BC%25BD%25E4%25BA%2595%2520%25E7%259B%25A3%25E4%25BF%25AE%2520%25E5%2592%258C%25E6%25B4%258B%25E3%2581%258A%25E3%2581%259B%25E3%2581%25A1%2520%25E5%2590%2589%25E6%259D%25BE%25E9%25B6%25B4%2520%25E7%25B4%25842%25E3%2580%259C3%25E4%25BA%25BA%25E5%2589%258D%252040%25E5%2593%2581%25E7%259B%25AE%25205.5%25E5%25AF%25B8%2520%25E4%25B8%2589%25E6%25AE%25B5%25E9%2587%258D",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fgochisoumarket%2F70893",
+   "price_jpy": 9800,
+   "price_label": "9,800円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "博多久松 二段重おせち『玄海』全25品 2人前",
+   "page_url": "https://gift-select.netlify.app/item/4e99ed2cf0.html",
+   "rakuten_url": "https://item.rakuten.co.jp/hisamatsu/genkai",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2Fgenkai",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fhisamatsu%252Fgenkai",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%258D%259A%25E5%25A4%259A%25E4%25B9%2585%25E6%259D%25BE%2520%25E4%25BA%258C%25E6%25AE%25B5%25E9%2587%258D%25E3%2581%258A%25E3%2581%259B%25E3%2581%25A1%25E3%2580%258E%25E7%258E%2584%25E6%25B5%25B7%25E3%2580%258F%25E5%2585%25A825%25E5%2593%2581%25202%25E4%25BA%25BA%25E5%2589%258D",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2Fgenkai",
+   "price_jpy": 9940,
+   "price_label": "9,940円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "博多久松 三段重おせち『白鳥』全34品 3人前",
+   "page_url": "https://gift-select.netlify.app/item/632e4dc248.html",
+   "rakuten_url": "https://item.rakuten.co.jp/hisamatsu/sr0062-00",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2Fsr0062-00",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fhisamatsu%252Fsr0062-00",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%258D%259A%25E5%25A4%259A%25E4%25B9%2585%25E6%259D%25BE%2520%25E4%25B8%2589%25E6%25AE%25B5%25E9%2587%258D%25E3%2581%258A%25E3%2581%259B%25E3%2581%25A1%25E3%2580%258E%25E7%2599%25BD%25E9%25B3%25A5%25E3%2580%258F%25E5%2585%25A834%25E5%2593%2581%25203%25E4%25BA%25BA%25E5%2589%258D",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2Fsr0062-00",
+   "price_jpy": 12440,
+   "price_label": "12,440円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "IFFA金賞 ハム詰め合わせ ロースハム約700g・ももハム約700g 手造りブロック",
+   "page_url": "https://gift-select.netlify.app/item/5b2a481c3c.html",
+   "rakuten_url": "https://item.rakuten.co.jp/nikunoiijima/iffaset2",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnikunoiijima%2Fiffaset2",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fnikunoiijima%252Fiffaset2",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DIFFA%25E9%2587%2591%25E8%25B3%259E%2520%25E3%2583%258F%25E3%2583%25A0%25E8%25A9%25B0%25E3%2582%2581%25E5%2590%2588%25E3%2582%258F%25E3%2581%259B%2520%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25B9%25E3%2583%258F%25E3%2583%25A0%25E7%25B4%2584700g%25E3%2583%25BB%25E3%2582%2582%25E3%2582%2582%25E3%2583%258F%25E3%2583%25A0%25E7%25B4%2584700g%2520%25E6%2589%258B%25E9%2580%25A0%25E3%2582%258A%25E3%2583%2596%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fnikunoiijima%2Fiffaset2",
+   "price_jpy": 16580,
+   "price_label": "16,580円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "日本ハム 本格派 NH-32 ロースハムギフト",
+   "page_url": "https://gift-select.netlify.app/item/145f03ba63.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bigbossshibazaki/4902115610999",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4902115610999",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbigbossshibazaki%252F4902115610999",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%2597%25A5%25E6%259C%25AC%25E3%2583%258F%25E3%2583%25A0%2520%25E6%259C%25AC%25E6%25A0%25BC%25E6%25B4%25BE%2520NH-32%2520%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25B9%25E3%2583%258F%25E3%2583%25A0%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4902115610999",
+   "price_jpy": 2099,
+   "price_label": "2,099円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "伊藤ハム 伝承献呈 IGM-35",
+   "page_url": "https://gift-select.netlify.app/item/42dca6bff6.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sendo-ichiba/21-ito-igm-35",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsendo-ichiba%2F21-ito-igm-35",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fsendo-ichiba%252F21-ito-igm-35",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E4%25BC%258A%25E8%2597%25A4%25E3%2583%258F%25E3%2583%25A0%2520%25E4%25BC%259D%25E6%2589%25BF%25E7%258C%25AE%25E5%2591%2588%2520IGM-35",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsendo-ichiba%2F21-ito-igm-35",
+   "price_jpy": 2298,
+   "price_label": "2,298円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "日本ハム 本格派 NH-319 お歳暮ハム詰め合わせ",
+   "page_url": "https://gift-select.netlify.app/item/1894450ffb.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bellevie-harima/nipponham_001",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fnipponham_001",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbellevie-harima%252Fnipponham_001",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%2597%25A5%25E6%259C%25AC%25E3%2583%258F%25E3%2583%25A0%2520%25E6%259C%25AC%25E6%25A0%25BC%25E6%25B4%25BE%2520NH-319%2520%25E3%2581%258A%25E6%25AD%25B3%25E6%259A%25AE%25E3%2583%258F%25E3%2583%25A0%25E8%25A9%25B0%25E3%2582%2581%25E5%2590%2588%25E3%2582%258F%25E3%2581%259B",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fnipponham_001",
+   "price_jpy": 2480,
+   "price_label": "2,480円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "伊藤ハム 伝承献呈 IGM-30",
+   "page_url": "https://gift-select.netlify.app/item/b7ca0abf65.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bigbossshibazaki/4901231533618",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4901231533618",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbigbossshibazaki%252F4901231533618",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E4%25BC%258A%25E8%2597%25A4%25E3%2583%258F%25E3%2583%25A0%2520%25E4%25BC%259D%25E6%2589%25BF%25E7%258C%25AE%25E5%2591%2588%2520IGM-30",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4901231533618",
+   "price_jpy": 2399,
+   "price_label": "2,399円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "日本ハム 本格派 NH-342",
+   "page_url": "https://gift-select.netlify.app/item/4a8171db8b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bellevie-harima/nipponham-046",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fnipponham-046",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbellevie-harima%252Fnipponham-046",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%2597%25A5%25E6%259C%25AC%25E3%2583%258F%25E3%2583%25A0%2520%25E6%259C%25AC%25E6%25A0%25BC%25E6%25B4%25BE%2520NH-342",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fnipponham-046",
+   "price_jpy": 2199,
+   "price_label": "2,199円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "きらっとごはん 8年産米100％ 長期保存米 白米・無洗米・玄米 5kg〜",
+   "page_url": "https://gift-select.netlify.app/item/bdd03224ff.html",
+   "rakuten_url": "https://item.rakuten.co.jp/jcrops/4562129938344-2",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F4562129938344-2",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fjcrops%252F4562129938344-2",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%258D%25E3%2582%2589%25E3%2581%25A3%25E3%2581%25A8%25E3%2581%2594%25E3%2581%25AF%25E3%2582%2593%25208%25E5%25B9%25B4%25E7%2594%25A3%25E7%25B1%25B3100%25EF%25BC%2585%2520%25E9%2595%25B7%25E6%259C%259F%25E4%25BF%259D%25E5%25AD%2598%25E7%25B1%25B3%2520%25E7%2599%25BD%25E7%25B1%25B3%25E3%2583%25BB%25E7%2584%25A1%25E6%25B4%2597%25E7%25B1%25B3%25E3%2583%25BB%25E7%258E%2584%25E7%25B1%25B3%25205kg%25E3%2580%259C",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F4562129938344-2",
+   "price_jpy": 2399,
+   "price_label": "2,399円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "鎌倉ハム富岡商会 KN-320T 特選ロースハム・直火焼やきぶた2本詰め 490g",
+   "page_url": "https://gift-select.netlify.app/item/f704ed2c40.html",
+   "rakuten_url": "https://item.rakuten.co.jp/nhmk4186/901046083",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnhmk4186%2F901046083",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fnhmk4186%252F901046083",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E9%258E%258C%25E5%2580%2589%25E3%2583%258F%25E3%2583%25A0%25E5%25AF%258C%25E5%25B2%25A1%25E5%2595%2586%25E4%25BC%259A%2520KN-320T%2520%25E7%2589%25B9%25E9%2581%25B8%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25B9%25E3%2583%258F%25E3%2583%25A0%25E3%2583%25BB%25E7%259B%25B4%25E7%2581%25AB%25E7%2584%25BC%25E3%2582%2584%25E3%2581%258D%25E3%2581%25B6%25E3%2581%259F2%25E6%259C%25AC%25E8%25A9%25B0%25E3%2582%2581%2520490g",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fnhmk4186%2F901046083",
+   "price_jpy": 2592,
+   "price_label": "2,592円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "日本ハム 本格派 吟王ギフトセット FS-300",
+   "page_url": "https://gift-select.netlify.app/item/3e8375ac39.html",
+   "rakuten_url": "https://item.rakuten.co.jp/cellar/950790",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcellar%2F950790",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fcellar%252F950790",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%2597%25A5%25E6%259C%25AC%25E3%2583%258F%25E3%2583%25A0%2520%25E6%259C%25AC%25E6%25A0%25BC%25E6%25B4%25BE%2520%25E5%2590%259F%25E7%258E%258B%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2520FS-300",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcellar%2F950790",
+   "price_jpy": 2592,
+   "price_label": "2,592円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "香のか クリスマス 真っ黒 バスクチーズケーキ 4号 530g",
+   "page_url": "https://gift-select.netlify.app/item/3104cf1807.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kanoka-cake/basque-cheesecake-f",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanoka-cake%2Fbasque-cheesecake-f",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkanoka-cake%252Fbasque-cheesecake-f",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E9%25A6%2599%25E3%2581%25AE%25E3%2581%258B%2520%25E3%2582%25AF%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%259E%25E3%2582%25B9%2520%25E7%259C%259F%25E3%2581%25A3%25E9%25BB%2592%2520%25E3%2583%2590%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%2581%25E3%2583%25BC%25E3%2582%25BA%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25AD%25204%25E5%258F%25B7%2520530g",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanoka-cake%2Fbasque-cheesecake-f",
+   "price_jpy": 3480,
+   "price_label": "3,480円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "コーヒー豆 500g〜 4種ブレンド（GURAMU TOKYO）",
+   "page_url": "https://gift-select.netlify.app/item/866e0b036b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kkbussan/bib101",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkkbussan%2Fbib101",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkkbussan%252Fbib101",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%2520500g%25E3%2580%259C%25204%25E7%25A8%25AE%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2589%25EF%25BC%2588GURAMU%2520TOKYO%25EF%25BC%2589",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkkbussan%2Fbib101",
+   "price_jpy": 1490,
+   "price_label": "1,490円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "果実をたのしむミルフィユ詰合せ（フランセ）",
+   "page_url": "https://gift-select.netlify.app/item/d40e231828.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sucreyshop/fr03206",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucreyshop%2Ffr03206",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fsucreyshop%252Ffr03206",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%259E%259C%25E5%25AE%259F%25E3%2582%2592%25E3%2581%259F%25E3%2581%25AE%25E3%2581%2597%25E3%2582%2580%25E3%2583%259F%25E3%2583%25AB%25E3%2583%2595%25E3%2582%25A3%25E3%2583%25A6%25E8%25A9%25B0%25E5%2590%2588%25E3%2581%259B%25EF%25BC%2588%25E3%2583%2595%25E3%2583%25A9%25E3%2583%25B3%25E3%2582%25BB%25EF%25BC%2589",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucreyshop%2Ffr03206",
+   "price_jpy": 1620,
+   "price_label": "1,620円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "日本ハム 本格派 NH-337 ハムギフト",
+   "page_url": "https://gift-select.netlify.app/item/b59a46a990.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bigbossshibazaki/4902115611798",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4902115611798",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbigbossshibazaki%252F4902115611798",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%2597%25A5%25E6%259C%25AC%25E3%2583%258F%25E3%2583%25A0%2520%25E6%259C%25AC%25E6%25A0%25BC%25E6%25B4%25BE%2520NH-337%2520%25E3%2583%258F%25E3%2583%25A0%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbigbossshibazaki%2F4902115611798",
+   "price_jpy": 2781,
+   "price_label": "2,781円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "かにみそ 特選 紅ズワイガニ カニ味噌 冷凍 1個あたり100g",
+   "page_url": "https://gift-select.netlify.app/item/f3a921355b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kamasho/216035-111",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkamasho%2F216035-111",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkamasho%252F216035-111",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%258B%25E3%2581%25AB%25E3%2581%25BF%25E3%2581%259D%2520%25E7%2589%25B9%25E9%2581%25B8%2520%25E7%25B4%2585%25E3%2582%25BA%25E3%2583%25AF%25E3%2582%25A4%25E3%2582%25AC%25E3%2583%258B%2520%25E3%2582%25AB%25E3%2583%258B%25E5%2591%25B3%25E5%2599%258C%2520%25E5%2586%25B7%25E5%2587%258D%25201%25E5%2580%258B%25E3%2581%2582%25E3%2581%259F%25E3%2582%258A100g",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkamasho%2F216035-111",
+   "price_jpy": 2640,
+   "price_label": "2,640円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "お歳暮 日本ハム 本格派ギフト NH-327",
+   "page_url": "https://gift-select.netlify.app/item/d5cc621791.html",
+   "rakuten_url": "https://item.rakuten.co.jp/noel-deco/rt-3b",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoel-deco%2Frt-3b",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fnoel-deco%252Frt-3b",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%258A%25E6%25AD%25B3%25E6%259A%25AE%2520%25E6%2597%25A5%25E6%259C%25AC%25E3%2583%258F%25E3%2583%25A0%2520%25E6%259C%25AC%25E6%25A0%25BC%25E6%25B4%25BE%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588%2520NH-327",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoel-deco%2Frt-3b",
+   "price_jpy": 2880,
+   "price_label": "2,880円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "お歳暮 伊藤ハム 伝承献呈 GM-300",
+   "page_url": "https://gift-select.netlify.app/item/53d8a4d577.html",
+   "rakuten_url": "https://item.rakuten.co.jp/bellevie-harima/ito-002",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fito-002",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbellevie-harima%252Fito-002",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%258A%25E6%25AD%25B3%25E6%259A%25AE%2520%25E4%25BC%258A%25E8%2597%25A4%25E3%2583%258F%25E3%2583%25A0%2520%25E4%25BC%259D%25E6%2589%25BF%25E7%258C%25AE%25E5%2591%2588%2520GM-300",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fito-002",
+   "price_jpy": 2680,
+   "price_label": "2,680円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "吉松鶴 約2〜3人前 40品目 京都 閼伽井監修 和洋おせち 5.5寸 三段重",
+   "page_url": "https://gift-select.netlify.app/item/35afc615fb.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kanisho/70893",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanisho%2F70893",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkanisho%252F70893",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%2590%2589%25E6%259D%25BE%25E9%25B6%25B4%2520%25E7%25B4%25842%25E3%2580%259C3%25E4%25BA%25BA%25E5%2589%258D%252040%25E5%2593%2581%25E7%259B%25AE%2520%25E4%25BA%25AC%25E9%2583%25BD%2520%25E9%2596%25BC%25E4%25BC%25BD%25E4%25BA%2595%25E7%259B%25A3%25E4%25BF%25AE%2520%25E5%2592%258C%25E6%25B4%258B%25E3%2581%258A%25E3%2581%259B%25E3%2581%25A1%25205.5%25E5%25AF%25B8%2520%25E4%25B8%2589%25E6%25AE%25B5%25E9%2587%258D",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanisho%2F70893",
+   "price_jpy": 9800,
+   "price_label": "9,800円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "小樽きたいち 海鮮おせち「秀峰」 8寸三段重 47品 4〜5人前",
+   "page_url": "https://gift-select.netlify.app/item/a464b2d906.html",
+   "rakuten_url": "https://item.rakuten.co.jp/otarukitaichi/970541",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fotarukitaichi%2F970541",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fotarukitaichi%252F970541",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%25B0%258F%25E6%25A8%25BD%25E3%2581%258D%25E3%2581%259F%25E3%2581%2584%25E3%2581%25A1%2520%25E6%25B5%25B7%25E9%25AE%25AE%25E3%2581%258A%25E3%2581%259B%25E3%2581%25A1%25E3%2580%258C%25E7%25A7%2580%25E5%25B3%25B0%25E3%2580%258D%25208%25E5%25AF%25B8%25E4%25B8%2589%25E6%25AE%25B5%25E9%2587%258D%252047%25E5%2593%2581%25204%25E3%2580%259C5%25E4%25BA%25BA%25E5%2589%258D",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fotarukitaichi%2F970541",
+   "price_jpy": 16380,
+   "price_label": "16,380円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "京菜味のむら 本格京風おせち「華御所」 約七寸 三段重 40品目 3〜4人前",
+   "page_url": "https://gift-select.netlify.app/item/299a6be850.html",
+   "rakuten_url": "https://item.rakuten.co.jp/kyousaiminomura/osechi-hanagosyo-6",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyousaiminomura%2Fosechi-hanagosyo-6",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkyousaiminomura%252Fosechi-hanagosyo-6",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E4%25BA%25AC%25E8%258F%259C%25E5%2591%25B3%25E3%2581%25AE%25E3%2582%2580%25E3%2582%2589%2520%25E6%259C%25AC%25E6%25A0%25BC%25E4%25BA%25AC%25E9%25A2%25A8%25E3%2581%258A%25E3%2581%259B%25E3%2581%25A1%25E3%2580%258C%25E8%258F%25AF%25E5%25BE%25A1%25E6%2589%2580%25E3%2580%258D%2520%25E7%25B4%2584%25E4%25B8%2583%25E5%25AF%25B8%2520%25E4%25B8%2589%25E6%25AE%25B5%25E9%2587%258D%252040%25E5%2593%2581%25E7%259B%25AE%25203%25E3%2580%259C4%25E4%25BA%25BA%25E5%2589%258D",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyousaiminomura%2Fosechi-hanagosyo-6",
+   "price_jpy": 14800,
+   "price_label": "14,800円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "博多久松 和洋折衷本格料亭おせち『博多』 特大8寸三段重 50品 4〜5人前",
+   "page_url": "https://gift-select.netlify.app/item/e60d7b0aba.html",
+   "rakuten_url": "https://item.rakuten.co.jp/hisamatsu/2009hakata",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2F2009hakata",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fhisamatsu%252F2009hakata",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%258D%259A%25E5%25A4%259A%25E4%25B9%2585%25E6%259D%25BE%2520%25E5%2592%258C%25E6%25B4%258B%25E6%258A%2598%25E8%25A1%25B7%25E6%259C%25AC%25E6%25A0%25BC%25E6%2596%2599%25E4%25BA%25AD%25E3%2581%258A%25E3%2581%259B%25E3%2581%25A1%25E3%2580%258E%25E5%258D%259A%25E5%25A4%259A%25E3%2580%258F%2520%25E7%2589%25B9%25E5%25A4%25A78%25E5%25AF%25B8%25E4%25B8%2589%25E6%25AE%25B5%25E9%2587%258D%252050%25E5%2593%2581%25204%25E3%2580%259C5%25E4%25BA%25BA%25E5%2589%258D",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fhisamatsu%2F2009hakata",
+   "price_jpy": 16500,
+   "price_label": "16,500円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "骨取り魚の飯田商店 骨取り魚詰め合わせ 5種10枚入",
+   "page_url": "https://gift-select.netlify.app/item/9069ac4504.html",
+   "rakuten_url": "https://item.rakuten.co.jp/yamagoiida/10000030",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamagoiida%2F10000030",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fyamagoiida%252F10000030",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E9%25AA%25A8%25E5%258F%2596%25E3%2582%258A%25E9%25AD%259A%25E3%2581%25AE%25E9%25A3%25AF%25E7%2594%25B0%25E5%2595%2586%25E5%25BA%2597%2520%25E9%25AA%25A8%25E5%258F%2596%25E3%2582%258A%25E9%25AD%259A%25E8%25A9%25B0%25E3%2582%2581%25E5%2590%2588%25E3%2582%258F%25E3%2581%259B%25205%25E7%25A8%25AE10%25E6%259E%259A%25E5%2585%25A5",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamagoiida%2F10000030",
+   "price_jpy": 4480,
+   "price_label": "4,480円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "秋田のお米 三信 国内産ブレンド米 ままけえ 精米 白米 10kg",
+   "page_url": "https://gift-select.netlify.app/item/a82d9ed3ea.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sunshin-rice/mamakee",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunshin-rice%2Fmamakee",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fsunshin-rice%252Fmamakee",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E7%25A7%258B%25E7%2594%25B0%25E3%2581%25AE%25E3%2581%258A%25E7%25B1%25B3%2520%25E4%25B8%2589%25E4%25BF%25A1%2520%25E5%259B%25BD%25E5%2586%2585%25E7%2594%25A3%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2589%25E7%25B1%25B3%2520%25E3%2581%25BE%25E3%2581%25BE%25E3%2581%2591%25E3%2581%2588%2520%25E7%25B2%25BE%25E7%25B1%25B3%2520%25E7%2599%25BD%25E7%25B1%25B3%252010kg",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsunshin-rice%2Fmamakee",
+   "price_jpy": 3400,
+   "price_label": "3,400円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "チモトコーヒー Medium Roast Blend ミディアムローストブレンド 400g×2袋",
+   "page_url": "https://gift-select.netlify.app/item/b61877a6b9.html",
+   "rakuten_url": "https://item.rakuten.co.jp/chimoto-coffee/10000600",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchimoto-coffee%2F10000600",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fchimoto-coffee%252F10000600",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%2581%25E3%2583%25A2%25E3%2583%2588%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%2520Medium%2520Roast%2520Blend%2520%25E3%2583%259F%25E3%2583%2587%25E3%2582%25A3%25E3%2582%25A2%25E3%2583%25A0%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2596%25E3%2583%25AC%25E3%2583%25B3%25E3%2583%2589%2520400g%25C3%25972%25E8%25A2%258B",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fchimoto-coffee%2F10000600",
+   "price_jpy": 2688,
+   "price_label": "2,688円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "情熱畑 名古屋街角喫茶珈琲 コーヒー豆 深煎り 500g",
+   "page_url": "https://gift-select.netlify.app/item/655be142f3.html",
+   "rakuten_url": "https://item.rakuten.co.jp/jyonetsubatake/60159-c1",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyonetsubatake%2F60159-c1",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fjyonetsubatake%252F60159-c1",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%2583%2585%25E7%2586%25B1%25E7%2595%2591%2520%25E5%2590%258D%25E5%258F%25A4%25E5%25B1%258B%25E8%25A1%2597%25E8%25A7%2592%25E5%2596%25AB%25E8%258C%25B6%25E7%258F%2588%25E7%2590%25B2%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%2520%25E6%25B7%25B1%25E7%2585%258E%25E3%2582%258A%2520500g",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyonetsubatake%2F60159-c1",
+   "price_jpy": 1680,
+   "price_label": "1,680円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "VIDYA インドネシア ロブスタ種AP-1 コーヒー豆 2kg 500g×4袋",
+   "page_url": "https://gift-select.netlify.app/item/64bea3b44f.html",
+   "rakuten_url": "https://item.rakuten.co.jp/alphasynodia/coffee_indonesia_ap1_500gx4",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falphasynodia%2Fcoffee_indonesia_ap1_500gx4",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Falphasynodia%252Fcoffee_indonesia_ap1_500gx4",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DVIDYA%2520%25E3%2582%25A4%25E3%2583%25B3%25E3%2583%2589%25E3%2583%258D%25E3%2582%25B7%25E3%2582%25A2%2520%25E3%2583%25AD%25E3%2583%2596%25E3%2582%25B9%25E3%2582%25BF%25E7%25A8%25AEAP-1%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%25202kg%2520500g%25C3%25974%25E8%25A2%258B",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Falphasynodia%2Fcoffee_indonesia_ap1_500gx4",
+   "price_jpy": 4968,
+   "price_label": "4,968円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "DripTrip コーヒー豆 2kg 20種×焙煎で120通り 自家焙煎 注文後焙煎",
+   "page_url": "https://gift-select.netlify.app/item/73f536975e.html",
+   "rakuten_url": "https://item.rakuten.co.jp/daisen-coffee/coffee-2kg",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-2kg",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fdaisen-coffee%252Fcoffee-2kg",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3DDripTrip%2520%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2592%25E3%2583%25BC%25E8%25B1%2586%25202kg%252020%25E7%25A8%25AE%25C3%2597%25E7%2584%2599%25E7%2585%258E%25E3%2581%25A7120%25E9%2580%259A%25E3%2582%258A%2520%25E8%2587%25AA%25E5%25AE%25B6%25E7%2584%2599%25E7%2585%258E%2520%25E6%25B3%25A8%25E6%2596%2587%25E5%25BE%258C%25E7%2584%2599%25E7%2585%258E",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-2kg",
+   "price_jpy": 5540,
+   "price_label": "5,540円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "パティスリーLeitry 規格外チーズケーキ 5個入 3種のチーズを使用",
+   "page_url": "https://gift-select.netlify.app/item/149bdbc74c.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sucarfood/0416",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucarfood%2F0416",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fsucarfood%252F0416",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%2591%25E3%2583%2586%25E3%2582%25A3%25E3%2582%25B9%25E3%2583%25AA%25E3%2583%25BCLeitry%2520%25E8%25A6%258F%25E6%25A0%25BC%25E5%25A4%2596%25E3%2583%2581%25E3%2583%25BC%25E3%2582%25BA%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25AD%25205%25E5%2580%258B%25E5%2585%25A5%25203%25E7%25A8%25AE%25E3%2581%25AE%25E3%2583%2581%25E3%2583%25BC%25E3%2582%25BA%25E3%2582%2592%25E4%25BD%25BF%25E7%2594%25A8",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsucarfood%2F0416",
+   "price_jpy": 1600,
+   "price_label": "1,600円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "チーズガーデン 御用邸チーズケーキ ホール",
+   "page_url": "https://gift-select.netlify.app/item/a0384fce42.html",
+   "rakuten_url": "https://item.rakuten.co.jp/cheesegarden/02238",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcheesegarden%2F02238",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fcheesegarden%252F02238",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%2581%25E3%2583%25BC%25E3%2582%25BA%25E3%2582%25AC%25E3%2583%25BC%25E3%2583%2587%25E3%2583%25B3%2520%25E5%25BE%25A1%25E7%2594%25A8%25E9%2582%25B8%25E3%2583%2581%25E3%2583%25BC%25E3%2582%25BA%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25AD%2520%25E3%2583%259B%25E3%2583%25BC%25E3%2583%25AB",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcheesegarden%2F02238",
+   "price_jpy": 2540,
+   "price_label": "2,540円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "するが ぱくっと！ちーず 10個セット スフレチーズケーキ",
+   "page_url": "https://gift-select.netlify.app/item/b31e113649.html",
+   "rakuten_url": "https://item.rakuten.co.jp/surugayaki/chi01000",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsurugayaki%2Fchi01000",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fsurugayaki%252Fchi01000",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%2599%25E3%2582%258B%25E3%2581%258C%2520%25E3%2581%25B1%25E3%2581%258F%25E3%2581%25A3%25E3%2581%25A8%25EF%25BC%2581%25E3%2581%25A1%25E3%2583%25BC%25E3%2581%259A%252010%25E5%2580%258B%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2520%25E3%2582%25B9%25E3%2583%2595%25E3%2583%25AC%25E3%2583%2581%25E3%2583%25BC%25E3%2582%25BA%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25AD",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsurugayaki%2Fchi01000",
+   "price_jpy": 2850,
+   "price_label": "2,850円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "ぶどうの樹 名もなきチーズケーキ 15cm",
+   "page_url": "https://gift-select.netlify.app/item/8d13e01621.html",
+   "rakuten_url": "https://item.rakuten.co.jp/halloday/10000989",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhalloday%2F10000989",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fhalloday%252F10000989",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%25B6%25E3%2581%25A9%25E3%2581%2586%25E3%2581%25AE%25E6%25A8%25B9%2520%25E5%2590%258D%25E3%2582%2582%25E3%2581%25AA%25E3%2581%258D%25E3%2583%2581%25E3%2583%25BC%25E3%2582%25BA%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25AD%252015cm",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fhalloday%2F10000989",
+   "price_jpy": 2600,
+   "price_label": "2,600円〜",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-09"
+  },
+  {
+   "name": "海の幸なのにYAMATO 訳あり 特大ボイル本ズワイ蟹脚 山盛り2kg（NET1.8kg）",
+   "page_url": "https://gift-select.netlify.app/item/40bc8a1ab0.html",
+   "rakuten_url": "https://item.rakuten.co.jp/sfd-ymt/zu-00007-1",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsfd-ymt%2Fzu-00007-1",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fsfd-ymt%252Fzu-00007-1",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%25B5%25B7%25E3%2581%25AE%25E5%25B9%25B8%25E3%2581%25AA%25E3%2581%25AE%25E3%2581%25ABYAMATO%2520%25E8%25A8%25B3%25E3%2581%2582%25E3%2582%258A%2520%25E7%2589%25B9%25E5%25A4%25A7%25E3%2583%259C%25E3%2582%25A4%25E3%2583%25AB%25E6%259C%25AC%25E3%2582%25BA%25E3%2583%25AF%25E3%2582%25A4%25E8%259F%25B9%25E8%2584%259A%2520%25E5%25B1%25B1%25E7%259B%259B%25E3%2582%258A2kg%25EF%25BC%2588NET1.8kg%25EF%25BC%2589",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsfd-ymt%2Fzu-00007-1",
+   "price_jpy": 10800,
+   "price_label": "10,800円",
+   "price_checked": "2026-12-09",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-09"
   }
  ]
 }
