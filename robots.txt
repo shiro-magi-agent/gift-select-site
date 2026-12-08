@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://gift-select.netlify.app/sitemap.xml
+Sitemap: https://shiro-magi-agent.github.io/gift-select-site/sitemap-pages.xml
