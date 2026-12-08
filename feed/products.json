@@ -3680,15 +3680,18 @@
    "price_jpy": 4752,
    "price_label": "4,752円（送料無料）",
    "price_checked": "2026-12-07",
-   "shipping_jpy": 0,
-   "shipping_note": "送料無料",
-   "total_price_jpy": 4752,
+   "shipping_jpy": null,
+   "shipping_note": "送料無料。北海道・中国・四国・九州は+440円、沖縄は+1,100円",
+   "total_price_jpy": null,
    "stock": "unknown",
    "evidence": {
-    "source": "楽天市場の当該商品ページ掲載価格を2026-12-07に検索経由で確認（とらや小形羊羹14本入 K14 の標準価格とも一致）",
+    "source": "楽天市場の当該商品ページ掲載価格を2026-12-07に検索経由で確認（とらや小形羊羹14本入 K14 の標準価格とも一致）。送料無料の地域加算（北海道・中国・四国・九州+440円、沖縄+1,100円）は2026-12-09に商品ページの店舗案内で再確認",
     "checked_at": "2026-12-07"
    },
-   "missing_reason": null,
+   "missing_reason": {
+    "shipping_jpy": "destination_required",
+    "total_price_jpy": "destination_required"
+   },
    "category": "スイーツ・洋菓子ギフト",
    "updated": "2026-12-07"
   },
