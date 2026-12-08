@@ -294,7 +294,9 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1129saisonb%2Fa5k0004",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 4980,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -892,7 +894,9 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjapangift%2Fnh-nst-30",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 2798,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -924,7 +928,9 @@
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finageya320%2F32001",
-     "availability": "https://schema.org/InStock"
+     "availability": "https://schema.org/InStock",
+     "price": 2808,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -1930,9 +1936,9 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252F1129saisonb%252Fa5k0004",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%259C%2580%25E9%25AB%2598%25E7%25B4%259A%2520%25E9%25BB%2592%25E6%25AF%259B%25E5%2592%258C%25E7%2589%259B%2520A5%25E7%25AD%2589%25E7%25B4%259A%2520%25E9%259C%259C%25E9%2599%258D%25E3%2582%258A%2520%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25B7%25E3%2582%25BF%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25B9%2520%25E3%2582%25B9%25E3%2583%25A9%25E3%2582%25A4%25E3%2582%25B9",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2F1129saisonb%2Fa5k0004",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 4980,
+   "price_label": "4,980円〜",
+   "price_checked": "2026-12-08",
    "category": "食品・グルメギフト",
    "updated": "2026-12-08"
   },
@@ -2448,9 +2454,9 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fjapangift%252Fnh-nst-30",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%2597%25A5%25E6%259C%25AC%25E3%2583%258F%25E3%2583%25A0%25E6%259C%25AC%25E6%25A0%25BC%25E6%25B4%25BE%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588NH-349",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fjapangift%2Fnh-nst-30",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 2798,
+   "price_label": "2,798円",
+   "price_checked": "2026-12-08",
    "category": "食品・グルメギフト",
    "updated": "2026-12-08"
   },
@@ -2476,9 +2482,9 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finageya320%252F32001",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%2597%25A5%25E6%259C%25AC%25E3%2583%258F%25E3%2583%25A0%25E6%259C%25AC%25E6%25A0%25BC%25E6%25B4%25BE%25E3%2582%25AE%25E3%2583%2595%25E3%2583%2588NH-435",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Finageya320%2F32001",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 2808,
+   "price_label": "2,808円",
+   "price_checked": "2026-12-08",
    "category": "食品・グルメギフト",
    "updated": "2026-12-08"
   },
