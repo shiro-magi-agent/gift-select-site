@@ -4,7 +4,7 @@
 
 - サイトURL: https://gift-select.netlify.app/index.html
 - 商品数: 158件
-- 最終更新: 2026-12-08
+- 最終更新: 2026-12-09
 
 ## カテゴリ別ページ
 - [スイーツ・洋菓子ギフト](https://gift-select.netlify.app/category/sweets.html)（47件）
