@@ -3,12 +3,12 @@
 > 楽天市場のギフト商品を、用途別（誕生日・内祝い・お中元お歳暮・母の日父の日・敬老の日・クリスマス）と価格帯別に比較・ランキングで紹介するギフト特化ガイドです。
 
 - サイトURL: https://gift-select.netlify.app/index.html
-- 商品数: 204件
-- 最終更新: 2026-12-10
+- 商品数: 205件
+- 最終更新: 2026-12-11
 
 ## カテゴリ別ページ
 - [スイーツ・洋菓子ギフト](https://gift-select.netlify.app/category/sweets.html)（52件）
-- [食品・グルメギフト](https://gift-select.netlify.app/category/gourmet.html)（79件）
+- [食品・グルメギフト](https://gift-select.netlify.app/category/gourmet.html)（80件）
 - [コーヒー・お茶・お酒ギフト](https://gift-select.netlify.app/category/drink.html)（42件）
 - [タオル・日用品ギフト](https://gift-select.netlify.app/category/towel.html)（6件）
 - [フラワー・グリーンギフト](https://gift-select.netlify.app/category/flower.html)（12件）
@@ -16,9 +16,9 @@
 
 ## 用途別ページ
 - [誕生日ギフト](https://gift-select.netlify.app/use/birthday.html)（119件）
-- [内祝い・お返しギフト](https://gift-select.netlify.app/use/uchiwai.html)（174件）
-- [お中元・お歳暮ギフト](https://gift-select.netlify.app/use/season.html)（173件）
-- [母の日・父の日ギフト](https://gift-select.netlify.app/use/parents.html)（191件）
+- [内祝い・お返しギフト](https://gift-select.netlify.app/use/uchiwai.html)（175件）
+- [お中元・お歳暮ギフト](https://gift-select.netlify.app/use/season.html)（174件）
+- [母の日・父の日ギフト](https://gift-select.netlify.app/use/parents.html)（192件）
 - [敬老の日ギフト](https://gift-select.netlify.app/use/keiro.html)（71件）
 - [クリスマスギフト](https://gift-select.netlify.app/use/christmas.html)（18件）
 
@@ -26,6 +26,7 @@
 - [内祝い おすすめ比較｜相場・のし・失敗しない選び方](https://gift-select.netlify.app/guide/uchiwai.html)
 - [スイーツギフト おすすめ比較｜日持ち・常温／冷凍・個包装の選び方](https://gift-select.netlify.app/guide/sweets-gift.html)
 - [誕生日プレゼント おすすめ比較｜相手別・予算帯別の選び方](https://gift-select.netlify.app/guide/birthday.html)
+- [おせち おすすめ比較｜人数・段数・品目数と価格で選ぶ](https://gift-select.netlify.app/guide/osechi.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
