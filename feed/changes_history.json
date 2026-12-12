@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11",
+ "generated_at": "2026-12-12",
  "changes": [
   {
    "key": "https://item.rakuten.co.jp/kanidokoro/628",
@@ -1077,6 +1077,17 @@
    "evidence": {
     "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
     "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/sawaicoffee-tea/dp-xsc50p",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4480,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
    }
   }
  ]
