@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13",
+ "generated_at": "2026-12-14",
  "changes": [
   {
    "key": "https://item.rakuten.co.jp/kanidokoro/628",
@@ -1088,6 +1088,17 @@
    "evidence": {
     "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
     "checked_at": "2026-12-10"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/thinkrich/sk04226",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1638,
+   "checked_at": "2026-12-14",
+   "evidence": {
+    "source": "カシオ F-91W-1JH。楽天市場対象商品ページのライブ表示で価格・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
+    "checked_at": "2026-12-14"
    }
   }
  ]
