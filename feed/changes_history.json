@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14",
+ "generated_at": "2026-12-15",
  "changes": [
   {
    "key": "https://item.rakuten.co.jp/kanidokoro/628",
@@ -1099,6 +1099,39 @@
    "evidence": {
     "source": "カシオ F-91W-1JH。楽天市場対象商品ページのライブ表示で価格・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
     "checked_at": "2026-12-14"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/rack-kan/i111860",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3000,
+   "checked_at": "2026-12-15",
+   "evidence": {
+    "source": "アイリスオーヤマ ベジタブルプランター深型650。楽天市場対象商品ページのライブ表示でグリーン選択時3,000円・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
+    "checked_at": "2026-12-15"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kadonodouguya/031-004",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1780,
+   "checked_at": "2026-12-15",
+   "evidence": {
+    "source": "近正 花鋏。楽天市場対象商品ページのライブ表示で単一価格・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
+    "checked_at": "2026-12-15"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kajoen/24green05sans",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1980,
+   "checked_at": "2026-12-15",
+   "evidence": {
+    "source": "観葉植物サンスベリア。楽天市場対象商品ページのライブ表示で5号ラッピングなし1,980円・送料890円を確認。タイプとラッピングで価格が変わるため総額は選択で変わる。北海道・沖縄配送不可の明記あり",
+    "checked_at": "2026-12-15"
    }
   }
  ]
