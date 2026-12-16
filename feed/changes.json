@@ -2,46 +2,46 @@
  "generated_at": "2026-12-16",
  "changes": [
   {
-   "key": "https://item.rakuten.co.jp/nanaple/ga-2100-1a1dr",
+   "key": "https://item.rakuten.co.jp/allclocks/13148",
    "field": "price_jpy",
    "old": null,
-   "new": 13280,
+   "new": 13200,
    "checked_at": "2026-12-16",
    "evidence": {
-    "source": "楽天市場対象商品ページの価格欄を2026-12-16にライブ確認。送料無料表示、離島・一部地域は追加送料の場合あり（額未確認）",
+    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。単一価格13,200円、ナチュラルは売り切れ表示・ブラウン選択可。沖縄等の個別追加額未確認のため送料込み総額は断定しない",
     "checked_at": "2026-12-16"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/theclockhouse/hdb008j",
+   "key": "https://item.rakuten.co.jp/qandq-official/vp46_series",
    "field": "price_jpy",
    "old": null,
-   "new": 44880,
+   "new": 1320,
    "checked_at": "2026-12-16",
    "evidence": {
-    "source": "楽天市場対象商品ページの価格欄を2026-12-16にライブ確認。送料無料表示、離島・一部地域は追加送料の場合あり（額未確認）",
+    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。単一価格1,320円、送料無料表示、離島・一部地域は追加送料の場合ありのため送料込み総額は断定しない",
     "checked_at": "2026-12-16"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/bigboys/f-91w-3jh",
+   "key": "https://item.rakuten.co.jp/mokko-ya/woodengoods-watch1100",
    "field": "price_jpy",
    "old": null,
-   "new": 1980,
+   "new": 21450,
    "checked_at": "2026-12-16",
    "evidence": {
-    "source": "楽天市場対象商品ページの価格欄を2026-12-16にライブ確認。メール便送料無料表示、離島・一部地域は追加送料の場合あり（額未確認）",
+    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。単一価格21,450円、ラッピングは有料、離島・一部地域は追加送料の場合ありのため送料込み総額は断定しない",
     "checked_at": "2026-12-16"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/sawaicoffee-tea/solandluna",
+   "key": "https://item.rakuten.co.jp/freshcoffee/specialstage2",
    "field": "price_jpy",
-   "old": 5199,
-   "new": 10398,
+   "old": null,
+   "new": 3090,
    "checked_at": "2026-12-16",
    "evidence": {
-    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。通常購入10,398円・400g×4袋・送料無料表示、北海道・沖縄・離島等は別途の場合あり。旧記録5,199円を現在表示で置換",
+    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。単一価格3,090円・100g×5パック、沖縄等は追加送料400円表示のため送料込み総額は断定しない",
     "checked_at": "2026-12-16"
    }
   }
