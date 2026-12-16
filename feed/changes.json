@@ -1,37 +1,48 @@
 {
- "generated_at": "2026-12-15",
+ "generated_at": "2026-12-16",
  "changes": [
   {
-   "key": "https://item.rakuten.co.jp/rack-kan/i111860",
+   "key": "https://item.rakuten.co.jp/nanaple/ga-2100-1a1dr",
    "field": "price_jpy",
    "old": null,
-   "new": 3000,
-   "checked_at": "2026-12-15",
+   "new": 13280,
+   "checked_at": "2026-12-16",
    "evidence": {
-    "source": "アイリスオーヤマ ベジタブルプランター深型650。楽天市場対象商品ページのライブ表示でグリーン選択時3,000円・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
-    "checked_at": "2026-12-15"
+    "source": "楽天市場対象商品ページの価格欄を2026-12-16にライブ確認。送料無料表示、離島・一部地域は追加送料の場合あり（額未確認）",
+    "checked_at": "2026-12-16"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/kadonodouguya/031-004",
+   "key": "https://item.rakuten.co.jp/theclockhouse/hdb008j",
    "field": "price_jpy",
    "old": null,
-   "new": 1780,
-   "checked_at": "2026-12-15",
+   "new": 44880,
+   "checked_at": "2026-12-16",
    "evidence": {
-    "source": "近正 花鋏。楽天市場対象商品ページのライブ表示で単一価格・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
-    "checked_at": "2026-12-15"
+    "source": "楽天市場対象商品ページの価格欄を2026-12-16にライブ確認。送料無料表示、離島・一部地域は追加送料の場合あり（額未確認）",
+    "checked_at": "2026-12-16"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/kajoen/24green05sans",
+   "key": "https://item.rakuten.co.jp/bigboys/f-91w-3jh",
    "field": "price_jpy",
    "old": null,
    "new": 1980,
-   "checked_at": "2026-12-15",
+   "checked_at": "2026-12-16",
    "evidence": {
-    "source": "観葉植物サンスベリア。楽天市場対象商品ページのライブ表示で5号ラッピングなし1,980円・送料890円を確認。タイプとラッピングで価格が変わるため総額は選択で変わる。北海道・沖縄配送不可の明記あり",
-    "checked_at": "2026-12-15"
+    "source": "楽天市場対象商品ページの価格欄を2026-12-16にライブ確認。メール便送料無料表示、離島・一部地域は追加送料の場合あり（額未確認）",
+    "checked_at": "2026-12-16"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/sawaicoffee-tea/solandluna",
+   "field": "price_jpy",
+   "old": 5199,
+   "new": 10398,
+   "checked_at": "2026-12-16",
+   "evidence": {
+    "source": "楽天市場対象商品ページを2026-12-16にライブ確認。通常購入10,398円・400g×4袋・送料無料表示、北海道・沖縄・離島等は別途の場合あり。旧記録5,199円を現在表示で置換",
+    "checked_at": "2026-12-16"
    }
   }
  ]
