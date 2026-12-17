@@ -765,7 +765,9 @@
     "dateModified": "2026-12-17",
     "offers": {
      "@type": "Offer",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyonezawa%2Ftuti-yonezawa3p"
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyonezawa%2Ftuti-yonezawa3p",
+     "price": 2750,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -1317,7 +1319,9 @@
     "dateModified": "2026-12-17",
     "offers": {
      "@type": "Offer",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcottontown%2F090t1015p"
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcottontown%2F090t1015p",
+     "price": 1950,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -1452,7 +1456,9 @@
     "dateModified": "2026-12-17",
     "offers": {
      "@type": "Offer",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoucher-home%2F10000264"
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoucher-home%2F10000264",
+     "price": 980,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -4401,18 +4407,18 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fyonezawa%252Ftuti-yonezawa3p",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E7%25B1%25B3%25E6%25B2%25A2%25E5%259C%2592%25E8%258A%25B8%2520%25E8%258A%25B1%25E3%2581%25A8%25E9%2587%258E%25E8%258F%259C%25E3%2581%25AE%25E5%259C%259F%252015L%25C3%25973%25E8%25A2%258B",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fyonezawa%2Ftuti-yonezawa3p",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 2750,
+   "price_label": "2,750円",
+   "price_checked": "2026-12-17",
    "shipping_jpy": null,
    "shipping_note": null,
    "total_price_jpy": null,
    "stock": "unknown",
-   "evidence": null,
-   "missing_reason": {
-    "price_jpy": "not_checked",
-    "shipping_jpy": "not_checked"
+   "evidence": {
+    "source": "米沢園芸 花と野菜の土15L×3袋。楽天市場対象商品ページを2026-12-17にライブ確認。単一価格2,750円。配送情報は送料無料表示だが東北は送料300円追加、北海道・沖縄は配送不可の明記があるため送料込み総額は断定しない",
+    "checked_at": "2026-12-17"
    },
+   "missing_reason": null,
    "category": "フラワー・グリーンギフト",
    "updated": "2026-12-17"
   },
@@ -5235,18 +5241,18 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fcottontown%252F090t1015p",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2582%25B3%25E3%2583%2583%25E3%2583%2588%25E3%2583%25B3%25E3%2582%25BF%25E3%2582%25A6%25E3%2583%25B3%2520%25E3%2582%25B9%25E3%2583%25BC%25E3%2583%2594%25E3%2583%259E%25E3%2582%25B3%25E3%2583%2583%25E3%2583%2588%25E3%2583%25B3%2520%25E3%2583%2595%25E3%2582%25A7%25E3%2582%25A4%25E3%2582%25B9%25E3%2582%25BF%25E3%2582%25AA%25E3%2583%25AB%2520%25E5%2590%258C%25E8%2589%25B24%25E6%259E%259A%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcottontown%2F090t1015p",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 1950,
+   "price_label": "1,950円（送料無料表示）",
+   "price_checked": "2026-12-17",
    "shipping_jpy": null,
    "shipping_note": null,
    "total_price_jpy": null,
    "stock": "unknown",
-   "evidence": null,
-   "missing_reason": {
-    "price_jpy": "not_checked",
-    "shipping_jpy": "not_checked"
+   "evidence": {
+    "source": "コットンタウン スーピマコットン フェイスタオル同色4枚セット。楽天市場対象商品ページを2026-12-17にライブ確認。単一価格1,950円、カラーによる価格差表示なし、商品欄は送料無料表示だが離島・一部地域は追加送料の場合あり、店舗一般案内にも条件があるため送料込み総額は断定しない",
+    "checked_at": "2026-12-17"
    },
+   "missing_reason": null,
    "category": "タオル・日用品ギフト",
    "updated": "2026-12-17"
   },
@@ -5442,18 +5448,18 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftoucher-home%252F10000264",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%2592%25E3%2582%25AA%25E3%2583%25AA%25E3%2582%25A8%2520%25E6%2597%25A5%25E6%259C%25AC%25E8%25A3%25BD%25E3%2583%259B%25E3%2583%2586%25E3%2583%25AB%25E3%2582%25B9%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25BF%25E3%2582%25AA%25E3%2583%25AB%2520%25E3%2583%2593%25E3%2583%2583%25E3%2582%25B0%25E3%2583%2595%25E3%2582%25A7%25E3%2582%25A4%25E3%2582%25B9%25E3%2582%25BF%25E3%2582%25AA%25E3%2583%25AB",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoucher-home%2F10000264",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 980,
+   "price_label": "980円（送料無料表示）",
+   "price_checked": "2026-12-17",
    "shipping_jpy": null,
    "shipping_note": null,
    "total_price_jpy": null,
    "stock": "unknown",
-   "evidence": null,
-   "missing_reason": {
-    "price_jpy": "not_checked",
-    "shipping_jpy": "not_checked"
+   "evidence": {
+    "source": "ヒオリエ 日本製ホテルスタイルタオル ビッグフェイスタオル1枚。楽天市場対象商品ページを2026-12-17にライブ確認。特価980円、カラー差なし、メール便送料無料表示だが離島・一部地域は追加送料の場合あり、セール価格のため送料込み総額は断定しない",
+    "checked_at": "2026-12-17"
    },
+   "missing_reason": null,
    "category": "タオル・日用品ギフト",
    "updated": "2026-12-17"
   },
