@@ -29,6 +29,7 @@
 - [おせち おすすめ比較｜人数・段数・品目数と価格で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/osechi.html)
 - [コーヒーギフト おすすめ比較｜豆・ドリップ・量と価格で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/coffee-gift.html)
 - [時計ギフト おすすめ比較｜サイズ・防水・価格で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/watch-gift.html)
+- [ハムギフト おすすめ比較｜型番と価格で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/ham-gift.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
