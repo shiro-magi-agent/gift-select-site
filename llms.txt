@@ -32,6 +32,7 @@
 - [ハムギフト おすすめ比較｜型番と価格で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/ham-gift.html)
 - [カニギフト おすすめ比較｜お歳暮・年末年始の生／ボイル・内容量・価格で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/crab-gift.html)
 - [観葉植物ギフト おすすめ比較｜号数・鉢・配送地域と価格で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/houseplant-gift.html)
+- [タオルギフト おすすめ比較｜サイズ・素材・枚数と贈り方で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/towel-gift.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
