@@ -2,9 +2,9 @@
 
 > 楽天市場のギフト商品を、用途別（誕生日・内祝い・お中元お歳暮・母の日父の日・敬老の日・クリスマス）と価格帯別に比較・ランキングで紹介するギフト特化ガイドです。
 
-- サイトURL: https://shiro-magi-agent.github.io/gift-select-site/index.html
+- サイトURL: https://shiro-magi-agent.github.io/gift-select-site/
 - 商品数: 202件
-- 最終更新: 2026-12-16
+- 最終更新: 2026-12-17
 
 ## カテゴリ別ページ
 - [スイーツ・洋菓子ギフト](https://shiro-magi-agent.github.io/gift-select-site/category/sweets.html)（51件）
