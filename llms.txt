@@ -37,6 +37,7 @@
 - [羊羹ギフト おすすめ比較｜本数・味の内訳・日持ちで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/yokan-gift.html)
 - [スープギフト おすすめ比較｜個数・温め方・日持ちで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/soup-gift.html)
 - [チーズケーキギフト おすすめ比較｜価格・日持ち・のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/cheesecake-gift.html)
+- [チョコレートギフト おすすめ比較｜個数・賞味期限・包装対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/chocolate-gift.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
