@@ -76,7 +76,7 @@
     "name": "クラブハリエ バームクーヘン BK41",
     "url": "https://shiro-magi-agent.github.io/gift-select-site/item/b75fa78f1d.html",
     "category": "スイーツ・洋菓子ギフト",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-17",
     "offers": {
      "@type": "Offer",
      "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fclubharie%2F12166",
@@ -457,7 +457,9 @@
     "dateModified": "2026-12-17",
     "offers": {
      "@type": "Offer",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbloomeestore%2Fkanyo003h"
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbloomeestore%2Fkanyo003h",
+     "price": 2140,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -658,7 +660,9 @@
     "dateModified": "2026-12-17",
     "offers": {
      "@type": "Offer",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fflower-corp%2F10001175"
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fflower-corp%2F10001175",
+     "price": 3740,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -1197,7 +1201,9 @@
     "dateModified": "2026-12-17",
     "offers": {
      "@type": "Offer",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorimizuki%2Fmonsthai"
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorimizuki%2Fmonsthai",
+     "price": 3700,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -3393,19 +3399,19 @@
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2582%25AF%25E3%2583%25A9%25E3%2583%2596%25E3%2583%258F%25E3%2583%25AA%25E3%2582%25A8%2520%25E3%2583%2590%25E3%2583%25BC%25E3%2583%25A0%25E3%2582%25AF%25E3%2583%25BC%25E3%2583%2598%25E3%2583%25B3%2520BK41",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fclubharie%2F12166",
    "price_jpy": 4428,
-   "price_label": "4,428円",
-   "price_checked": "2026-12-08",
+   "price_label": "4,428円（送料無料表示）",
+   "price_checked": "2026-12-17",
    "shipping_jpy": null,
    "shipping_note": null,
    "total_price_jpy": null,
    "stock": "unknown",
    "evidence": {
-    "source": "クラブハリエ バームクーヘン BK41 の価格4,428円を、楽天市場調べの価格紹介とメーカー標準価格で一致確認（2026-12-08に検索経由で確認）",
-    "checked_at": "2026-12-08"
+    "source": "クラブハリエ バームクーヘン BK41。楽天市場対象商品ページを2026-12-17にライブ確認。仕上げ4種とも4,428円、送料無料表示。沖縄・離島・一部地域の扱いがあるため送料込み総額は断定しない",
+    "checked_at": "2026-12-17"
    },
    "missing_reason": null,
    "category": "スイーツ・洋菓子ギフト",
-   "updated": "2026-12-08"
+   "updated": "2026-12-17"
   },
   {
    "name": "京セラジュエリー ダイヤモンドネックレス 0.3ct",
@@ -3947,18 +3953,18 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbloomeestore%252Fkanyo003h",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E8%25A6%25B3%25E8%2591%2589%25E6%25A4%258D%25E7%2589%25A9%2520%25E3%2583%258F%25E3%2582%25A4%25E3%2583%2589%25E3%2583%25AD%25E3%2582%25AB%25E3%2583%25AB%25E3%2583%2581%25E3%2583%25A3%25E3%2583%25BC%25EF%25BC%2588%25E3%2582%25AC%25E3%2582%25B8%25E3%2583%25A5%25E3%2583%259E%25E3%2583%25AB%2520%25E3%2583%2591%25E3%2582%25AD%25E3%2583%25A9%2520%25E3%2582%25B5%25E3%2583%25B3%25E3%2582%25B9%25E3%2583%2599%25E3%2583%25AA%25E3%2582%25A2%2520%25E3%2583%259D%25E3%2583%2588%25E3%2582%25B9%2520%25E3%2583%259F%25E3%2583%258B%25EF%25BC%2589",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbloomeestore%2Fkanyo003h",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 2140,
+   "price_label": "2,140円〜",
+   "price_checked": "2026-12-17",
    "shipping_jpy": null,
    "shipping_note": null,
    "total_price_jpy": null,
    "stock": "unknown",
-   "evidence": null,
-   "missing_reason": {
-    "price_jpy": "not_checked",
-    "shipping_jpy": "not_checked"
+   "evidence": {
+    "source": "観葉植物ハイドロカルチャー3号。楽天市場対象商品ページを2026-12-17にライブ確認。9種選択で2,140〜2,442円、送料無料表示、離島配送不可。選択で価格が変わるため送料込み総額は断定しない",
+    "checked_at": "2026-12-17"
    },
+   "missing_reason": null,
    "category": "フラワー・グリーンギフト",
    "updated": "2026-12-17"
   },
@@ -4246,18 +4252,18 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fflower-corp%252F10001175",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E8%25A6%25B3%25E8%2591%2589%25E6%25A4%258D%25E7%2589%25A9%2520%25E3%2583%259F%25E3%2583%258B%2520%25E3%2583%2592%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%25B3%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A9%25E9%2599%25B6%25E5%2599%25A8%25E9%2589%25A2%25E4%25BB%2598%25E3%2581%258D%2520%25E3%2583%258F%25E3%2582%25A4%25E3%2583%2589%25E3%2583%25AD%25E3%2582%25AB%25E3%2583%25AB%25E3%2583%2581%25E3%2583%25A3%25E3%2583%25BC",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fflower-corp%2F10001175",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 3740,
+   "price_label": "3,740円（送料無料表示）",
+   "price_checked": "2026-12-17",
    "shipping_jpy": null,
    "shipping_note": null,
    "total_price_jpy": null,
    "stock": "unknown",
-   "evidence": null,
-   "missing_reason": {
-    "price_jpy": "not_checked",
-    "shipping_jpy": "not_checked"
+   "evidence": {
+    "source": "ミニ・ヒメモンステラ陶器鉢付きハイドロカルチャー。楽天市場対象商品ページを2026-12-17にライブ確認。3,740円、送料無料表示、北海道・沖縄・離島配送不可のため送料込み総額は断定しない",
+    "checked_at": "2026-12-17"
    },
+   "missing_reason": null,
    "category": "フラワー・グリーンギフト",
    "updated": "2026-12-17"
   },
@@ -5057,18 +5063,18 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fmorimizuki%252Fmonsthai",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E6%2596%2591%25E5%2585%25A5%25E3%2582%258A%25E3%2583%25A2%25E3%2583%25B3%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A9%25E3%2580%258C%25E3%2582%25BF%25E3%2582%25A4%2520%25E3%2582%25B3%25E3%2583%25B3%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25AC%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E3%2580%258D",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorimizuki%2Fmonsthai",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 3700,
+   "price_label": "3,700円〜",
+   "price_checked": "2026-12-17",
    "shipping_jpy": null,
    "shipping_note": null,
    "total_price_jpy": null,
    "stock": "unknown",
-   "evidence": null,
-   "missing_reason": {
-    "price_jpy": "not_checked",
-    "shipping_jpy": "not_checked"
+   "evidence": {
+    "source": "斑入りモンステラ タイ コンステレーション。楽天市場対象商品ページを2026-12-17にライブ確認。2.5号栽培セット付3,700円（送料1,000円表示）／1.7号2鉢栽培セット無4,980円。条件で変わるため送料込み総額は断定しない",
+    "checked_at": "2026-12-17"
    },
+   "missing_reason": null,
    "category": "フラワー・グリーンギフト",
    "updated": "2026-12-17"
   },
