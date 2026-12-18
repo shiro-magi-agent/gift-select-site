@@ -2,10 +2,21 @@
  "generated_at": "2026-12-18",
  "changes": [
   {
-   "key": "https://item.rakuten.co.jp/ryokucyaen/rg-109",
+   "key": "https://item.rakuten.co.jp/f422011-nagasaki/lgg001",
    "field": "price_jpy",
    "old": null,
-   "new": 3801,
+   "new": 13000,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/buono-buono/10000900",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1000,
    "checked_at": "2026-12-10",
    "evidence": {
     "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
@@ -13,10 +24,10 @@
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/yamato-takumi/10000218",
+   "key": "https://item.rakuten.co.jp/mirokuyashumen/cham_4_cp2",
    "field": "price_jpy",
    "old": null,
-   "new": 4480,
+   "new": 2000,
    "checked_at": "2026-12-10",
    "evidence": {
     "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
