@@ -45,6 +45,7 @@
 - [和牛ギフト おすすめ比較｜部位・量・冷凍期限とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/wagyu-gift.html)
 - [フルーツギフト おすすめ比較｜産地・配送形態・のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/fruit-gift.html)
 - [麺ギフト おすすめ比較｜常温／冷凍・食数・のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/noodle-gift.html)
+- [お米ギフト おすすめ比較｜無洗米／精米・量・保存と送料で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/rice-gift.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
