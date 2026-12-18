@@ -4,7 +4,7 @@
  "name": "ギフトセレクト 商品フィード",
  "url": "https://shiro-magi-agent.github.io/gift-select-site/feed/products.json",
  "dateModified": "2026-12-18",
- "numberOfItems": 205,
+ "numberOfItems": 208,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -1456,6 +1456,21 @@
    "position": 94,
    "item": {
     "@type": "Product",
+    "name": "みさき果樹園 みかんの頂点",
+    "url": "https://shiro-magi-agent.github.io/gift-select-site/item/db1d436330.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-18",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmisaki-kajuen%2Fmikan601"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 95,
+   "item": {
+    "@type": "Product",
     "name": "ヒオリエ 日本製ホテルスタイルタオル ビッグフェイスタオル",
     "url": "https://shiro-magi-agent.github.io/gift-select-site/item/b8610637e1.html",
     "category": "タオル・日用品ギフト",
@@ -1470,7 +1485,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 95,
+   "position": 96,
    "item": {
     "@type": "Product",
     "name": "貝印 関孫六 新春福袋 6点セット 2027",
@@ -1485,7 +1500,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 96,
+   "position": 97,
    "item": {
     "@type": "Product",
     "name": "ばいせん工房 4か国飲み比べ福袋",
@@ -1500,7 +1515,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 97,
+   "position": 98,
    "item": {
     "@type": "Product",
     "name": "信州珈琲 お試しセット 100g×5",
@@ -1517,7 +1532,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 98,
+   "position": 99,
    "item": {
     "@type": "Product",
     "name": "コーヒーシティ スペシャルティセット 300g",
@@ -1532,7 +1547,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 99,
+   "position": 100,
    "item": {
     "@type": "Product",
     "name": "ノフェス ステーショナリー福袋 2025",
@@ -1547,7 +1562,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 100,
+   "position": 101,
    "item": {
     "@type": "Product",
     "name": "国産紅茶 2g×110P",
@@ -1564,7 +1579,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 101,
+   "position": 102,
    "item": {
     "@type": "Product",
     "name": "ジュエリープレート N-J115",
@@ -1581,7 +1596,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 102,
+   "position": 103,
    "item": {
     "@type": "Product",
     "name": "とろりんスープ 昆布と海藻 オートミールプラス 約50杯分",
@@ -1598,7 +1613,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 103,
+   "position": 104,
    "item": {
     "@type": "Product",
     "name": "澤井珈琲（金のソルブレンドと銀のルナブレンド 400g×4袋）",
@@ -1615,7 +1630,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 104,
+   "position": 105,
    "item": {
     "@type": "Product",
     "name": "カフェインレスドリップコーヒー「デカフェ モカ」",
@@ -1632,7 +1647,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 105,
+   "position": 106,
    "item": {
     "@type": "Product",
     "name": "アンリ・シャルパンティエ フィナンシェ詰め合わせ",
@@ -1649,7 +1664,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 106,
+   "position": 107,
    "item": {
     "@type": "Product",
     "name": "ザ・メープルマニア メープルギフト18個入",
@@ -1666,7 +1681,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 107,
+   "position": 108,
    "item": {
     "@type": "Product",
     "name": "デロンギ エレッタ カプチーノ（全自動コーヒーマシン）",
@@ -1683,7 +1698,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 108,
+   "position": 109,
    "item": {
     "@type": "Product",
     "name": "かに福袋 生・ボイル・タラバガニから選べるカニしゃぶ（海鮮かに処）",
@@ -1700,7 +1715,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 109,
+   "position": 110,
    "item": {
     "@type": "Product",
     "name": "おせち 2027 板前魂の花籠 和洋おせち 三段重（ソムリエ@ギフト）",
@@ -1717,7 +1732,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 110,
+   "position": 111,
    "item": {
     "@type": "Product",
     "name": "博多もつ鍋 がばい 黒毛和牛もつ鍋セット（2〜3人前/400g）",
@@ -1734,7 +1749,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 111,
+   "position": 112,
    "item": {
     "@type": "Product",
     "name": "お歳暮 ギフト 霜降り特上ローススライス A5限定 黒毛和牛 すき焼き肉（良肉問屋）",
@@ -1751,7 +1766,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 112,
+   "position": 113,
    "item": {
     "@type": "Product",
     "name": "お歳暮 ハムギフト 詰め合わせ 煌彩 MV-507（ふれあいGift）",
@@ -1768,7 +1783,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 113,
+   "position": 114,
    "item": {
     "@type": "Product",
     "name": "選べるリンツ リンドール 大容量セット 450g（セレスト）",
@@ -1785,7 +1800,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 114,
+   "position": 115,
    "item": {
     "@type": "Product",
     "name": "澤井珈琲 選べる 極上のコーヒー福袋 やくも",
@@ -1802,7 +1817,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 115,
+   "position": 116,
    "item": {
     "@type": "Product",
     "name": "無洗米 穂風 ほのか 10kg",
@@ -1819,7 +1834,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 116,
+   "position": 117,
    "item": {
     "@type": "Product",
     "name": "ザ・スウィーツ キャラメルサンドクッキー(20個) RSCS20",
@@ -1836,7 +1851,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 117,
+   "position": 118,
    "item": {
     "@type": "Product",
     "name": "お歳暮 ワッフル ケーキ 10種10個（R.L）",
@@ -1853,7 +1868,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 118,
+   "position": 119,
    "item": {
     "@type": "Product",
     "name": "ルタオ LeTAO チーズケーキ ギフト 4号",
@@ -1870,7 +1885,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 119,
+   "position": 120,
    "item": {
     "@type": "Product",
     "name": "財宝 プレミアムプリン 4個/6個",
@@ -1887,7 +1902,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 120,
+   "position": 121,
    "item": {
     "@type": "Product",
     "name": "彩果の恵み チーズケーキ 詰め合わせ（Morin）",
@@ -1904,7 +1919,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 121,
+   "position": 122,
    "item": {
     "@type": "Product",
     "name": "会津ほまれ 純米大吟醸 飲み比べセット 720ml×2本",
@@ -1921,7 +1936,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 122,
+   "position": 123,
    "item": {
     "@type": "Product",
     "name": "日本酒 飲み比べセット 新潟 久保田・越乃寒梅・八海山 5本セット",
@@ -1938,7 +1953,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 123,
+   "position": 124,
    "item": {
     "@type": "Product",
     "name": "國盛 大吟醸・純米吟醸 720ml 2本 飲み比べセット SA-H",
@@ -1955,7 +1970,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 124,
+   "position": 125,
    "item": {
     "@type": "Product",
     "name": "甲羅組おせち「角鹿」6.5寸×3段 3〜4人前 盛り付け済み冷凍",
@@ -1972,7 +1987,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 125,
+   "position": 126,
    "item": {
     "@type": "Product",
     "name": "博多久松 三段重おせち『舞鶴』全37品 2〜3人前",
@@ -1989,7 +2004,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 126,
+   "position": 127,
    "item": {
     "@type": "Product",
     "name": "京都 閼伽井 監修 和洋おせち 吉松鶴 約2〜3人前 40品目 5.5寸 三段重",
@@ -2006,7 +2021,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 127,
+   "position": 128,
    "item": {
     "@type": "Product",
     "name": "博多久松 二段重おせち『玄海』全25品 2人前",
@@ -2023,7 +2038,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 128,
+   "position": 129,
    "item": {
     "@type": "Product",
     "name": "博多久松 三段重おせち『白鳥』全34品 3人前",
@@ -2040,7 +2055,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 129,
+   "position": 130,
    "item": {
     "@type": "Product",
     "name": "IFFA金賞 ハム詰め合わせ ロースハム約700g・ももハム約700g 手造りブロック",
@@ -2057,7 +2072,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 130,
+   "position": 131,
    "item": {
     "@type": "Product",
     "name": "日本ハム 本格派 NH-32 ロースハムギフト",
@@ -2074,7 +2089,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 131,
+   "position": 132,
    "item": {
     "@type": "Product",
     "name": "伊藤ハム 伝承献呈 IGM-35",
@@ -2091,7 +2106,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 132,
+   "position": 133,
    "item": {
     "@type": "Product",
     "name": "日本ハム 本格派 NH-319 お歳暮ハム詰め合わせ",
@@ -2108,7 +2123,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 133,
+   "position": 134,
    "item": {
     "@type": "Product",
     "name": "伊藤ハム 伝承献呈 IGM-30",
@@ -2125,7 +2140,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 134,
+   "position": 135,
    "item": {
     "@type": "Product",
     "name": "日本ハム 本格派 NH-342",
@@ -2142,7 +2157,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 135,
+   "position": 136,
    "item": {
     "@type": "Product",
     "name": "きらっとごはん 8年産米100％ 長期保存米 白米・無洗米・玄米 5kg〜",
@@ -2159,7 +2174,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 136,
+   "position": 137,
    "item": {
     "@type": "Product",
     "name": "鎌倉ハム富岡商会 KN-320T 特選ロースハム・直火焼やきぶた2本詰め 490g",
@@ -2176,7 +2191,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 137,
+   "position": 138,
    "item": {
     "@type": "Product",
     "name": "日本ハム 本格派 吟王ギフトセット FS-300",
@@ -2193,7 +2208,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 138,
+   "position": 139,
    "item": {
     "@type": "Product",
     "name": "香のか クリスマス 真っ黒 バスクチーズケーキ 4号 530g",
@@ -2210,7 +2225,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 139,
+   "position": 140,
    "item": {
     "@type": "Product",
     "name": "コーヒー豆 500g〜 4種ブレンド（GURAMU TOKYO）",
@@ -2227,7 +2242,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 140,
+   "position": 141,
    "item": {
     "@type": "Product",
     "name": "果実をたのしむミルフィユ詰合せ（フランセ）",
@@ -2244,7 +2259,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 141,
+   "position": 142,
    "item": {
     "@type": "Product",
     "name": "日本ハム 本格派 NH-337 ハムギフト",
@@ -2261,7 +2276,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 142,
+   "position": 143,
    "item": {
     "@type": "Product",
     "name": "かにみそ 特選 紅ズワイガニ カニ味噌 冷凍 1個あたり100g",
@@ -2278,7 +2293,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 143,
+   "position": 144,
    "item": {
     "@type": "Product",
     "name": "お歳暮 日本ハム 本格派ギフト NH-327",
@@ -2295,7 +2310,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 144,
+   "position": 145,
    "item": {
     "@type": "Product",
     "name": "お歳暮 伊藤ハム 伝承献呈 GM-300",
@@ -2312,7 +2327,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 145,
+   "position": 146,
    "item": {
     "@type": "Product",
     "name": "吉松鶴 約2〜3人前 40品目 京都 閼伽井監修 和洋おせち 5.5寸 三段重",
@@ -2329,7 +2344,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 146,
+   "position": 147,
    "item": {
     "@type": "Product",
     "name": "小樽きたいち 海鮮おせち「秀峰」 8寸三段重 47品 4〜5人前",
@@ -2346,7 +2361,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 147,
+   "position": 148,
    "item": {
     "@type": "Product",
     "name": "京菜味のむら 本格京風おせち「華御所」 約七寸 三段重 40品目 3〜4人前",
@@ -2363,7 +2378,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 148,
+   "position": 149,
    "item": {
     "@type": "Product",
     "name": "博多久松 和洋折衷本格料亭おせち『博多』 特大8寸三段重 50品 4〜5人前",
@@ -2380,7 +2395,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 149,
+   "position": 150,
    "item": {
     "@type": "Product",
     "name": "骨取り魚の飯田商店 骨取り魚詰め合わせ 5種10枚入",
@@ -2397,7 +2412,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 150,
+   "position": 151,
    "item": {
     "@type": "Product",
     "name": "秋田のお米 三信 国内産ブレンド米 ままけえ 精米 白米 10kg",
@@ -2414,7 +2429,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 151,
+   "position": 152,
    "item": {
     "@type": "Product",
     "name": "チモトコーヒー Medium Roast Blend ミディアムローストブレンド 400g×2袋",
@@ -2431,7 +2446,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 152,
+   "position": 153,
    "item": {
     "@type": "Product",
     "name": "情熱畑 名古屋街角喫茶珈琲 コーヒー豆 深煎り 500g",
@@ -2448,7 +2463,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 153,
+   "position": 154,
    "item": {
     "@type": "Product",
     "name": "VIDYA インドネシア ロブスタ種AP-1 コーヒー豆 2kg 500g×4袋",
@@ -2465,7 +2480,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 154,
+   "position": 155,
    "item": {
     "@type": "Product",
     "name": "DripTrip コーヒー豆 2kg 20種×焙煎で120通り 自家焙煎 注文後焙煎",
@@ -2482,7 +2497,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 155,
+   "position": 156,
    "item": {
     "@type": "Product",
     "name": "パティスリーLeitry 規格外チーズケーキ 5個入 3種のチーズを使用",
@@ -2499,7 +2514,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 156,
+   "position": 157,
    "item": {
     "@type": "Product",
     "name": "チーズガーデン 御用邸チーズケーキ ホール",
@@ -2516,7 +2531,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 157,
+   "position": 158,
    "item": {
     "@type": "Product",
     "name": "するが ぱくっと！ちーず 10個セット スフレチーズケーキ",
@@ -2533,7 +2548,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 158,
+   "position": 159,
    "item": {
     "@type": "Product",
     "name": "ぶどうの樹 名もなきチーズケーキ 15cm",
@@ -2550,7 +2565,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 159,
+   "position": 160,
    "item": {
     "@type": "Product",
     "name": "海の幸なのにYAMATO 訳あり 特大ボイル本ズワイ蟹脚 山盛り2kg（NET1.8kg）",
@@ -2567,7 +2582,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 160,
+   "position": 161,
    "item": {
     "@type": "Product",
     "name": "銀鮭西京漬け＆粕漬け詰合せ（8切、計480g）",
@@ -2584,7 +2599,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 161,
+   "position": 162,
    "item": {
     "@type": "Product",
     "name": "銀鮭 さけ 甘塩 ギフト 合計700g（チリ産銀鮭70g×10切れ）",
@@ -2601,7 +2616,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 162,
+   "position": 163,
    "item": {
     "@type": "Product",
     "name": "生ずわい蟹 肩肉 500g ハーフカット",
@@ -2618,7 +2633,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 163,
+   "position": 164,
    "item": {
     "@type": "Product",
     "name": "新 福袋 竹 4点盛り（サーモン専門店岩松）",
@@ -2635,7 +2650,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 164,
+   "position": 165,
    "item": {
     "@type": "Product",
     "name": "特撰 四大蟹セット（毛ガニ・ズワイガニ・タラバガニ・花咲蟹）",
@@ -2652,7 +2667,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 165,
+   "position": 166,
    "item": {
     "@type": "Product",
     "name": "京菜味のむら「40周年おせち福袋」",
@@ -2669,7 +2684,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 166,
+   "position": 167,
    "item": {
     "@type": "Product",
     "name": "リンツ Lindt チョコレート ベストセラーアソート リンドール&チョコウェイファー S 12種22個入",
@@ -2686,7 +2701,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 167,
+   "position": 168,
    "item": {
     "@type": "Product",
     "name": "無洗米 10kg こつぶ姫 5kg×2袋",
@@ -2703,7 +2718,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 168,
+   "position": 169,
    "item": {
     "@type": "Product",
     "name": "明宝ハム 360g×2本 化粧箱入（お歳暮ギフト）",
@@ -2720,7 +2735,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 169,
+   "position": 170,
    "item": {
     "@type": "Product",
     "name": "キコロバウムギフト(KIKO-30S) バウムクーヘン・クッキー・ドリップコーヒー 15個",
@@ -2737,7 +2752,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 170,
+   "position": 171,
    "item": {
     "@type": "Product",
     "name": "リンツ LINDT リンドール ダーク エキストラビター 70％カカオ アソート 3種 各16個 600g 合計48個",
@@ -2754,7 +2769,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 171,
+   "position": 172,
    "item": {
     "@type": "Product",
     "name": "伊藤園 お茶 48本 選り取り",
@@ -2771,7 +2786,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 172,
+   "position": 173,
    "item": {
     "@type": "Product",
     "name": "信寿食 雪村そば 鴨のつけ汁付き二八そば詰め合わせ 美包",
@@ -2788,7 +2803,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 173,
+   "position": 174,
    "item": {
     "@type": "Product",
     "name": "山田養蜂場 アカシア蜂蜜（ルーマニア産）500g プラ容器",
@@ -2805,7 +2820,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 174,
+   "position": 175,
    "item": {
     "@type": "Product",
     "name": "セシボン-C'estsibon- クリスマスプチケーキ20個入",
@@ -2822,7 +2837,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 175,
+   "position": 176,
    "item": {
     "@type": "Product",
     "name": "ドトール ドリップコーヒー 4種アソート 20袋",
@@ -2839,7 +2854,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 176,
+   "position": 177,
    "item": {
     "@type": "Product",
     "name": "マイハニー MYHONEY アカシアハニー チューブボトル 500g",
@@ -2856,7 +2871,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 177,
+   "position": 178,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ スペシャルブレンド 豆 150g × 5個 計750g",
@@ -2873,7 +2888,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 178,
+   "position": 179,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ モカブレンド 豆 150g × 5個 計750g",
@@ -2890,7 +2905,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 179,
+   "position": 180,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ スペシャルブレンド 豆 150g × 3個 計450g",
@@ -2907,7 +2922,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 180,
+   "position": 181,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ モカブレンド 豆 150g × 3個 計450g",
@@ -2924,7 +2939,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 181,
+   "position": 182,
    "item": {
     "@type": "Product",
     "name": "小川珈琲 スペシャルティコーヒーブレンド 009 豆(150g)",
@@ -2941,7 +2956,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 182,
+   "position": 183,
    "item": {
     "@type": "Product",
     "name": "小川珈琲 有機珈琲オリジナルブレンド（豆）140g 5個",
@@ -2958,7 +2973,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 183,
+   "position": 184,
    "item": {
     "@type": "Product",
     "name": "ルピシア お茶のバラエティセットB 23720135",
@@ -2975,7 +2990,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 184,
+   "position": 185,
    "item": {
     "@type": "Product",
     "name": "日清オイリオ ボスコ オリーブオイルギフト BG-30",
@@ -2992,7 +3007,24 @@
   },
   {
    "@type": "ListItem",
-   "position": 185,
+   "position": 186,
+   "item": {
+    "@type": "Product",
+    "name": "山形県産 訳ありりんご 10kg（サンふじ・サンつがる・早生ふじ）",
+    "url": "https://shiro-magi-agent.github.io/gift-select-site/item/b2fac72395.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-10",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fryokucyaen%2Frg-109",
+     "price": 3801,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 187,
    "item": {
     "@type": "Product",
     "name": "小樽きたいち 海鮮おせち「雪あかり」6.5寸3段重 34品 3人前",
@@ -3009,7 +3041,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 186,
+   "position": 188,
    "item": {
     "@type": "Product",
     "name": "魚匠えびす 骨取り魚食べ比べギフト「凪」4種（合計5食）",
@@ -3026,7 +3058,24 @@
   },
   {
    "@type": "ListItem",
-   "position": 187,
+   "position": 189,
+   "item": {
+    "@type": "Product",
+    "name": "福岡県産 博多あまおう DX2パック入り箱",
+    "url": "https://shiro-magi-agent.github.io/gift-select-site/item/c9fa33e0a6.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-10",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamato-takumi%2F10000218",
+     "price": 4480,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 190,
    "item": {
     "@type": "Product",
     "name": "お茶旅 掛川深蒸し茶 蔵出し 初摘み茶・特上八十八夜茶 2種",
@@ -3043,7 +3092,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 188,
+   "position": 191,
    "item": {
     "@type": "Product",
     "name": "エバラ プチッと鍋 4種詰め合わせセット 各2袋入(1セット)",
@@ -3060,7 +3109,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 189,
+   "position": 192,
    "item": {
     "@type": "Product",
     "name": "ラ・メゾン アンソレイユターブル クリスマスケーキ 2026 予約 フルーツタルト（14cm/16cm）",
@@ -3077,7 +3126,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 190,
+   "position": 193,
    "item": {
     "@type": "Product",
     "name": "ルタオ LeTAO ドゥーブルフロマージュと選べるクリスマスケーキ 2個セット 4号",
@@ -3094,7 +3143,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 191,
+   "position": 194,
    "item": {
     "@type": "Product",
     "name": "イチビキ 鍋の素 詰め合わせ 13種類から厳選した5種入りセット",
@@ -3111,7 +3160,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 192,
+   "position": 195,
    "item": {
     "@type": "Product",
     "name": "澤井珈琲 クリスマス2種ブレンド 13g×50袋",
@@ -3128,7 +3177,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 193,
+   "position": 196,
    "item": {
     "@type": "Product",
     "name": "黒毛和牛と黒豚の極上ハンバーグ 6食セット",
@@ -3145,7 +3194,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 194,
+   "position": 197,
    "item": {
     "@type": "Product",
     "name": "スコッティ ファイン 3倍長持ち キッチンタオル",
@@ -3162,7 +3211,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 195,
+   "position": 198,
    "item": {
     "@type": "Product",
     "name": "お歳暮 丸源餃子 50個",
@@ -3179,7 +3228,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 196,
+   "position": 199,
    "item": {
     "@type": "Product",
     "name": "令和8年産 無洗米 吟精新潟産コシヒカリ 5kg",
@@ -3196,7 +3245,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 197,
+   "position": 200,
    "item": {
     "@type": "Product",
     "name": "予約 2027 くら寿司特製おせち 和風三段重 3人前",
@@ -3213,7 +3262,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 198,
+   "position": 201,
    "item": {
     "@type": "Product",
     "name": "サイボク 2027 福袋 5,000円",
@@ -3230,7 +3279,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 199,
+   "position": 202,
    "item": {
     "@type": "Product",
     "name": "リンツ リンドール コルネットゴールド",
@@ -3247,7 +3296,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 200,
+   "position": 203,
    "item": {
     "@type": "Product",
     "name": "澤井珈琲 ヨーロピアンスイートロースト 1.2kg セット",
@@ -3264,7 +3313,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 201,
+   "position": 204,
    "item": {
     "@type": "Product",
     "name": "おせち 早割 2027 予約 2人前 2段重『板前魂の望』",
@@ -3281,7 +3330,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 202,
+   "position": 205,
    "item": {
     "@type": "Product",
     "name": "タラバガニ 蟹 800g ボイル 足 4Lサイズ",
@@ -3298,7 +3347,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 203,
+   "position": 206,
    "item": {
     "@type": "Product",
     "name": "茶つみの里 抹茶入 緑茶 ティーバッグ 2.5g×100個入",
@@ -3315,7 +3364,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 204,
+   "position": 207,
    "item": {
     "@type": "Product",
     "name": "国産アカシア蜂蜜 500g",
@@ -3332,7 +3381,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 205,
+   "position": 208,
    "item": {
     "@type": "Product",
     "name": "ロクシタン ハンドクリーム ギフト 30ml タオルチーフセット",
@@ -5498,6 +5547,29 @@
    "updated": "2026-12-18"
   },
   {
+   "name": "みさき果樹園 みかんの頂点",
+   "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/db1d436330.html",
+   "rakuten_url": "https://item.rakuten.co.jp/misaki-kajuen/mikan601",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmisaki-kajuen%2Fmikan601",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fmisaki-kajuen%252Fmikan601",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2581%25BF%25E3%2581%2595%25E3%2581%258D%25E6%259E%259C%25E6%25A8%25B9%25E5%259C%2592%2520%25E3%2581%25BF%25E3%2581%258B%25E3%2582%2593%25E3%2581%25AE%25E9%25A0%2582%25E7%2582%25B9",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fmisaki-kajuen%2Fmikan601",
+   "price_jpy": null,
+   "price_label": null,
+   "price_checked": null,
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": null,
+   "missing_reason": {
+    "price_jpy": "not_checked",
+    "shipping_jpy": "not_checked"
+   },
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-18"
+  },
+  {
    "name": "ヒオリエ 日本製ホテルスタイルタオル ビッグフェイスタオル",
    "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/b8610637e1.html",
    "rakuten_url": "https://item.rakuten.co.jp/toucher-home/10000264",
@@ -7594,6 +7666,29 @@
    "updated": "2026-12-10"
   },
   {
+   "name": "山形県産 訳ありりんご 10kg（サンふじ・サンつがる・早生ふじ）",
+   "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/b2fac72395.html",
+   "rakuten_url": "https://item.rakuten.co.jp/ryokucyaen/rg-109",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fryokucyaen%2Frg-109",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fryokucyaen%252Frg-109",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%25B1%25B1%25E5%25BD%25A2%25E7%259C%258C%25E7%2594%25A3%2520%25E8%25A8%25B3%25E3%2581%2582%25E3%2582%258A%25E3%2582%258A%25E3%2582%2593%25E3%2581%2594%252010kg%25EF%25BC%2588%25E3%2582%25B5%25E3%2583%25B3%25E3%2581%25B5%25E3%2581%2598%25E3%2583%25BB%25E3%2582%25B5%25E3%2583%25B3%25E3%2581%25A4%25E3%2581%258C%25E3%2582%258B%25E3%2583%25BB%25E6%2597%25A9%25E7%2594%259F%25E3%2581%25B5%25E3%2581%2598%25EF%25BC%2589",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fryokucyaen%2Frg-109",
+   "price_jpy": 3801,
+   "price_label": "3,801円",
+   "price_checked": "2026-12-10",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-10"
+  },
+  {
    "name": "小樽きたいち 海鮮おせち「雪あかり」6.5寸3段重 34品 3人前",
    "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/d8629f610d.html",
    "rakuten_url": "https://item.rakuten.co.jp/otarukitaichi/970560",
@@ -7626,6 +7721,29 @@
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fuosyoebisu%2Fgt_35",
    "price_jpy": 3980,
    "price_label": "3,980円",
+   "price_checked": "2026-12-10",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-10"
+  },
+  {
+   "name": "福岡県産 博多あまおう DX2パック入り箱",
+   "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/c9fa33e0a6.html",
+   "rakuten_url": "https://item.rakuten.co.jp/yamato-takumi/10000218",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamato-takumi%2F10000218",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fyamato-takumi%252F10000218",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E7%25A6%258F%25E5%25B2%25A1%25E7%259C%258C%25E7%2594%25A3%2520%25E5%258D%259A%25E5%25A4%259A%25E3%2581%2582%25E3%2581%25BE%25E3%2581%258A%25E3%2581%2586%2520DX2%25E3%2583%2591%25E3%2583%2583%25E3%2582%25AF%25E5%2585%25A5%25E3%2582%258A%25E7%25AE%25B1",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamato-takumi%2F10000218",
+   "price_jpy": 4480,
+   "price_label": "4,480円",
    "price_checked": "2026-12-10",
    "shipping_jpy": null,
    "shipping_note": null,

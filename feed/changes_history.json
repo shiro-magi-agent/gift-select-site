@@ -1320,6 +1320,28 @@
     "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
     "checked_at": "2026-12-10"
    }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/ryokucyaen/rg-109",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3801,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/yamato-takumi/10000218",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4480,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
   }
  ]
 }
