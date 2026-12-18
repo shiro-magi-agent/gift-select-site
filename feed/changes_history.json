@@ -1287,6 +1287,39 @@
     "source": "斑入りモンステラ タイ コンステレーション。楽天市場対象商品ページを2026-12-17にライブ確認。2.5号栽培セット付3,700円（送料1,000円表示）／1.7号2鉢栽培セット無4,980円。条件で変わるため送料込み総額は断定しない",
     "checked_at": "2026-12-17"
    }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/yamada3838/12670",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4212,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/myhoneyjapan/10000040-500",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2691,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/honeyoasis/001",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4580,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
   }
  ]
 }

@@ -1,4 +1,38 @@
 {
  "generated_at": "2026-12-18",
- "changes": []
+ "changes": [
+  {
+   "key": "https://item.rakuten.co.jp/yamada3838/12670",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4212,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/myhoneyjapan/10000040-500",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2691,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/honeyoasis/001",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4580,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
+  }
+ ]
 }

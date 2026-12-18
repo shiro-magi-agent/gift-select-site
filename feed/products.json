@@ -4,7 +4,7 @@
  "name": "ギフトセレクト 商品フィード",
  "url": "https://shiro-magi-agent.github.io/gift-select-site/feed/products.json",
  "dateModified": "2026-12-18",
- "numberOfItems": 202,
+ "numberOfItems": 205,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -2791,6 +2791,23 @@
    "position": 173,
    "item": {
     "@type": "Product",
+    "name": "山田養蜂場 アカシア蜂蜜（ルーマニア産）500g プラ容器",
+    "url": "https://shiro-magi-agent.github.io/gift-select-site/item/e94ed3d343.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-10",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada3838%2F12670",
+     "price": 4212,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 174,
+   "item": {
+    "@type": "Product",
     "name": "セシボン-C'estsibon- クリスマスプチケーキ20個入",
     "url": "https://shiro-magi-agent.github.io/gift-select-site/item/f6af1b4367.html",
     "category": "スイーツ・洋菓子ギフト",
@@ -2805,7 +2822,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 174,
+   "position": 175,
    "item": {
     "@type": "Product",
     "name": "ドトール ドリップコーヒー 4種アソート 20袋",
@@ -2822,7 +2839,24 @@
   },
   {
    "@type": "ListItem",
-   "position": 175,
+   "position": 176,
+   "item": {
+    "@type": "Product",
+    "name": "マイハニー MYHONEY アカシアハニー チューブボトル 500g",
+    "url": "https://shiro-magi-agent.github.io/gift-select-site/item/caeb6789fc.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-10",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyhoneyjapan%2F10000040-500",
+     "price": 2691,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 177,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ スペシャルブレンド 豆 150g × 5個 計750g",
@@ -2839,7 +2873,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 176,
+   "position": 178,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ モカブレンド 豆 150g × 5個 計750g",
@@ -2856,7 +2890,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 177,
+   "position": 179,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ スペシャルブレンド 豆 150g × 3個 計450g",
@@ -2873,7 +2907,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 178,
+   "position": 180,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ モカブレンド 豆 150g × 3個 計450g",
@@ -2890,7 +2924,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 179,
+   "position": 181,
    "item": {
     "@type": "Product",
     "name": "小川珈琲 スペシャルティコーヒーブレンド 009 豆(150g)",
@@ -2907,7 +2941,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 180,
+   "position": 182,
    "item": {
     "@type": "Product",
     "name": "小川珈琲 有機珈琲オリジナルブレンド（豆）140g 5個",
@@ -2924,7 +2958,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 181,
+   "position": 183,
    "item": {
     "@type": "Product",
     "name": "ルピシア お茶のバラエティセットB 23720135",
@@ -2941,7 +2975,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 182,
+   "position": 184,
    "item": {
     "@type": "Product",
     "name": "日清オイリオ ボスコ オリーブオイルギフト BG-30",
@@ -2958,7 +2992,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 183,
+   "position": 185,
    "item": {
     "@type": "Product",
     "name": "小樽きたいち 海鮮おせち「雪あかり」6.5寸3段重 34品 3人前",
@@ -2975,7 +3009,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 184,
+   "position": 186,
    "item": {
     "@type": "Product",
     "name": "魚匠えびす 骨取り魚食べ比べギフト「凪」4種（合計5食）",
@@ -2992,7 +3026,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 185,
+   "position": 187,
    "item": {
     "@type": "Product",
     "name": "お茶旅 掛川深蒸し茶 蔵出し 初摘み茶・特上八十八夜茶 2種",
@@ -3009,7 +3043,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 186,
+   "position": 188,
    "item": {
     "@type": "Product",
     "name": "エバラ プチッと鍋 4種詰め合わせセット 各2袋入(1セット)",
@@ -3026,7 +3060,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 187,
+   "position": 189,
    "item": {
     "@type": "Product",
     "name": "ラ・メゾン アンソレイユターブル クリスマスケーキ 2026 予約 フルーツタルト（14cm/16cm）",
@@ -3043,7 +3077,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 188,
+   "position": 190,
    "item": {
     "@type": "Product",
     "name": "ルタオ LeTAO ドゥーブルフロマージュと選べるクリスマスケーキ 2個セット 4号",
@@ -3060,7 +3094,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 189,
+   "position": 191,
    "item": {
     "@type": "Product",
     "name": "イチビキ 鍋の素 詰め合わせ 13種類から厳選した5種入りセット",
@@ -3077,7 +3111,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 190,
+   "position": 192,
    "item": {
     "@type": "Product",
     "name": "澤井珈琲 クリスマス2種ブレンド 13g×50袋",
@@ -3094,7 +3128,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 191,
+   "position": 193,
    "item": {
     "@type": "Product",
     "name": "黒毛和牛と黒豚の極上ハンバーグ 6食セット",
@@ -3111,7 +3145,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 192,
+   "position": 194,
    "item": {
     "@type": "Product",
     "name": "スコッティ ファイン 3倍長持ち キッチンタオル",
@@ -3128,7 +3162,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 193,
+   "position": 195,
    "item": {
     "@type": "Product",
     "name": "お歳暮 丸源餃子 50個",
@@ -3145,7 +3179,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 194,
+   "position": 196,
    "item": {
     "@type": "Product",
     "name": "令和8年産 無洗米 吟精新潟産コシヒカリ 5kg",
@@ -3162,7 +3196,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 195,
+   "position": 197,
    "item": {
     "@type": "Product",
     "name": "予約 2027 くら寿司特製おせち 和風三段重 3人前",
@@ -3179,7 +3213,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 196,
+   "position": 198,
    "item": {
     "@type": "Product",
     "name": "サイボク 2027 福袋 5,000円",
@@ -3196,7 +3230,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 197,
+   "position": 199,
    "item": {
     "@type": "Product",
     "name": "リンツ リンドール コルネットゴールド",
@@ -3213,7 +3247,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 198,
+   "position": 200,
    "item": {
     "@type": "Product",
     "name": "澤井珈琲 ヨーロピアンスイートロースト 1.2kg セット",
@@ -3230,7 +3264,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 199,
+   "position": 201,
    "item": {
     "@type": "Product",
     "name": "おせち 早割 2027 予約 2人前 2段重『板前魂の望』",
@@ -3247,7 +3281,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 200,
+   "position": 202,
    "item": {
     "@type": "Product",
     "name": "タラバガニ 蟹 800g ボイル 足 4Lサイズ",
@@ -3264,7 +3298,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 201,
+   "position": 203,
    "item": {
     "@type": "Product",
     "name": "茶つみの里 抹茶入 緑茶 ティーバッグ 2.5g×100個入",
@@ -3281,7 +3315,24 @@
   },
   {
    "@type": "ListItem",
-   "position": 202,
+   "position": 204,
+   "item": {
+    "@type": "Product",
+    "name": "国産アカシア蜂蜜 500g",
+    "url": "https://shiro-magi-agent.github.io/gift-select-site/item/ed725db75b.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-10",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhoneyoasis%2F001",
+     "price": 4580,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 205,
    "item": {
     "@type": "Product",
     "name": "ロクシタン ハンドクリーム ギフト 30ml タオルチーフセット",
@@ -7267,6 +7318,29 @@
    "updated": "2026-12-10"
   },
   {
+   "name": "山田養蜂場 アカシア蜂蜜（ルーマニア産）500g プラ容器",
+   "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/e94ed3d343.html",
+   "rakuten_url": "https://item.rakuten.co.jp/yamada3838/12670",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada3838%2F12670",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fyamada3838%252F12670",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%25B1%25B1%25E7%2594%25B0%25E9%25A4%258A%25E8%259C%2582%25E5%25A0%25B4%2520%25E3%2582%25A2%25E3%2582%25AB%25E3%2582%25B7%25E3%2582%25A2%25E8%259C%2582%25E8%259C%259C%25EF%25BC%2588%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%259E%25E3%2583%258B%25E3%2582%25A2%25E7%2594%25A3%25EF%25BC%2589500g%2520%25E3%2583%2597%25E3%2583%25A9%25E5%25AE%25B9%25E5%2599%25A8",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada3838%2F12670",
+   "price_jpy": 4212,
+   "price_label": "4,212円",
+   "price_checked": "2026-12-10",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-10"
+  },
+  {
    "name": "セシボン-C'estsibon- クリスマスプチケーキ20個入",
    "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/f6af1b4367.html",
    "rakuten_url": "https://item.rakuten.co.jp/funabashi-ya/10000380",
@@ -7310,6 +7384,29 @@
    },
    "missing_reason": null,
    "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-10"
+  },
+  {
+   "name": "マイハニー MYHONEY アカシアハニー チューブボトル 500g",
+   "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/caeb6789fc.html",
+   "rakuten_url": "https://item.rakuten.co.jp/myhoneyjapan/10000040-500",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyhoneyjapan%2F10000040-500",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fmyhoneyjapan%252F10000040-500",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2583%259E%25E3%2582%25A4%25E3%2583%258F%25E3%2583%258B%25E3%2583%25BC%2520MYHONEY%2520%25E3%2582%25A2%25E3%2582%25AB%25E3%2582%25B7%25E3%2582%25A2%25E3%2583%258F%25E3%2583%258B%25E3%2583%25BC%2520%25E3%2583%2581%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%2596%25E3%2583%259C%25E3%2583%2588%25E3%2583%25AB%2520500g",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyhoneyjapan%2F10000040-500",
+   "price_jpy": 2691,
+   "price_label": "2,691円",
+   "price_checked": "2026-12-10",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
    "updated": "2026-12-10"
   },
   {
@@ -7931,6 +8028,29 @@
    },
    "missing_reason": null,
    "category": "コーヒー・お茶・お酒ギフト",
+   "updated": "2026-12-10"
+  },
+  {
+   "name": "国産アカシア蜂蜜 500g",
+   "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/ed725db75b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/honeyoasis/001",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhoneyoasis%2F001",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fhoneyoasis%252F001",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%259B%25BD%25E7%2594%25A3%25E3%2582%25A2%25E3%2582%25AB%25E3%2582%25B7%25E3%2582%25A2%25E8%259C%2582%25E8%259C%259C%2520500g",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fhoneyoasis%2F001",
+   "price_jpy": 4580,
+   "price_label": "4,580円",
+   "price_checked": "2026-12-10",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
    "updated": "2026-12-10"
   },
   {
