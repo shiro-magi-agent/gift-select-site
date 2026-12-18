@@ -1,38 +1,4 @@
 {
- "generated_at": "2026-12-17",
- "changes": [
-  {
-   "key": "https://item.rakuten.co.jp/bloomeestore/kanyo003h",
-   "field": "price_jpy",
-   "old": null,
-   "new": 2140,
-   "checked_at": "2026-12-17",
-   "evidence": {
-    "source": "観葉植物ハイドロカルチャー3号。楽天市場対象商品ページを2026-12-17にライブ確認。9種選択で2,140〜2,442円、送料無料表示、離島配送不可。選択で価格が変わるため送料込み総額は断定しない",
-    "checked_at": "2026-12-17"
-   }
-  },
-  {
-   "key": "https://item.rakuten.co.jp/flower-corp/10001175",
-   "field": "price_jpy",
-   "old": null,
-   "new": 3740,
-   "checked_at": "2026-12-17",
-   "evidence": {
-    "source": "ミニ・ヒメモンステラ陶器鉢付きハイドロカルチャー。楽天市場対象商品ページを2026-12-17にライブ確認。3,740円、送料無料表示、北海道・沖縄・離島配送不可のため送料込み総額は断定しない",
-    "checked_at": "2026-12-17"
-   }
-  },
-  {
-   "key": "https://item.rakuten.co.jp/morimizuki/monsthai",
-   "field": "price_jpy",
-   "old": null,
-   "new": 3700,
-   "checked_at": "2026-12-17",
-   "evidence": {
-    "source": "斑入りモンステラ タイ コンステレーション。楽天市場対象商品ページを2026-12-17にライブ確認。2.5号栽培セット付3,700円（送料1,000円表示）／1.7号2鉢栽培セット無4,980円。条件で変わるため送料込み総額は断定しない",
-    "checked_at": "2026-12-17"
-   }
-  }
- ]
+ "generated_at": "2026-12-18",
+ "changes": []
 }
