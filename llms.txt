@@ -52,6 +52,7 @@
 - [プリンギフト おすすめ比較｜バニラ単品／選べる6種・冷蔵期限とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/pudding-gift.html)
 - [クッキーギフト おすすめ比較｜詰め合わせ／缶入り・個数と日持ち、包装で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/cookie-gift.html)
 - [福袋ギフト おすすめ比較｜コーヒー／肉加工品／ラーメン／おせち・中身の形と発送時期で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/fukubukuro-gift.html)
+- [フィナンシェギフト おすすめ比較｜2種6個の単独詰め合わせ／12種15個の焼き菓子アソート・日持ちとアレルギー表示で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/financier-gift.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
