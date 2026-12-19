@@ -49,6 +49,7 @@
 - [ビールギフト おすすめ比較｜飲み比べセット／単一銘柄・本数と包装で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/beer-gift.html)
 - [ネックレスギフト おすすめ比較｜ダイヤモンド／クリスタル／レイヤード・素材とチェーンで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/necklace-gift.html)
 - [バウムクーヘンギフト おすすめ比較｜ホール／詰め合わせ・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/baumkuchen-gift.html)
+- [プリンギフト おすすめ比較｜バニラ単品／選べる6種・冷蔵期限とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/pudding-gift.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
