@@ -4,7 +4,7 @@
  "name": "ギフトセレクト 商品フィード",
  "url": "https://shiro-magi-agent.github.io/gift-select-site/feed/products.json",
  "dateModified": "2026-12-20",
- "numberOfItems": 213,
+ "numberOfItems": 217,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -2838,6 +2838,23 @@
    "position": 176,
    "item": {
     "@type": "Product",
+    "name": "南ヶ丘牧場のシュトーレン 500g",
+    "url": "https://shiro-magi-agent.github.io/gift-select-site/item/4d0f6f696c.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-10",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fminamigaoka%2F2012-item20",
+     "price": 3000,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 177,
+   "item": {
+    "@type": "Product",
     "name": "信寿食 雪村そば 鴨のつけ汁付き二八そば詰め合わせ 美包",
     "url": "https://shiro-magi-agent.github.io/gift-select-site/item/7ee0715473.html",
     "category": "スイーツ・洋菓子ギフト",
@@ -2852,7 +2869,24 @@
   },
   {
    "@type": "ListItem",
-   "position": 177,
+   "position": 178,
+   "item": {
+    "@type": "Product",
+    "name": "神戸モリーママ 神戸シュトーレン 〜六甲の雪化粧〜KS-50",
+    "url": "https://shiro-magi-agent.github.io/gift-select-site/item/dd0fe54a4b.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-10",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorrymama%2F10000013",
+     "price": 3888,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 179,
    "item": {
     "@type": "Product",
     "name": "山田養蜂場 アカシア蜂蜜（ルーマニア産）500g プラ容器",
@@ -2869,7 +2903,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 178,
+   "position": 180,
    "item": {
     "@type": "Product",
     "name": "セシボン-C'estsibon- クリスマスプチケーキ20個入",
@@ -2886,7 +2920,24 @@
   },
   {
    "@type": "ListItem",
-   "position": 179,
+   "position": 181,
+   "item": {
+    "@type": "Product",
+    "name": "オーセントホテル小樽 オリジナル「シュトーレン」化粧箱入",
+    "url": "https://shiro-magi-agent.github.io/gift-select-site/item/eed281083a.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-10",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauthent%2Fnewstollen-2",
+     "price": 3950,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 182,
    "item": {
     "@type": "Product",
     "name": "ドトール ドリップコーヒー 4種アソート 20袋",
@@ -2903,7 +2954,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 180,
+   "position": 183,
    "item": {
     "@type": "Product",
     "name": "マイハニー MYHONEY アカシアハニー チューブボトル 500g",
@@ -2920,7 +2971,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 181,
+   "position": 184,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ スペシャルブレンド 豆 150g × 5個 計750g",
@@ -2937,7 +2988,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 182,
+   "position": 185,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ モカブレンド 豆 150g × 5個 計750g",
@@ -2954,7 +3005,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 183,
+   "position": 186,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ スペシャルブレンド 豆 150g × 3個 計450g",
@@ -2971,7 +3022,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 184,
+   "position": 187,
    "item": {
     "@type": "Product",
     "name": "キーコーヒー コーヒー豆 LP KEY DOORS+ モカブレンド 豆 150g × 3個 計450g",
@@ -2988,7 +3039,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 185,
+   "position": 188,
    "item": {
     "@type": "Product",
     "name": "小川珈琲 スペシャルティコーヒーブレンド 009 豆(150g)",
@@ -3005,7 +3056,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 186,
+   "position": 189,
    "item": {
     "@type": "Product",
     "name": "小川珈琲 有機珈琲オリジナルブレンド（豆）140g 5個",
@@ -3022,7 +3073,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 187,
+   "position": 190,
    "item": {
     "@type": "Product",
     "name": "ルピシア お茶のバラエティセットB 23720135",
@@ -3039,7 +3090,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 188,
+   "position": 191,
    "item": {
     "@type": "Product",
     "name": "日清オイリオ ボスコ オリーブオイルギフト BG-30",
@@ -3056,7 +3107,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 189,
+   "position": 192,
    "item": {
     "@type": "Product",
     "name": "山形県産 訳ありりんご 10kg（サンふじ・サンつがる・早生ふじ）",
@@ -3073,7 +3124,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 190,
+   "position": 193,
    "item": {
     "@type": "Product",
     "name": "小樽きたいち 海鮮おせち「雪あかり」6.5寸3段重 34品 3人前",
@@ -3090,7 +3141,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 191,
+   "position": 194,
    "item": {
     "@type": "Product",
     "name": "魚匠えびす 骨取り魚食べ比べギフト「凪」4種（合計5食）",
@@ -3107,7 +3158,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 192,
+   "position": 195,
    "item": {
     "@type": "Product",
     "name": "福岡県産 博多あまおう DX2パック入り箱",
@@ -3124,7 +3175,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 193,
+   "position": 196,
    "item": {
     "@type": "Product",
     "name": "お茶旅 掛川深蒸し茶 蔵出し 初摘み茶・特上八十八夜茶 2種",
@@ -3141,7 +3192,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 194,
+   "position": 197,
    "item": {
     "@type": "Product",
     "name": "エバラ プチッと鍋 4種詰め合わせセット 各2袋入(1セット)",
@@ -3158,7 +3209,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 195,
+   "position": 198,
    "item": {
     "@type": "Product",
     "name": "ラ・メゾン アンソレイユターブル クリスマスケーキ 2026 予約 フルーツタルト（14cm/16cm）",
@@ -3175,7 +3226,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 196,
+   "position": 199,
    "item": {
     "@type": "Product",
     "name": "ルタオ LeTAO ドゥーブルフロマージュと選べるクリスマスケーキ 2個セット 4号",
@@ -3192,7 +3243,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 197,
+   "position": 200,
    "item": {
     "@type": "Product",
     "name": "イチビキ 鍋の素 詰め合わせ 13種類から厳選した5種入りセット",
@@ -3209,7 +3260,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 198,
+   "position": 201,
    "item": {
     "@type": "Product",
     "name": "澤井珈琲 クリスマス2種ブレンド 13g×50袋",
@@ -3226,7 +3277,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 199,
+   "position": 202,
    "item": {
     "@type": "Product",
     "name": "黒毛和牛と黒豚の極上ハンバーグ 6食セット",
@@ -3243,7 +3294,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 200,
+   "position": 203,
    "item": {
     "@type": "Product",
     "name": "北海道生ラーメン5食セット",
@@ -3260,7 +3311,24 @@
   },
   {
    "@type": "ListItem",
-   "position": 201,
+   "position": 204,
+   "item": {
+    "@type": "Product",
+    "name": "ゾンネンブルーメ 本場クリスマスシュトレン 2026",
+    "url": "https://shiro-magi-agent.github.io/gift-select-site/item/0275032815.html",
+    "category": "食品・グルメギフト",
+    "dateModified": "2026-12-10",
+    "offers": {
+     "@type": "Offer",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaiyoseifun%2Fstollen-set",
+     "price": 3960,
+     "priceCurrency": "JPY"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 205,
    "item": {
     "@type": "Product",
     "name": "スコッティ ファイン 3倍長持ち キッチンタオル",
@@ -3277,7 +3345,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 202,
+   "position": 206,
    "item": {
     "@type": "Product",
     "name": "お歳暮 丸源餃子 50個",
@@ -3294,7 +3362,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 203,
+   "position": 207,
    "item": {
     "@type": "Product",
     "name": "令和8年産 無洗米 吟精新潟産コシヒカリ 5kg",
@@ -3311,7 +3379,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 204,
+   "position": 208,
    "item": {
     "@type": "Product",
     "name": "予約 2027 くら寿司特製おせち 和風三段重 3人前",
@@ -3328,7 +3396,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 205,
+   "position": 209,
    "item": {
     "@type": "Product",
     "name": "サイボク 2027 福袋 5,000円",
@@ -3345,7 +3413,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 206,
+   "position": 210,
    "item": {
     "@type": "Product",
     "name": "リンツ リンドール コルネットゴールド",
@@ -3362,7 +3430,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 207,
+   "position": 211,
    "item": {
     "@type": "Product",
     "name": "長崎 ちゃんぽん 4食 お試しセット 半生麺",
@@ -3379,7 +3447,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 208,
+   "position": 212,
    "item": {
     "@type": "Product",
     "name": "澤井珈琲 ヨーロピアンスイートロースト 1.2kg セット",
@@ -3396,7 +3464,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 209,
+   "position": 213,
    "item": {
     "@type": "Product",
     "name": "おせち 早割 2027 予約 2人前 2段重『板前魂の望』",
@@ -3413,7 +3481,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 210,
+   "position": 214,
    "item": {
     "@type": "Product",
     "name": "タラバガニ 蟹 800g ボイル 足 4Lサイズ",
@@ -3430,7 +3498,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 211,
+   "position": 215,
    "item": {
     "@type": "Product",
     "name": "茶つみの里 抹茶入 緑茶 ティーバッグ 2.5g×100個入",
@@ -3447,7 +3515,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 212,
+   "position": 216,
    "item": {
     "@type": "Product",
     "name": "国産アカシア蜂蜜 500g",
@@ -3464,7 +3532,7 @@
   },
   {
    "@type": "ListItem",
-   "position": 213,
+   "position": 217,
    "item": {
     "@type": "Product",
     "name": "ロクシタン ハンドクリーム ギフト 30ml タオルチーフセット",
@@ -7519,6 +7587,29 @@
    "updated": "2026-12-10"
   },
   {
+   "name": "南ヶ丘牧場のシュトーレン 500g",
+   "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/4d0f6f696c.html",
+   "rakuten_url": "https://item.rakuten.co.jp/minamigaoka/2012-item20",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fminamigaoka%2F2012-item20",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fminamigaoka%252F2012-item20",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%258D%2597%25E3%2583%25B6%25E4%25B8%2598%25E7%2589%25A7%25E5%25A0%25B4%25E3%2581%25AE%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%2588%25E3%2583%25BC%25E3%2583%25AC%25E3%2583%25B3%2520500g",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fminamigaoka%2F2012-item20",
+   "price_jpy": 3000,
+   "price_label": "3,000円",
+   "price_checked": "2026-12-10",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-10"
+  },
+  {
    "name": "信寿食 雪村そば 鴨のつけ汁付き二八そば詰め合わせ 美包",
    "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/7ee0715473.html",
    "rakuten_url": "https://item.rakuten.co.jp/shinjushoku/z01-71kamo",
@@ -7539,6 +7630,29 @@
    },
    "missing_reason": null,
    "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-10"
+  },
+  {
+   "name": "神戸モリーママ 神戸シュトーレン 〜六甲の雪化粧〜KS-50",
+   "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/dd0fe54a4b.html",
+   "rakuten_url": "https://item.rakuten.co.jp/morrymama/10000013",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorrymama%2F10000013",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fmorrymama%252F10000013",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E7%25A5%259E%25E6%2588%25B8%25E3%2583%25A2%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%259E%25E3%2583%259E%2520%25E7%25A5%259E%25E6%2588%25B8%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%2588%25E3%2583%25BC%25E3%2583%25AC%25E3%2583%25B3%2520%25E3%2580%259C%25E5%2585%25AD%25E7%2594%25B2%25E3%2581%25AE%25E9%259B%25AA%25E5%258C%2596%25E7%25B2%25A7%25E3%2580%259CKS-50",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorrymama%2F10000013",
+   "price_jpy": 3888,
+   "price_label": "3,888円",
+   "price_checked": "2026-12-10",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
    "updated": "2026-12-10"
   },
   {
@@ -7585,6 +7699,29 @@
    },
    "missing_reason": null,
    "category": "スイーツ・洋菓子ギフト",
+   "updated": "2026-12-10"
+  },
+  {
+   "name": "オーセントホテル小樽 オリジナル「シュトーレン」化粧箱入",
+   "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/eed281083a.html",
+   "rakuten_url": "https://item.rakuten.co.jp/authent/newstollen-2",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauthent%2Fnewstollen-2",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fauthent%252Fnewstollen-2",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2582%25AA%25E3%2583%25BC%25E3%2582%25BB%25E3%2583%25B3%25E3%2583%2588%25E3%2583%259B%25E3%2583%2586%25E3%2583%25AB%25E5%25B0%258F%25E6%25A8%25BD%2520%25E3%2582%25AA%25E3%2583%25AA%25E3%2582%25B8%25E3%2583%258A%25E3%2583%25AB%25E3%2580%258C%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%2588%25E3%2583%25BC%25E3%2583%25AC%25E3%2583%25B3%25E3%2580%258D%25E5%258C%2596%25E7%25B2%25A7%25E7%25AE%25B1%25E5%2585%25A5",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fauthent%2Fnewstollen-2",
+   "price_jpy": 3950,
+   "price_label": "3,950円",
+   "price_checked": "2026-12-10",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
    "updated": "2026-12-10"
   },
   {
@@ -8080,6 +8217,29 @@
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbuono-buono%2F10000900",
    "price_jpy": 1000,
    "price_label": "1,000円",
+   "price_checked": "2026-12-10",
+   "shipping_jpy": null,
+   "shipping_note": null,
+   "total_price_jpy": null,
+   "stock": "unknown",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   },
+   "missing_reason": null,
+   "category": "食品・グルメギフト",
+   "updated": "2026-12-10"
+  },
+  {
+   "name": "ゾンネンブルーメ 本場クリスマスシュトレン 2026",
+   "page_url": "https://shiro-magi-agent.github.io/gift-select-site/item/0275032815.html",
+   "rakuten_url": "https://item.rakuten.co.jp/taiyoseifun/stollen-set",
+   "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaiyoseifun%2Fstollen-set",
+   "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftaiyoseifun%252Fstollen-set",
+   "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E3%2582%25BE%25E3%2583%25B3%25E3%2583%258D%25E3%2583%25B3%25E3%2583%2596%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25A1%2520%25E6%259C%25AC%25E5%25A0%25B4%25E3%2582%25AF%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%259E%25E3%2582%25B9%25E3%2582%25B7%25E3%2583%25A5%25E3%2583%2588%25E3%2583%25AC%25E3%2583%25B3%25202026",
+   "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaiyoseifun%2Fstollen-set",
+   "price_jpy": 3960,
+   "price_label": "3,960円〜",
    "price_checked": "2026-12-10",
    "shipping_jpy": null,
    "shipping_note": null,

@@ -1386,6 +1386,50 @@
     "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
     "checked_at": "2026-12-08"
    }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/minamigaoka/2012-item20",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3000,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/morrymama/10000013",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3888,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/authent/newstollen-2",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3950,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/taiyoseifun/stollen-set",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3960,
+   "checked_at": "2026-12-10",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-10"
+   }
   }
  ]
 }
