@@ -68,6 +68,7 @@
 - [せんべいギフト おすすめ比較｜坂角総本舖ゆかり33枚／桂新堂海老づくし7袋／小倉山荘をぐら山春秋（ふるさと納税）・賞味期限とのし確認で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/senbei-gift.html)
 - [ラスクギフト おすすめ比較｜ガトーフェスタ ハラダ14枚／東京ラスク4種32枚／シベール24袋48枚・賞味期限とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/rusk-gift.html)
 - [マドレーヌギフト おすすめ比較｜アンリ・シャルパンティエ33個入／同14個入ポストイン／あわや大きなマドレーヌ12入・届け方と賞味期限で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/madeleine-gift.html)
+- [マカロンギフト おすすめ比較｜ダロワイヨ12個／ラトリエ・トーマ12種12個／グラモウディーズ選べる6〜24個・保存方法とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/macaron-gift.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
