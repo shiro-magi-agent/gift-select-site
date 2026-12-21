@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/gift-select-site/
 - 商品数: 228件
-- 最終更新: 2026-12-21
+- 最終更新: 2026-12-22
 
 ## カテゴリ別ページ
 - [スイーツ・洋菓子ギフト](https://shiro-magi-agent.github.io/gift-select-site/category/sweets.html)（52件）
@@ -83,3 +83,4 @@
 
 ## 価格について
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
+- [ジャムギフト おすすめ比較｜セゾンファクトリー4種各150g／新宿高野3種150g／千疋屋3瓶選べる・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/jam-gift.html)
