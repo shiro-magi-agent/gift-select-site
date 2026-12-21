@@ -162,7 +162,9 @@
     "dateModified": "2026-12-21",
     "offers": {
      "@type": "Offer",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzakkashop%2F41811"
+     "url": "https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzakkashop%2F41811",
+     "price": 2200,
+     "priceCurrency": "JPY"
     }
    }
   },
@@ -3933,18 +3935,18 @@
    "a8_rakuten_url": "https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&rakuten=y&a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fzakkashop%252F41811",
    "yahoo_shopping_url": "https://af.moshimo.com/af/c/click?a_id=5966460&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3Damabro%2520ART%2520STONE%2520M%25E3%2582%25B5%25E3%2582%25A4%25E3%2582%25BA%2520%25E3%2583%2597%25E3%2583%25A9%25E3%2583%25B3%25E3%2582%25BF%25E3%2583%25BC",
    "moshimo_rakuten_url": "https://af.moshimo.com/af/c/click?a_id=5966459&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fzakkashop%2F41811",
-   "price_jpy": null,
-   "price_label": null,
-   "price_checked": null,
+   "price_jpy": 2200,
+   "price_label": "2,200円",
+   "price_checked": "2026-12-21",
    "shipping_jpy": null,
    "shipping_note": null,
    "total_price_jpy": null,
    "stock": "unknown",
-   "evidence": null,
-   "missing_reason": {
-    "price_jpy": "not_checked",
-    "shipping_jpy": "not_checked"
+   "evidence": {
+    "source": "amabro ART STONE Mサイズ プランター（雑貨ショップドットコム／zakkashop 41811）。価格2,200円（税込）を価格.com鉢ランキング（楽天市場・雑貨ショップドットコム掲載）とdショッピング掲載（プライウッド）の2出典で一致確認（2026-12-21検索経由）。送料は未確認",
+    "checked_at": "2026-12-21"
    },
+   "missing_reason": null,
    "category": "フラワー・グリーンギフト",
    "updated": "2026-12-21"
   },

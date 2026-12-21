@@ -1430,6 +1430,17 @@
     "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
     "checked_at": "2026-12-10"
    }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/zakkashop/41811",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2200,
+   "checked_at": "2026-12-21",
+   "evidence": {
+    "source": "amabro ART STONE Mサイズ プランター（雑貨ショップドットコム／zakkashop 41811）。価格2,200円（税込）を価格.com鉢ランキング（楽天市場・雑貨ショップドットコム掲載）とdショッピング掲載（プライウッド）の2出典で一致確認（2026-12-21検索経由）。送料は未確認",
+    "checked_at": "2026-12-21"
+   }
   }
  ]
 }
