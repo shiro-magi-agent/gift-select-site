@@ -73,6 +73,7 @@
 - [ワッフルギフト おすすめ比較｜マネケン3種7個／R.L 10種10個／神戸ワッフル13種・冷凍日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/waffle-gift.html)
 - [最中ギフト おすすめ比較｜たねやふくみ天平・栗月下／船橋屋手詰め最中日和6組／起き上り最中2種10個・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/monaka-gift.html)
 - [ロールケーキギフト おすすめ比較｜おいもやカット冷凍／香月園抹茶ろふる30cm冷蔵／新発田市ふるさと納税抹茶ロール・配送温度帯と日持ちで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/rollcake-gift.html)
+- [調味料・だしギフト おすすめ比較｜茅乃舎だし30袋／久世福商店ご飯のお供3本ギフト／八庵青唐辛子味噌230g×2・形と日持ち、のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/seasoning-gift.html)
 - [ジャムギフト おすすめ比較｜セゾンファクトリー4種各150g／新宿高野3種150g／千疋屋3瓶選べる・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/jam-gift.html)
 
 ## その他の購入先（ASP経由）
