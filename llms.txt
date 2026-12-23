@@ -104,3 +104,4 @@
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
 - [カタログギフト おすすめ比較｜リンベル ヒアデス4,290円／ハーモニック フリージア3,190円／シャディ マーガレット3,190円・掲載点数と送料で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/catalog-gift.html)
 - [ワインギフト おすすめ比較｜ヒグチワイン赤白2本5,000円／ヴェリタス赤白泡6本4,680円／アクアヴィタエ国産赤白木箱2本6,800円・本数と構成、のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/wine-gift.html)
+- [うなぎギフト おすすめ比較｜甲羅組140g前後×2尾4,499円（送料別）／兼光カット50g×5袋5,750円／浜名湖やわら華約200g×2尾8,800円・切り方と日持ち、送料で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/unagi-gift.html)
