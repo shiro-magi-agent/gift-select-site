@@ -105,3 +105,4 @@
 - [カタログギフト おすすめ比較｜リンベル ヒアデス4,290円／ハーモニック フリージア3,190円／シャディ マーガレット3,190円・掲載点数と送料で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/catalog-gift.html)
 - [ワインギフト おすすめ比較｜ヒグチワイン赤白2本5,000円／ヴェリタス赤白泡6本4,680円／アクアヴィタエ国産赤白木箱2本6,800円・本数と構成、のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/wine-gift.html)
 - [うなぎギフト おすすめ比較｜甲羅組140g前後×2尾4,499円（送料別）／兼光カット50g×5袋5,750円／浜名湖やわら華約200g×2尾8,800円・切り方と日持ち、送料で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/unagi-gift.html)
+- [ラーメンギフト おすすめ比較｜北海道有名店5食2,980円〜／喜多方坂内6食＆焼豚8,890円／全国22店選べる12食4,428円・食数と保存、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/ramen-gift.html)
