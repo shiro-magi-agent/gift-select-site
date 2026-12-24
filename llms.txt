@@ -106,3 +106,4 @@
 - [お茶漬けギフト おすすめ比較｜山年園 海鮮6種4,599円〜／OCEAN＆TERRE 海鮮だし6点3,770円／辻が花 最中9個3,480円・種類と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/ochazuke-gift.html)
 - [甘酒ギフト おすすめ比較｜ふみこ農園 フルーツ5種6本2,980円／麹の杜 有機・玄米・黒米3本4,300円／山田養蜂場 れんげ米15本4,536円・内容と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/amazake-gift.html)
 - [焼売ギフト おすすめ比較｜崎陽軒 シウマイ30個2,680円／重慶飯店 点心5種24個4,860円／萬珍樓 玉手箱19個6,500円・温度帯と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/shumai-gift.html)
+- [だしギフト おすすめ比較｜茅乃舎 プチギフト1,958円／久世福商店 万能だしとお供4点3,480円／にんべん 薫る味だし詰合せ4,892円・内容と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/dashi-gift.html)
