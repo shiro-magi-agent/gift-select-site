@@ -107,3 +107,4 @@
 - [うなぎギフト おすすめ比較｜甲羅組140g前後×2尾4,499円（送料別）／兼光カット50g×5袋5,750円／浜名湖やわら華約200g×2尾8,800円・切り方と日持ち、送料で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/unagi-gift.html)
 - [ラーメンギフト おすすめ比較｜北海道有名店5食2,980円〜／喜多方坂内6食＆焼豚8,890円／全国22店選べる12食4,428円・食数と保存、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/ramen-gift.html)
 - [ふりかけギフト おすすめ比較｜玉木屋 世界のふりかけ12袋4,140円／18袋5,544円／山崎屋 ひとふり3本セット7,538円・袋数と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/furikake-gift.html)
+- [かまぼこギフト おすすめ比較｜脇谷 小田原めぐり5種11品3,980円／かねまん本舗スティック6本3,970円／貴千 極上揚げ梅セット3,498円・日持ちと構成、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/kamaboko-gift.html)
