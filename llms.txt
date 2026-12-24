@@ -3,12 +3,12 @@
 > 楽天市場のギフト商品を、用途別（誕生日・内祝い・お中元お歳暮・母の日父の日・敬老の日・クリスマス）と価格帯別に比較・ランキングで紹介するギフト特化ガイドです。
 
 - サイトURL: https://shiro-magi-agent.github.io/gift-select-site/
-- 商品数: 228件
-- 最終更新: 2026-12-23
+- 商品数: 229件
+- 最終更新: 2026-12-24
 
 ## カテゴリ別ページ
 - [スイーツ・洋菓子ギフト](https://shiro-magi-agent.github.io/gift-select-site/category/sweets.html)（52件）
-- [食品・グルメギフト](https://shiro-magi-agent.github.io/gift-select-site/category/gourmet.html)（103件）
+- [食品・グルメギフト](https://shiro-magi-agent.github.io/gift-select-site/category/gourmet.html)（104件）
 - [コーヒー・お茶・お酒ギフト](https://shiro-magi-agent.github.io/gift-select-site/category/drink.html)（43件）
 - [タオル・日用品ギフト](https://shiro-magi-agent.github.io/gift-select-site/category/towel.html)（5件）
 - [フラワー・グリーンギフト](https://shiro-magi-agent.github.io/gift-select-site/category/flower.html)（12件）
@@ -16,9 +16,9 @@
 
 ## 用途別ページ
 - [誕生日ギフト](https://shiro-magi-agent.github.io/gift-select-site/use/birthday.html)（120件）
-- [内祝い・お返しギフト](https://shiro-magi-agent.github.io/gift-select-site/use/uchiwai.html)（198件）
-- [お中元・お歳暮ギフト](https://shiro-magi-agent.github.io/gift-select-site/use/season.html)（198件）
-- [母の日・父の日ギフト](https://shiro-magi-agent.github.io/gift-select-site/use/parents.html)（215件）
+- [内祝い・お返しギフト](https://shiro-magi-agent.github.io/gift-select-site/use/uchiwai.html)（199件）
+- [お中元・お歳暮ギフト](https://shiro-magi-agent.github.io/gift-select-site/use/season.html)（199件）
+- [母の日・父の日ギフト](https://shiro-magi-agent.github.io/gift-select-site/use/parents.html)（216件）
 - [敬老の日ギフト](https://shiro-magi-agent.github.io/gift-select-site/use/keiro.html)（71件）
 - [クリスマスギフト](https://shiro-magi-agent.github.io/gift-select-site/use/christmas.html)（19件）
 
@@ -87,7 +87,6 @@
 - [ドライフルーツギフト おすすめ比較｜山下屋荘介7種個包装／フルベジール8種／小島屋世界8種240g・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/driedfruit-gift.html)
 - [ジュースギフト おすすめ比較｜山田養蜂場ハニードリンク3種14本／なかひら農場果汁5種10本／カゴメ6種24本・本数とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/juice-gift.html)
 - [餃子ギフト おすすめ比較｜宇都宮餃子館4種32個／浜太郎赤白40個／博多一口90個・個数と日持ち、のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/gyoza-gift.html)
-- [明太子ギフト おすすめ比較｜かねふく樽入り360g／福さ屋味楽セット420g／博多あごおとし輝・冷凍か冷蔵かと日持ち、のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/mentaiko-gift.html)
 - [ヨーグルトギフト おすすめ比較｜蒜山ジャージー12点／岩泉1kg×2袋とのむ720ml×2本／湯田プレミアム加糖800g×2個・日持ちと配送地域、のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/yogurt-gift.html)
 - [ジャムギフト おすすめ比較｜セゾンファクトリー4種各150g／新宿高野3種150g／千疋屋3瓶選べる・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/jam-gift.html)
 
@@ -102,10 +101,3 @@
 
 ## 価格について
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
-- [カタログギフト おすすめ比較｜リンベル ヒアデス4,290円／ハーモニック フリージア3,190円／シャディ マーガレット3,190円・掲載点数と送料で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/catalog-gift.html)
-- [ワインギフト おすすめ比較｜ヒグチワイン赤白2本5,000円／ヴェリタス赤白泡6本4,680円／アクアヴィタエ国産赤白木箱2本6,800円・本数と構成、のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/wine-gift.html)
-- [うなぎギフト おすすめ比較｜甲羅組140g前後×2尾4,499円（送料別）／兼光カット50g×5袋5,750円／浜名湖やわら華約200g×2尾8,800円・切り方と日持ち、送料で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/unagi-gift.html)
-- [ラーメンギフト おすすめ比較｜北海道有名店5食2,980円〜／喜多方坂内6食＆焼豚8,890円／全国22店選べる12食4,428円・食数と保存、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/ramen-gift.html)
-- [ふりかけギフト おすすめ比較｜玉木屋 世界のふりかけ12袋4,140円／18袋5,544円／山崎屋 ひとふり3本セット7,538円・袋数と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/furikake-gift.html)
-- [かまぼこギフト おすすめ比較｜脇谷 小田原めぐり5種11品3,980円／かねまん本舗スティック6本3,970円／貴千 極上揚げ梅セット3,498円・日持ちと構成、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/kamaboko-gift.html)
-- [干物ギフト おすすめ比較｜いそはま本舗 のどぐろ入り5種3,290円／岩本商店 選べる食べ比べ4,880円〜／紀州高下水産 8種22枚6,580円・魚種と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/himono-gift.html)
