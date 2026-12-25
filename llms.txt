@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/gift-select-site/
 - 商品数: 229件
-- 最終更新: 2026-12-24
+- 最終更新: 2026-12-25
 
 ## カテゴリ別ページ
 - [スイーツ・洋菓子ギフト](https://shiro-magi-agent.github.io/gift-select-site/category/sweets.html)（52件）
@@ -101,12 +101,3 @@
 
 ## 価格について
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
-- [ドレッシングギフト おすすめ比較｜セゾンファクトリー5本3,240円／たかはたファーム3本2,110円／飛騨高山ファクトリー5本3,672円・本数と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/dressing-gift.html)
-- [佃煮ギフト おすすめ比較｜野村佃煮 六味だより6品2,500円／新橋玉木屋 TK-5 5種3,060円／佃の佃煮 佃・撰11個入4,320円・内容量と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/tsukudani-gift.html)
-- [お茶漬けギフト おすすめ比較｜山年園 海鮮6種4,599円〜／OCEAN＆TERRE 海鮮だし6点3,770円／辻が花 最中9個3,480円・種類と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/ochazuke-gift.html)
-- [甘酒ギフト おすすめ比較｜ふみこ農園 フルーツ5種6本2,980円／麹の杜 有機・玄米・黒米3本4,300円／山田養蜂場 れんげ米15本4,536円・内容と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/amazake-gift.html)
-- [焼売ギフト おすすめ比較｜崎陽軒 シウマイ30個2,680円／重慶飯店 点心5種24個4,860円／萬珍樓 玉手箱19個6,500円・温度帯と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/shumai-gift.html)
-- [だしギフト おすすめ比較｜茅乃舎 プチギフト1,958円／久世福商店 万能だしとお供4点3,480円／にんべん 薫る味だし詰合せ4,892円・内容と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/dashi-gift.html)
-- [おつまみギフト おすすめ比較｜ベスト9 3,580円／ビール党9選 3,580円／オールスター18選 6,980円・品数と内容、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/otsumami-gift.html)
-- [肉まんギフト おすすめ比較｜萬珍樓 特撰中華まん4種10個5,400円／まる天 雅ギフト4種8個4,700円／岩崎本舗 食べ比べ10個4,600円・冷蔵か冷凍か、日持ちとのしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/nikuman-gift.html)
-- [パスタギフト おすすめ比較｜小豆島手造りパスタセットGP-020 2,800円／信州産パスタ＆ソースSC 6人前4,350円／プレミアムクラフトパスタセットNOK-55 5,130円・乾麺のみかソース付きか、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/pasta-gift.html)
