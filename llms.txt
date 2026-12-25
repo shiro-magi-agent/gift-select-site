@@ -109,3 +109,4 @@
 - [だしギフト おすすめ比較｜茅乃舎 プチギフト1,958円／久世福商店 万能だしとお供4点3,480円／にんべん 薫る味だし詰合せ4,892円・内容と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/dashi-gift.html)
 - [おつまみギフト おすすめ比較｜ベスト9 3,580円／ビール党9選 3,580円／オールスター18選 6,980円・品数と内容、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/otsumami-gift.html)
 - [肉まんギフト おすすめ比較｜萬珍樓 特撰中華まん4種10個5,400円／まる天 雅ギフト4種8個4,700円／岩崎本舗 食べ比べ10個4,600円・冷蔵か冷凍か、日持ちとのしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/nikuman-gift.html)
+- [パスタギフト おすすめ比較｜小豆島手造りパスタセットGP-020 2,800円／信州産パスタ＆ソースSC 6人前4,350円／プレミアムクラフトパスタセットNOK-55 5,130円・乾麺のみかソース付きか、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/pasta-gift.html)
