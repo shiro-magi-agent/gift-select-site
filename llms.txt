@@ -94,6 +94,7 @@
 - [かりんとうギフト おすすめ比較｜錦豊琳6種6個／旭のかりん糖7種14袋／タニタ6種12個・日持ちの起点と送料条件で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/karinto-gift.html)
 - [わらび餅ギフト おすすめ比較｜ふく味庵180g×2／ひととえ宇治茶12個／笹屋昌園極み420g×2・日持ちと配送温度帯で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/warabimochi-gift.html)
 - [大福ギフト おすすめ比較｜弁才天フルーツ大福4個／銀座千疋屋8個／和楽生クリーム大福8個・冷蔵と冷凍、期限で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/daifuku-gift.html)
+- [まんじゅうギフト おすすめ比較｜山田屋3種18個／湊屋黒糖12個／徳重製菓かるかん10個・日持ちと送料で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/manju-gift.html)
 - [ジャムギフト おすすめ比較｜セゾンファクトリー4種各150g／新宿高野3種150g／千疋屋3瓶選べる・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/jam-gift.html)
 
 ## その他の購入先（ASP経由）
