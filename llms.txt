@@ -97,6 +97,7 @@
 - [まんじゅうギフト おすすめ比較｜山田屋3種18個／湊屋黒糖12個／徳重製菓かるかん10個・日持ちと送料で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/manju-gift.html)
 - [シュークリームギフト おすすめ比較｜クレーム デ ラ クレーム シュクレ8個／ベイクド・アルル クッキーシュー9個／三ツ星や4種8個・常温か冷凍かで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/creampuff-gift.html)
 - [エクレアギフト おすすめ比較｜大地の歓 北海道贅沢エクレア10個／大陸エクレーヌ10本／パリ・ドートンヌ プレミアムエクレア5個・日持ちで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/eclair-gift.html)
+- [たい焼きギフト おすすめ比較｜築地ちとせ鯛安吉日12個／果香音クロワッサン鯛焼き10個／金沢たい焼き10個・常温か冷凍かで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/taiyaki-gift.html)
 - [ジャムギフト おすすめ比較｜セゾンファクトリー4種各150g／新宿高野3種150g／千疋屋3瓶選べる・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/jam-gift.html)
 
 ## その他の購入先（ASP経由）
