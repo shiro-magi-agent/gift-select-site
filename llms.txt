@@ -102,6 +102,7 @@
 - [あんみつギフト おすすめ比較｜榮太樓6個／船橋屋くず餅入／伊藤久右衛門抹茶4個・6個・常温か冷蔵か冷凍かで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/anmitsu-gift.html)
 - [ミルフィーユギフト おすすめ比較｜銀座千疋屋12個／フーシェ21個／メリーチョコレート10個・日持ちと配送温度帯で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/millefeuille-gift.html)
 - [ガトーショコラギフト おすすめ比較｜中島大祥堂10個／ゴディバ1本／ル コキヤージュ1本・常温か冷蔵か冷凍かで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/gateau-chocolat-gift.html)
+- [レモンケーキギフト おすすめ比較｜フランセ8個／ホール1本／広島レモーネ5個・日持ちと配送温度帯で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/lemon-cake-gift.html)
 - [ジャムギフト おすすめ比較｜セゾンファクトリー4種各150g／新宿高野3種150g／千疋屋3瓶選べる・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/jam-gift.html)
 
 ## その他の購入先（ASP経由）
