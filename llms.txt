@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/gift-select-site/
 - 商品数: 229件
-- 最終更新: 2026-12-25
+- 最終更新: 2026-12-26
 
 ## カテゴリ別ページ
 - [スイーツ・洋菓子ギフト](https://shiro-magi-agent.github.io/gift-select-site/category/sweets.html)（52件）
@@ -93,6 +93,7 @@
 - [栗きんとんギフト おすすめ比較｜ちこり村4個〜10個／南陽軒栗きんとん・栗柿10個／良平堂6個・日持ちと配送温度帯、送料表記で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/kurikinton-gift.html)
 - [かりんとうギフト おすすめ比較｜錦豊琳6種6個／旭のかりん糖7種14袋／タニタ6種12個・日持ちの起点と送料条件で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/karinto-gift.html)
 - [わらび餅ギフト おすすめ比較｜ふく味庵180g×2／ひととえ宇治茶12個／笹屋昌園極み420g×2・日持ちと配送温度帯で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/warabimochi-gift.html)
+- [大福ギフト おすすめ比較｜弁才天フルーツ大福4個／銀座千疋屋8個／和楽生クリーム大福8個・冷蔵と冷凍、期限で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/daifuku-gift.html)
 - [ジャムギフト おすすめ比較｜セゾンファクトリー4種各150g／新宿高野3種150g／千疋屋3瓶選べる・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/jam-gift.html)
 
 ## その他の購入先（ASP経由）
