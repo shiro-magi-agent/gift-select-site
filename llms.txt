@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/gift-select-site/
 - 商品数: 229件
-- 最終更新: 2026-12-26
+- 最終更新: 2026-12-27
 
 ## カテゴリ別ページ
 - [スイーツ・洋菓子ギフト](https://shiro-magi-agent.github.io/gift-select-site/category/sweets.html)（52件）
@@ -104,6 +104,7 @@
 - [ガトーショコラギフト おすすめ比較｜中島大祥堂10個／ゴディバ1本／ル コキヤージュ1本・常温か冷蔵か冷凍かで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/gateau-chocolat-gift.html)
 - [レモンケーキギフト おすすめ比較｜フランセ8個／ホール1本／広島レモーネ5個・日持ちと配送温度帯で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/lemon-cake-gift.html)
 - [グミギフト おすすめ比較｜ハリボーゴールドベア80個／清水白桃＆ピオーネ16袋／とちあいか＆シャインマスカット18袋・個包装と産地果汁で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/gummy-gift.html)
+- [入浴剤ギフト おすすめ比較｜Relysiaバスボム12個／Chaponバスソルト2本／Epeiosバスボム24個・形態と香りの数で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/bath-gift.html)
 - [ジャムギフト おすすめ比較｜セゾンファクトリー4種各150g／新宿高野3種150g／千疋屋3瓶選べる・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/jam-gift.html)
 
 ## その他の購入先（ASP経由）
