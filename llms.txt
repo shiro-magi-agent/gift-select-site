@@ -42,6 +42,7 @@
 - [お茶ギフト おすすめ比較｜リーフ・ティーバッグ・ペットボトルの形とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/tea-gift.html)
 - [日本酒ギフト おすすめ比較｜本数・容量・精米歩合とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/sake-gift.html)
 - [はちみつギフト おすすめ比較｜産地・容器・のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/honey-gift.html)
+- [甘酒ギフト おすすめ比較｜ふみこ農園 フルーツ5種6本2,980円／麹の杜 有機・玄米・黒米3本4,300円／山田養蜂場 れんげ米15本4,536円・内容と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/amazake-gift.html)
 - [干し芋ギフト おすすめ比較｜品種・切り方・賞味期限とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/hoshiimo-gift.html)
 - [和牛ギフト おすすめ比較｜部位・量・冷凍期限とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/wagyu-gift.html)
 - [フルーツギフト おすすめ比較｜産地・配送形態・のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/fruit-gift.html)
