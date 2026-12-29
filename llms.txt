@@ -113,6 +113,9 @@
 - [リードディフューザーギフト おすすめ比較｜COCODOR 200ml／500ml・香り14種／John's Blend 140ml・約3ヶ月／mesmerism 150ml・スティック8本・内容量と芳香期間で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/diffuser-gift.html)
 - [ジャムギフト おすすめ比較｜セゾンファクトリー4種各150g／新宿高野3種150g／千疋屋3瓶選べる・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/jam-gift.html)
 
+## 特集ページ
+- [お年賀・冬の贈り物 特集｜ハム・和牛・黒豚・蟹の4件を価格確認済みの表示で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/feature/newyear.html)
+
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
 - [honto（本・電子書籍）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769443)
