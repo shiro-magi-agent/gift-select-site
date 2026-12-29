@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/gift-select-site/
 - 商品数: 229件
-- 最終更新: 2026-12-28
+- 最終更新: 2026-12-29
 
 ## カテゴリ別ページ
 - [スイーツ・洋菓子ギフト](https://shiro-magi-agent.github.io/gift-select-site/category/sweets.html)（52件）
@@ -42,8 +42,6 @@
 - [お茶ギフト おすすめ比較｜リーフ・ティーバッグ・ペットボトルの形とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/tea-gift.html)
 - [日本酒ギフト おすすめ比較｜本数・容量・精米歩合とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/sake-gift.html)
 - [はちみつギフト おすすめ比較｜産地・容器・のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/honey-gift.html)
-- [甘酒ギフト おすすめ比較｜ふみこ農園 フルーツ5種6本2,980円／麹の杜 有機・玄米・黒米3本4,300円／山田養蜂場 れんげ米15本4,536円・内容と日持ち、のしで選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/amazake-gift.html)
-- [干し芋ギフト おすすめ比較｜品種・切り方・賞味期限とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/hoshiimo-gift.html)
 - [和牛ギフト おすすめ比較｜部位・量・冷凍期限とのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/wagyu-gift.html)
 - [フルーツギフト おすすめ比較｜産地・配送形態・のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/fruit-gift.html)
 - [麺ギフト おすすめ比較｜常温／冷凍・食数・のし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/noodle-gift.html)
@@ -112,11 +110,6 @@
 - [みかんギフト おすすめ比較｜和歌山特別栽培3kg／愛媛西宇和小玉3kg約40-50個／伊藤農園有田2.5kg・産地とサイズ、送料条件で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/mikan-gift.html)
 - [リードディフューザーギフト おすすめ比較｜COCODOR 200ml／500ml・香り14種／John's Blend 140ml・約3ヶ月／mesmerism 150ml・スティック8本・内容量と芳香期間で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/diffuser-gift.html)
 - [ジャムギフト おすすめ比較｜セゾンファクトリー4種各150g／新宿高野3種150g／千疋屋3瓶選べる・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/jam-gift.html)
-
-## 特集ページ
-- [お年賀・冬の贈り物 特集｜ハム・和牛・黒豚・蟹の4件を価格確認済みの表示で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/feature/newyear.html)
-- [送料無料ギフト 特集｜送料無料の明記を確認した8件を価格と内容量で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/feature/free-shipping.html)
-- [新商品・新着ギフト 特集｜新しく収録した7件を価格確認済みの表示で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/feature/new-products.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
