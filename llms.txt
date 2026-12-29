@@ -115,6 +115,7 @@
 
 ## 特集ページ
 - [お年賀・冬の贈り物 特集｜ハム・和牛・黒豚・蟹の4件を価格確認済みの表示で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/feature/newyear.html)
+- [送料無料ギフト 特集｜送料無料の明記を確認した8件を価格と内容量で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/feature/free-shipping.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
