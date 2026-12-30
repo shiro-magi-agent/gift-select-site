@@ -112,6 +112,7 @@
 - [ジャムギフト おすすめ比較｜セゾンファクトリー4種各150g／新宿高野3種150g／千疋屋3瓶選べる・日持ちとのし対応で選ぶ](https://shiro-magi-agent.github.io/gift-select-site/guide/jam-gift.html)
 
 - [1,000円台のギフト特集｜腕時計1,320円〜・タオル1,950円・観葉植物1,980円〜の8件【価格確認済み】](https://shiro-magi-agent.github.io/gift-select-site/feature/1000s.html)
+- [3,000円以下のギフト 特集｜タオル980円・腕時計1,320円〜・観葉植物1,980円〜・チョコ2,980円・プランター3,000円【価格確認済み】](https://shiro-magi-agent.github.io/gift-select-site/price/under3000.html)
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
 - [honto（本・電子書籍）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769443)
