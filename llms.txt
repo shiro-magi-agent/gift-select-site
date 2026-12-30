@@ -114,6 +114,7 @@
 - [1,000円台のギフト特集｜腕時計1,320円〜・タオル1,950円・観葉植物1,980円〜の8件【価格確認済み】](https://shiro-magi-agent.github.io/gift-select-site/feature/1000s.html)
 - [3,000円以下のギフト 特集｜タオル980円・腕時計1,320円〜・観葉植物1,980円〜・チョコ2,980円・プランター3,000円【価格確認済み】](https://shiro-magi-agent.github.io/gift-select-site/price/under3000.html)
 - [5,000円以下のギフト 特集｜タオル980円〜・観葉植物・洋菓子・バームクーヘン4,428円・羊羹4,752円【価格確認済み】](https://shiro-magi-agent.github.io/gift-select-site/price/under5000.html)
+- [10,000円以下のギフト（5,000円超） 特集｜カット生ずわい蟹5,400円・板前魂の花籠9,780円【価格確認済み】](https://shiro-magi-agent.github.io/gift-select-site/price/under10000.html)
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
 - [honto（本・電子書籍）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769443)
