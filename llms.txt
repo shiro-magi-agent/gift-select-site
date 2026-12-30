@@ -117,6 +117,7 @@
 - [10,000円以下のギフト（5,000円超） 特集｜カット生ずわい蟹5,400円・板前魂の花籠9,780円【価格確認済み】](https://shiro-magi-agent.github.io/gift-select-site/price/under10000.html)
 - [10,000円超のギフト 特集｜時計・壁掛け時計・コーヒー豆5件【価格確認済み】](https://shiro-magi-agent.github.io/gift-select-site/price/over10000.html)
 - [観葉植物ギフト特集｜植物本体・鉢・土の7件を配送条件で選ぶ【確認済み表示のみ】](https://shiro-magi-agent.github.io/gift-select-site/feature/houseplant.html)
+- [配送制限・地域加算で選ぶギフト 特集｜北海道・沖縄・離島へ贈れない商品を先に外す【確認済み表示のみ】](https://shiro-magi-agent.github.io/gift-select-site/feature/delivery.html)
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
 - [honto（本・電子書籍）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769443)
